@@ -4,9 +4,9 @@ description: 2027년 1분기 문서 개선 사항
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '548'
 ht-degree: 0%
 ---
 
@@ -15,6 +15,21 @@ ht-degree: 0%
 이 페이지에서는 미리보기 환경에 대한 2027년 1분기 릴리스의 문서 개선 사항에 대해 설명합니다. 이러한 개선 사항은 언급된 대로 프로덕션 환경에서 사용할 수 있습니다.
 
 2027년 1분기 릴리스 주기에 이 시점에서 사용할 수 있는 모든 변경 사항 목록은 [2027년 1분기 릴리스 개요](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)를 참조하십시오.
+
+## Adobe 클라우드 스토리지 및 통합 검토 및 승인을 위한 Workfront Fusion 시나리오 평가
+
+>[!NOTE]
+>
+>이는 셀프서비스 마이그레이션 평가 툴입니다. Workfront 기능은 출시되지 않았으며 Workfront 또는 귀하의 시나리오를 변경하지도 않습니다.
+
+
+이제 Adobe 클라우드 스토리지 및 통합 검토 및 승인을 지원하는 Workfront 버전으로 이동하기 전에 Fusion 마이그레이션 평가 기술을 사용하여 Workfront Fusion 시나리오 중 업데이트가 필요한 항목을 확인할 수 있습니다.
+
+이 기술은 Claude, ChatGPT 또는 Copilot과 같은 지원되는 AI 에이전트 플랫폼에서 실행되며 Adobe Workfront Fusion MCP 서버를 통해 시나리오를 읽습니다. 영향을 받는 각 시나리오에 대해 변경해야 하는 사항과 다음 작업을 설명합니다.
+
+중요: 이 기술은 마이그레이션 도구이며 Workfront 또는 시나리오를 변경하지 않습니다.
+
+자세한 내용은 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
 
 ## Adobe Cloud Drive v1.2.0의 새로운 기능
 
