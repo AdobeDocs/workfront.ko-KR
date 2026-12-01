@@ -39,7 +39,7 @@ Fusion 마이그레이션 평가 기술은 Adobe Workfront Fusion MCP 서버를 
 
 이 스킬을 사용하기 전에 다음을 수행해야 합니다.
 
-* Adobe Workfront Fusion MCP 서버를 사용하여 Fusion을 AI 에이전트 플랫폼에 연결합니다. 자세한 내용은 Workfront Fusion 설명서의 [Adobe Workfront Fusion MCP 서버 구성](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)을 참조하십시오.
+* Adobe Workfront Fusion MCP 서버를 사용하여 Fusion을 AI 에이전트 플랫폼에 연결합니다. 자세한 내용은 Workfront Fusion 설명서의 [Adobe Workfront Fusion MCP 서버 구성](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)을 참조하십시오.
 * 활성 Adobe Workfront Fusion 라이선스가 있고 검토할 Fusion 조직에 액세스할 수 있습니다.
 * 검토할 시나리오에 대한 액세스 권한을 부여하는 Fusion 사용자 역할 및 팀 역할이 있어야 합니다.
 * Claude, ChatGPT 또는 Copilot과 같은 기술을 지원하는 MCP 호환 AI 에이전트 플랫폼에 액세스할 수 있습니다.
@@ -79,7 +79,7 @@ AI 아젠틱 플랫폼에서 스킬을 한 번 설치한 다음 새로운 대화
 
 둘 이상의 Fusion 조직에 액세스할 수 있는 경우 대화 중에 조직을 전환할 수 있습니다. 에이전트에게 조직의 목록을 작성하도록 한 다음, 검토할 조직으로 전환하도록 요청하십시오. 예: _마케팅 운영 조직으로 전환_.
 
-시나리오를 다시 작성할 때에는 Adobe Workfront 통합 검토 및 승인 커넥터를 사용하는 것이 좋습니다. 자세한 내용은 Workfront Fusion 설명서의 [Adobe Workfront 통합 검토 및 승인 모듈](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)을 참조하십시오.
+시나리오를 다시 작성할 때에는 Adobe Workfront 통합 검토 및 승인 커넥터를 사용하는 것이 좋습니다. 자세한 내용은 Workfront Fusion 설명서의 [Adobe Workfront 통합 검토 및 승인 모듈](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)을 참조하십시오.
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ AI 아젠틱 플랫폼에서 스킬을 한 번 설치한 다음 새로운 대화
 
 ## 관련 문서
 
-* [Adobe Workfront Fusion MCP 서버 구성](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [Adobe Workfront Fusion MCP 서버 구성](https://experienceleague.adobe.com/ko/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Adobe 클라우드 스토리지의 Workfront으로 이동](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [통합 검토 및 승인 개요](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [통합 검토 및 승인 시작](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
