@@ -36,7 +36,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '1203'
 ht-degree: 1%
@@ -78,7 +78,7 @@ ht-degree: 1%
   <tr> 
    <td role="rowheader"><p>Adobe Workfront 라이선스</p></td> 
    <td>
-   <p>기여 이상</p>
+   <p>밝거나 높음</p>
    <p>검토 이상</p> 
    </td> 
   </tr> 
@@ -177,7 +177,7 @@ ht-degree: 1%
 1. 오른쪽 상단의 **[!UICONTROL 주 메뉴]** ![주 메뉴 아이콘](assets/main-menu-icon.png)을 클릭한 다음 **[!UICONTROL 홈]**&#x200B;을 클릭합니다.
 1. (조건부) **사용자 지정**&#x200B;을 클릭하여 **내 승인** 위젯을 추가합니다.
 
-1. 내 승인 위젯으로 이동한 다음 **위임 편집**&#x200B;을 클릭합니다.
+1. 내 승인 위젯으로 이동한 다음 **위임 편집**을 클릭합니다.
    ![위임 편집](assets/edit-delegations.png)
 <!--
    Or

@@ -30,14 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '417'
 ht-degree: 7%
 ---
 # 승인자에게 제출된 승인에 대해 알림
 
-승인자에게 다음 객체에 대해 보류 중인 승인에 대해 미리 알릴 수 있습니다. 
+승인자에게 다음 객체에 대해 보류 중인 승인에 대해 미리 알릴 수 있습니다.
 
 * 액세스 권한 요청
 * 문서
