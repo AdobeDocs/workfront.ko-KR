@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 2%
 ---
 
@@ -191,6 +191,16 @@ ht-degree: 2%
             <td><strong>미리보기</strong></td>
             <td><strong>빠른 릴리스</strong></td>
             <td><strong>분기별</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobe 클라우드 스토리지 및 통합 검토 및 승인을 위한 Workfront Fusion 시나리오 평가</a></p>
+                <p>이제 Adobe 클라우드 스토리지 및 통합 검토 및 승인을 지원하는 Workfront 버전으로 이동하기 전에 Fusion 마이그레이션 평가 기술을 사용하여 Workfront Fusion 시나리오 중 업데이트가 필요한 항목을 확인할 수 있습니다. </p>
+                <p>중요: 이 기술은 마이그레이션 도구이며 Workfront 또는 시나리오를 변경하지 않습니다.</p>
+            </td>
+            <td><p>N/A</p></td>
+            <td><p>N/A</p></td>
+            <td><p>N/A</p></td>
         </tr>
         <tr>
             <td>
