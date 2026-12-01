@@ -6,7 +6,7 @@ description: 새 문서 영역, Frame.io 뷰어, 문서 권한, 개체 이름 �
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ For more information, see [Plan your Adobe cloud storage rollout](/help/quicksil
 
 레거시 증명을 기반으로 구축된 기존 Workfront Fusion 시나리오는 Adobe 클라우드 스토리지 프로젝트에 대해 자동으로 작동하지 않습니다. 증명별 모듈, 웹후크 및 API 엔드포인트는 경우에 따라 직접적인 등가물을 가지며 다른 경우에는 상당한 변경을 가집니다. 레거시 프로젝트에 범위가 지정된 시나리오는 오늘날과 같이 계속 작동합니다.
 
-일반적인 시나리오 유형에 미치는 영향 및 각 시나리오를 해당 기능을 기반으로 편집, 다시 빌드 또는 사용 중지로 분류하는 방법에 대한 자세한 내용은 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
+일반적인 시나리오 유형에 미치는 영향 및 각 시나리오를 해당 기능을 기반으로 편집, 다시 빌드 또는 사용 중지로 분류하는 방법에 대한 자세한 내용은 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.

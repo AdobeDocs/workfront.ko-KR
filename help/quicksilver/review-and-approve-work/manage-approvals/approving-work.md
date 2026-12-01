@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
 ht-degree: 3%
@@ -64,7 +64,7 @@ Workfront에서 승인을 작업과 연결하는 방법에 대한 자세한 내�
   <tr> 
    <td role="rowheader">Adobe Workfront 라이선스</td> 
    <td> 
-   <p>기여자 이상</p>
+   <p>밝거나 높음</p>
    <p>검토 이상</p> </td> 
   </tr> 
   <tr> 

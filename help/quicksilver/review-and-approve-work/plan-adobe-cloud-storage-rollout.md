@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ Adobe 클라우드 스토리지는 엄격한 이름 지정 규칙을 적용하�
 
 ### Workfront Fusion 관련 플랜
 
-기존 증명 기반 Fusion 시나리오는 기존 프로젝트에서 계속 작동하지만, Adobe 클라우드 스토리지 프로젝트에 대해 자동으로 작동하지 않습니다. 이러한 시나리오에 의존하는 팀을 Adobe 클라우드 스토리지로 가져오기 전에 각 시나리오를 편집, 다시 빌드 또는 폐기로 분류하십시오. 자세한 내용은 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
+기존 증명 기반 Fusion 시나리오는 기존 프로젝트에서 계속 작동하지만, Adobe 클라우드 스토리지 프로젝트에 대해 자동으로 작동하지 않습니다. 이러한 시나리오에 의존하는 팀을 Adobe 클라우드 스토리지로 가져오기 전에 각 시나리오를 편집, 다시 빌드 또는 폐기로 분류하십시오. 자세한 내용은 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
 
 ### 변경 사항 보고 계획
 

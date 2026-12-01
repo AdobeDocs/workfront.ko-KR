@@ -6,7 +6,7 @@ description: 조직이 통합 승인을 지원하는 Workfront 버전으로 이�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 1%
@@ -41,7 +41,7 @@ Adobe 클라우드 스토리지 프로젝트는 기본적으로 통합 승인을
 ## 이동 준비
 
 * 최종 사용자와 [통합 검토 및 승인 시작하기](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md) 문서를 공유합니다.
-* 기존 Workfront Fusion 시나리오를 검토하십시오. 증명이 포함된 레거시 문서 승인을 사용하는 경우 Adobe 클라우드 스토리지로 팀을 가져오기 전에 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
+* 기존 Workfront Fusion 시나리오를 검토하십시오. 증명이 포함된 레거시 문서 승인을 사용하는 경우 Adobe 클라우드 스토리지로 팀을 가져오기 전에 [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)를 참조하십시오.
 * 캔버스 대시보드에서 검토 및 승인 대시보드를 설정하여 기존 승인 보고서를 바꿉니다. 자세한 내용은 [검토 및 승인 대시보드 만들기](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)를 참조하십시오.
 
 

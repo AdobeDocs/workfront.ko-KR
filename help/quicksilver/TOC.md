@@ -3,7 +3,7 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
 source-wordcount: '14776'
 ht-degree: 2%
@@ -1947,6 +1947,7 @@ ht-degree: 2%
     * [Adobe 클라우드 스토리지 롤아웃 계획](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [조직에 Adobe 클라우드 스토리지 활성화](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [레거시 개체를 Adobe 클라우드 스토리지로 변환](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * 작업 승인 {#work-approvals}
     * [작업 승인](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [승인 프로세스 개요](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 2%
     * [Frame.io 통합으로 Adobe Express 및 Workfront 시작하기](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * 승인을 위한 팁, 요령 및 문제 해결 {#ttt-approvals}
     * [승인을 위한 팁, 요령 및 문제 해결: 문서 색인](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [통합 검토 및 승인을 위해 Workfront Fusion 시나리오 업데이트](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [모든 사용자에 대한 증명 및 문서 결정 수 보기](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * 타임시트 {#timesheets}
   * [타임시트: 문서 색인](timesheets/timesheets-all.md)
