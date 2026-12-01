@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -362,7 +362,7 @@ Old:
      * 마지막 수정자
      * 레코드 ID
    * 공식 필드와 조회 필드에는 해당 필드 형식에 해당하는 집계자가 있습니다.
-   * 집계기는 화면에 로드된 모든 레코드를 계산할 때 결과를 표시하며 사용 가능한 모든 레코드는 표시하지 않습니다.
+   * &#x200B;<!--column-level <span class="preview">or group-level</span>--> 집계기는 화면에 로드된 모든 레코드를 계산할 때 결과를 표시하지만 사용 가능한 모든 레코드는 표시하지 않습니다.
 
 
 

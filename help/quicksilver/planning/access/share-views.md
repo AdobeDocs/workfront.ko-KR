@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 1%
@@ -258,7 +258,7 @@ Old:
 
 1. **저장**&#x200B;을 클릭합니다.
 
-   보기를 공유한 사용자는 인앱 및 이메일 알림을 모두 수신합니다.
+   보기를 공유한 사용자는 인앱 및 이메일 알림을 모두 수신합니다. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. 복사한 링크를 다른 사용자와 공유합니다. 링크를 받은 사용자는 활성 사용자여야 하며 레코드 유형 페이지에 액세스하여 선택한 보기에 표시할 수 있도록 Workfront에 로그인해야 합니다.
 
