@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1973'
 ht-degree: 0%
 ---
 # 작업 영역 간 레코드 유형 개요
-
-
 
 <span class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
 
@@ -128,6 +126,7 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
   * 다른 작업 영역에서 연결 가능하도록 설정
   * 요청 양식 만들기 및 관리
   * 자동화 제작 및 관리
+  * 비즈니스 규칙 만들기 및 관리
 
 * 다음 레코드는 글로벌 레코드 유형의 기본 작업 공간에 표시됩니다.
 
@@ -135,7 +134,7 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
   * 추가된 보조 작업 영역의 글로벌 레코드 유형에서 추가된 레코드
 
     보조 작업공간에서 추가하는 레코드는 기본 작업공간에서 롤업되고 표시됩니다. 원래 주 작업 영역의 모든 구성원은 해당 구성원에 대한 보기 권한을 갖게 되며 보조 작업 영역에 대한 권한이 없는 경우에도 주 작업 영역에서만 레코드를 볼 수 있습니다.
-* 추가된 위치에 따라 기본 작업 영역에 표시되는 레코드에 대해 사용자가 가져야 하는 권한의 종류는 다음과 같습니다.
+* 추가된 위치에 따라 기본 작업 영역에 표시된 레코드에 대한 다음 권한 시나리오가 있습니다.
 
   * 작업공간 및 원래 글로벌 레코드 유형에 대한 권한과 마찬가지로 기본 작업공간에서 생성된 레코드에 대한 권한이 있습니다.
   * 보조 작업 공간에서 생성된 레코드에 대한 권한은 보조 작업 공간에서 생성된 레코드 및 해당 공간의 글로벌 레코드 유형에 대한 권한과 동일합니다.
@@ -160,6 +159,8 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
 
   보조 작업 영역 관리자는 원래 작업 영역에 구성된 필드의 필드 설정을 수정할 수 없습니다. 원래 작업 영역의 작업 영역 관리자만 원래 작업 영역에서 필드 설정을 수정할 수 있습니다.
 
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+
 ### 보조 작업 영역의 글로벌 레코드 유형에 대한 고려 사항
 
 * 보조 작업 영역 기여자는 팀 작업 영역에서 글로벌 레코드 유형에 대한 기여 권한을 받습니다. 보조 작업 영역에서 레코드를 추가하고 관리할 수 있습니다.
@@ -170,7 +171,7 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
 
   * 삭제하십시오.
 
-    보조 작업 영역에서 레코드 유형을 삭제하면 보조 작업 영역에서만 레코드 유형이 제거됩니다. 보조 작업 영역에서 추가된 레코드 및 필드도 보조 공간에서 삭제됩니다. 보조 공간에 추가된 레코드는 기본 작업 공간에 남아 있습니다. 레코드 유형은 원래 작업 공간이나 추가된 다른 보조 작업 공간에서 삭제되지 않습니다.
+    보조 작업 영역에서 레코드 유형을 삭제하면 보조 작업 영역에서만 레코드 유형이 제거됩니다. 보조 작업 영역에서 추가된 레코드도 보조 공간에서 삭제됩니다. 보조 공간에 추가된 레코드는 기본 작업 공간에 남아 있습니다. 레코드 유형은 원래 작업 공간이나 추가된 다른 보조 작업 공간에서 삭제되지 않습니다.
 
     자세한 내용은 [레코드 종류 삭제](/help/quicksilver/planning/architecture/delete-record-types.md)를 참조하세요.
 
@@ -186,16 +187,30 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
 
     자세한 내용은 [보기 공유](/help/quicksilver/planning/access/share-views.md)를 참조하십시오.
 
+  <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+  * 비즈니스 규칙 만들기 및 관리
+
+    보조 작업 영역의 레코드 유형에 추가된 비즈니스 규칙은 이 작업 영역의 레코드에만 적용됩니다.
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->

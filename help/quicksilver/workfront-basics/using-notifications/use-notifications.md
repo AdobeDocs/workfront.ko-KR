@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb88b92afb906ee997f96d5dbad2d5b8de62b8c2
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '123'
 ht-degree: 0%
 ---
 # 알림 사용: 문서 색인
@@ -53,3 +53,4 @@ ht-degree: 0%
 * [알림: 기타 정보](../../workfront-basics/using-notifications/notifications-misc-information.md)
 * [알림: 내가 한 요청](../../workfront-basics/using-notifications/notifications-requests-i-have-made.md)
 * [알림: 위임](../../workfront-basics/using-notifications/notifications-delegation.md)
+* [알림: 통합 승인](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)

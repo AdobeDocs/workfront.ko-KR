@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14779'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 2%
     * [알림: 나에게 할당된 작업 정보](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [알림: 기타 정보](workfront-basics/using-notifications/notifications-misc-information.md)
     * [알림: 내가 한 요청](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [알림: 통합 승인](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * 오브젝트에 권한 부여 및 요청 {#grant-request-object-permissions}
     * [오브젝트에 대한 권한 부여 및 요청: 문서 색인](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [오브젝트에 대한 공유 권한 개요](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)

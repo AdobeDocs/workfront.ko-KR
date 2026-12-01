@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9803bd48a48eee4fc1df34e902b443f0306a63e5
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
 source-wordcount: '704'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->이 알림은 기존 문서 승인에만 적용됩니다. 통합 승인 알림에 대해서는 [알림: 통합 승인](notifications-unified-approvals.md)을 참조하십시오.
+>이 알림은 기존 문서 승인에만 적용됩니다. 통합 승인 알림에 대해서는 [알림: 통합 승인](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)을 참조하십시오.
 
 [이벤트 알림](../../workfront-basics/using-notifications/event-notifications.md)도 참조하세요.
 

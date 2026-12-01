@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 1%
 ---
 <!--
@@ -246,6 +246,13 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 1. 필드를 만들 레코드가 있는 작업 영역을 클릭합니다.
 
    작업공간이 열리고 레코드 유형이 표시됩니다.
+
+   >[!TIP]
+   >
+   >보조 작업 영역 <!--in the Production environment-->에서 글로벌 레코드 유형에 대한 필드를 만들 수 없습니다.
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. 기록 유형의 카드를 클릭합니다.
 
