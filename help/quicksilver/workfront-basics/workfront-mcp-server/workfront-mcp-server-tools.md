@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
+source-wordcount: '3627'
 ht-degree: 3%
 ---
 
@@ -369,24 +369,27 @@ Insights 도구는 Workfront 개체에 대한 정보를 검색합니다.
 
 제품 요구 사항: 모든 고객
 
-### 보드
+<!--
 
-| 제목 | 도구 이름 | 기능 | 액션 |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| 게시판 가져오기 | `boards_get_board` | 다양한 세부 수준에서 보드 데이터를 가져옵니다. | 읽기 |
-| 카드 받기 | `boards_get_card` | 보드 ID와 카드 ID로 단일 카드를 가져옵니다. | 읽기 |
-| 카드 만들기 | `boards_create_card` | 특정 열의 보드에 새 카드를 만듭니다. | 쓰기 |
-| 카드 업데이트 | `boards_update_card` | 스칼라 필드, 이동, 보관 상태, 태그, 멤버 또는 Workfront 연결 해제를 포함하여 카드를 업데이트합니다. | 쓰기 |
-| 카드 연결 | `boards_connect_card` | Workfront 작업 또는 문제를 만들고 카드에 연결합니다. | 쓰기 |
-| 보드 태그 만들기 | `boards_create_board_tag` | 보드의 태그 카탈로그에 새 태그를 만듭니다. | 쓰기 |
-| 체크리스트 항목 만들기 | `boards_create_checklist_item` | 체크리스트 항목 또는 하위 작업을 카드에 추가합니다. | 쓰기 |
-| 체크리스트 항목 업데이트 | `boards_update_checklist_item` | 체크리스트 항목의 이름, 설명, 기한, 상태 또는 예상치를 업데이트합니다. | 쓰기 |
-| 체크리스트 항목 삭제 | `boards_delete_checklist_item` | 상위 카드에서 체크리스트 항목을 삭제합니다. | 쓰기 |
-| 열 만들기 | `boards_create_column` | 보드에 새 일반 열을 추가합니다. | 쓰기 |
-| 열 업데이트 | `boards_update_column` | 보드 열 이름을 바꿉니다. | 쓰기 |
-| 열 삭제 | `boards_delete_column` | 보드 열을 삭제하고 필요한 경우 카드를 먼저 이동합니다. | 쓰기 |
-| 보드 만들기 | `boards_create_board` | 필요한 경우 작업 영역 내부에 새 기본 보드를 만듭니다. | 쓰기 |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### 캔버스 대시보드
 
