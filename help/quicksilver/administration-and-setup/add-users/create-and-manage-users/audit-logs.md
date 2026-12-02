@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 3%
 ---
 # 감사 로그 개요
@@ -282,20 +282,25 @@ Adobe Workfront 관리자는 아래에 설명된 감사 로그를 사용하여 �
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+사용자가 다음 작업 중 하나를 수행하면 시스템에서 로그인 시도 감사 로그 항목을 생성합니다.
+
+* Workfront(브라우저 및 모바일 앱)에서 로그인하거나 로그아웃하거나 로그인에 실패합니다.
+* 모든 Workfront 통합(예: Slack용 Workfront)에서 로그인하거나 로그아웃하거나 로그인 시도에 실패합니다.
+* Workfront API에 로그인하거나 로그아웃합니다.
+
+Workfront 관리자가 다음으로 로그인 기능을 사용하는 경우 로그인 시도 로그가 기록되지 않습니다.
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->모든 조직이 Adobe Admin Console에 온보딩되었으므로 이 기능은 더 이상 사용할 수 없습니다.자세한 내용은 네트워크 또는 IT 관리자에게 문의하십시오.
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### 우선순위 {#priority}
 
