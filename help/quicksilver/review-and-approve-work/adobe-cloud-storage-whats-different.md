@@ -6,9 +6,9 @@ description: 새 문서 영역, Frame.io 뷰어, 문서 권한, 개체 이름 �
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Adobe 클라우드 스토리지의 차이점
@@ -39,7 +39,7 @@ Adobe 클라우드 스토리지의 가장 큰 일상적인 변경 사항은 새�
 | [문서 권한](#document-permissions) | 문서는 연결된 프로젝트, 작업 또는 문제에서 권한을 상속합니다. | 개별 문서에 대한 권한을 공유하거나 설정할 수 없습니다. 시스템 생성 문서 폴더에 캐스케이드되는 Workfront의 공유 모달을 통해 모든 액세스를 관리합니다. |
 | [개체 권한 매핑](#object-permissions-mapping) | 관리 및 기여 권한은 모두 Frame.io의 편집 및 공유에 매핑됩니다. 맵을 주석으로만 봅니다. | Workfront에서 권한을 관리합니다. Manage 및 Contribute 사용자는 모두 Frame.io에서 외부 공유 기능을 사용할 수 있습니다. |
 | [검토 및 승인 뷰어](#review-and-approval-viewer) | Frame.io 뷰어는 Workfront Proofing 뷰어를 대체합니다. | 검토 또는 승인에 할당된 외부 사용자를 포함하여 모든 Workfront 사용자에 대해 포함됩니다. 마크업, 타임스탬프가 지정된 주석, 버전 기록, 모바일, 40개 이상의 형식 및 최대 500GB의 파일을 지원합니다. |
-| [개체 명명 규칙](#object-naming-rules) | 엄격한 이름 지정 규칙이 적용됩니다. 포트폴리오 또는 프로젝트 내의 고유한 이름, 특수 문자 없음, 후행 기간 또는 공백 없음, 255자 제한 등이 있습니다. | Workfront은 충돌이 발생하면 오브젝트의 이름을 자동으로 바꿉니다. 새 프로젝트 이름 및 구조를 생성하는 템플릿을 감사합니다. |
+| [개체 명명 규칙](#object-naming-rules) | 엄격한 이름 지정 규칙이 적용됩니다. 포트폴리오 또는 프로젝트 내의 고유한 이름, 특수 문자 없음, 후행 기간 또는 공백 없음, 255자 제한 등이 있습니다. | Workfront은 포트폴리오 및 프로젝트 이름에서 잘못된 문자의 이름을 자동으로 바꿉니다. 프로그램, 작업, 문제 및 요청에 대한 오류가 표시됩니다. 새 프로젝트 이름 및 구조를 생성하는 템플릿을 감사합니다. |
 | [개체 이동성](#object-portability) | 대부분의 시나리오에서는 같은 저장 장치 모델 사이에서만 개체를 이동, 복사 및 변환할 수 있습니다. | 세 가지 특정 경우에 레거시 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다. 문서 및 문서 폴더는 변환 중에 기존 스토리지에서 이동하지 않습니다. |
 | [기능을 사용할 수 없음](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, Workfront 문서 뷰어, 즐겨 찾는 문서 및 요청 문서는 경험의 일부가 아닙니다. | 기존 객체에는 이러한 기능이 유지됩니다. Workfront Proof은 새로운 투자를 받지 않으며 향후 릴리스에서 중단될 예정입니다. |
 | [저장소 할당량](#storage-quota) | 스토리지는 하드 캡 없이 라이선스가 부여된 사용자당 60GB로 레거시 Workfront 프로젝트 및 Adobe 클라우드 스토리지 프로젝트용으로 풀링됩니다. | 시스템 관리자는 설정 의 고객 정보 페이지에서 스토리지 사용량을 볼 수 있습니다. |
@@ -111,7 +111,7 @@ Adobe 클라우드 스토리지 프로젝트에는 다음 규칙이 적용됩니
 | 후행 문자 | 프로그램, 포트폴리오, 프로젝트, 템플릿, 작업, 문제 및 문서 폴더에는 마침표나 공백으로 끝나는 이름을 사용할 수 없습니다. |
 | 이름 길이 제한 | 개체 이름은 255자로 제한됩니다. |
 
-이름이 이러한 규칙과 충돌하는 경우 Workfront은 충돌을 해결하기 위해 자동으로 오브젝트의 이름을 바꿉니다.
+포트폴리오 또는 프로젝트 이름에 잘못된 문자를 입력하면 Workfront에서 자동으로 이름을 바꿉니다. 프로그램, 작업, 문제 또는 요청 이름에 잘못된 문자를 입력하면 Workfront에 오류가 표시됩니다.
 
 >[!TIP]
 >
