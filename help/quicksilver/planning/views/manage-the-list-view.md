@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 0%
 ---
 
@@ -127,6 +127,10 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
 ## 목록 보기 관리 {#manage-a-list-view}
 
+>[!NOTE]
+>
+>목록 보기를 사용하여 표시되는 일부 영역에는 이 섹션에서 설명하는 모든 요소가 있는 것은 아닙니다.
+
 Workfront Planning 목록 보기는 Workfront의 향상된 목록과 유사합니다. 향상된 보기의 요소 대부분은 Workfront Planning의 목록 보기에도 존재합니다.
 
 자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >보기가 시스템 전체에서 공유됩니다. 하나의 레코드 유형에 대한 프로젝트 보기를 만드는 경우 연결된 프로젝트를 표시하는 다른 레코드 유형에서 볼 수 있습니다.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">보기에 대한 사용자 지정 섹션을 만들 수 있습니다. 자세한 내용은 [레코드 보기 관리](/help/quicksilver/planning/views/manage-record-views.md)를 참조하십시오. </span>
 
-   1. 기존 보기의 이름 위로 마우스를 가져간 후 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 후 다음 중 하나를 클릭하십시오.
-      * 보기에 새 이름을 지정하려면 **이름 바꾸기**
-      * **공유**&#x200B;하여 다른 사용자와 보기를 공유할 수 있습니다. 다른 사용자가 나와 보기를 공유하면 보기 드롭다운 메뉴의 **공유 보기** 영역에 표시됩니다.
-      * 보기를 삭제하려면 **삭제**&#x200B;하십시오.
-      * **기본 설정으로 복사** <span class="preview"><!--or **Copy with my changes**</span>-->, 사용자와 공유된 원본 보기를 복사하는 대신 변경한 내용으로 보기를 복사합니다. 시스템 보기 및 공유 보기에서만 사용할 수 있습니다.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. 기존 보기의 이름 위로 마우스를 가져간 후 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 액세스하는 보기의 종류에 따라 다음 중 하나를 클릭하십시오.
+      * **이름 바꾸기**&#x200B;를 클릭하여 보기에 새 이름을 지정합니다. **내 보기**&#x200B;에만 사용할 수 있습니다.
+      * **공유**&#x200B;하여 다른 사용자와 보기를 공유할 수 있습니다. 다른 사용자가 나와 보기를 공유하면 보기 드롭다운 메뉴의 **공유 보기** 영역에 표시됩니다. **내 보기** 및 **공유 보기**&#x200B;에서 사용할 수 있습니다.
+      * 보기를 삭제하려면 **삭제**&#x200B;하십시오. **시스템 보기**&#x200B;에는 사용할 수 없습니다.
+      * 보기를 복사하려면 <span class="preview">**복사**&#x200B;하세요.</span>
+      * **기본 설정으로 복사** <span class="preview">또는 **내 변경 내용으로 복사**</span>&#x200B;를 클릭하여 나와 공유된 원본 보기를 복사하는 대신 변경한 내용으로 보기를 복사합니다. **시스템 보기** 및 **공유 보기**&#x200B;에서만 사용할 수 있습니다.
+      * <span class="preview">섹션으로 이동하여 기존 섹션이나 새로 만든 섹션으로 보기를 이동합니다. 자세한 내용은 [레코드 보기 관리](/help/quicksilver/planning/views/manage-record-views.md)를 참조하십시오. </span>
+
+
 
       >[!NOTE]
       >

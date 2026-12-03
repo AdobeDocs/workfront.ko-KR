@@ -4,7 +4,7 @@ description: 2027년 1분기 프로젝트 개선 사항
 author: Courtney
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a578d96ff128bff2f0edd13f6e44dff25926b651
+source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
 workflow-type: tm+mt
 source-wordcount: '355'
 ht-degree: 0%
@@ -15,6 +15,43 @@ ht-degree: 0%
 이 페이지에서는 미리보기 환경에 대한 2027년 1분기 릴리스의 프로젝트 개선 사항에 대해 설명합니다. 이러한 개선 사항은 언급된 대로 프로덕션 환경에서 사용할 수 있습니다.
 
 2027년 1분기 릴리스 주기에 이 시점에서 사용할 수 있는 모든 변경 사항 목록은 [2027년 1분기 릴리스 개요](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)를 참조하십시오.
+
+<!--
+
+## Project hierarchy now available
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+To make it easier to see the relationships between your portfolios, programs, projects, associated projects, and tasks, we've introduced project hierarchy. In the new Hierarchy area of a project, program, or portfolio, you can see a collapsible list of all associated projects, tasks, and issues (and programs, in a portfolio). You can filter, sort, or apply a view to the list; add or remove columns for object properties or KPIs; view time-phased KPIs for each object; and edit objects inline.
+
+For more information, see [View project hierarchy]().
+
+## Associate projects with a parent project
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now group related projects under a parent project to create object hierarchies that more closely represent the relationships between projects. For example, an agency can create a retainer project for a client, then create drawdown projects for individual deliverables and associate them with the retainer project. The associated projects can then draw from the resources and budget allotted to the retainer project.
+
+On the Associated projects page of a parent project, you can:
+
+* View all projects associated with the parent project.
+* Associate existing projects.
+* Create new associated projects from scratch or from a template.
+* Customize the list using filters, groupings, and views.
+
+You can have up to three layers of associated projects, and each associated project can have only one parent project.
+
+For more information, see [Associated projects](/help/quicksilver/manage-work/projects/manage-projects/associated-projects.md).
+
+-->
 
 ## 댓글 스레드 해결
 

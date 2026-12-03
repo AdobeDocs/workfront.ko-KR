@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning 요청을 제출하여 레코드 생성
@@ -197,7 +197,11 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* 하나 이상의 작업 영역을 볼 수 있는 액세스 권한이 있습니다.
 
-1. **어떤 요청을 제출하시겠습니까?** 요청 양식 목록을 열려면 막대를 사용합니다.
+1. **어떤 요청을 제출하시겠습니까?** 내부를 클릭합니다. 요청 양식 목록을 여는 대화 상자
+
+   또는
+
+   <span class="preview">미리 보기 환경에서 대화 상자 안의 **요청**&#x200B;을 클릭합니다. </span>
 1. 목록에서 요청 양식을 선택하거나 요청 양식 이름을 입력한 다음 목록에 표시될 때 선택합니다.
 
    창이 열리고 맨 위에 요청 양식 이름이 표시됩니다.

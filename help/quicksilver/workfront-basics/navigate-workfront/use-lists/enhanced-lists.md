@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3716'
+source-wordcount: '4290'
 ht-degree: 1%
 ---
 # 향상된 목록 사용
@@ -366,7 +366,7 @@ Last, under Scenario Planner
 
 보기를 공유할 때는 모든 보기 요소(열, 필터 및 그룹화)가 포함됩니다.
 
-사용자 정의 섹션을 만들 수도 있습니다. 자세한 내용은 이 문서에서 [보기에 대한 사용자 지정 섹션 만들기](#create-custom-sections-for-views) 섹션을 참조하십시오.
+<span class="preview">사용자 지정 섹션을 만들 수도 있습니다. 자세한 내용은 이 문서의 [보기에 대한 사용자 지정 섹션 만들기](#create-custom-sections-for-views) 섹션을 참조하십시오.</span>
 
 보기를 공유하려면:
 
@@ -389,6 +389,10 @@ Last, under Scenario Planner
 
 ### 보기 복사
 
+보기를 복사하는 데 사용하는 환경에 따라 다음 두 섹션에 설명된 다음 작업 중 하나를 수행합니다.
+
+#### 프로덕션 환경에서 보기 복사
+
 >[!NOTE]
 >
 >모든 고급 목록에 이 섹션에 설명된 모든 요소가 있는 것은 아닙니다.
@@ -405,14 +409,53 @@ Last, under Scenario Planner
    >
    >**기본 설정으로 복사** 옵션은 사용자와 공유된 보기를 변경한 경우에만 사용할 수 있습니다.
 
+<div class="preview">
+
+#### 미리보기 환경에서 보기 복사
+
+>[!NOTE]
+>
+>모든 고급 목록에 이 섹션에 설명된 모든 요소가 있는 것은 아닙니다.
+
+보기를 복사하는 방법에는 두 가지가 있습니다.
+
+* 원래 설정으로 뷰를 복사합니다. 이 복사 옵션은 **내 보기** 섹션에서 관리하는 보기와 시스템 보기 및 사용자와 공유된 보기와 같이 편집할 권한이 없는 보기에 대해 사용할 수 있습니다.
+
+  이 옵션은 보기에서 변경한 모든 설정을 제거하고 원래 설정을 복사합니다.
+
+* 수정한 보기를 복사합니다. 시스템 보기 및 사용자와 공유된 보기와 같이, 편집 권한이 없는 보기에 대해 이 복사 옵션을 사용할 수 있습니다.
+
+  이 옵션은 보기 설정에 적용한 모든 수정 사항을 복사합니다.
+
+원래 설정으로 뷰를 복사하려면 다음을 수행합니다.
+
+1. 보기 드롭다운에서 복사할 **시스템 보기**, **공유 보기** 또는 **내 보기**&#x200B;의 보기 위로 마우스를 가져간 후 **자세히** 메뉴 ![추가 메뉴](assets/more-icon.png)를 클릭하고 **복사**&#x200B;를 클릭합니다.
+
+   새 보기가 자동으로 만들어집니다. 복사된 보기의 이름이 `Original view name (copy)` 패턴을 따르며 보기의 **내 보기** 섹션에 표시됩니다.
+
+   이 보기의 소유자이며 이름을 바꾸고, 편집하고, 공유하거나 삭제할 수 있습니다. 원래 보기가 귀하와 공유되었고 해당 소유자에게 해당 보기에 대한 공유 액세스 권한이 제거되면 원본을 복사하여 만든 보기에 대한 액세스 권한이 계속 유지됩니다.
+
+   >[!NOTE]
+   >
+   >**복사** 옵션은 모든 보기에서 사용할 수 있습니다.
+
+수정 사항이 있는 뷰를 복사하려면 다음 작업을 수행하십시오.
+
+1. 보기 드롭다운에서 설정을 수정하고 복사하려는 **시스템 보기** 또는 **공유 보기**&#x200B;의 보기 위로 마우스를 가져간 후 **자세히** 메뉴 ![추가 메뉴](assets/more-icon.png)를 클릭하고 **내 변경 내용으로 복사**&#x200B;를 클릭합니다.
+
+   새 보기가 자동으로 만들어집니다. 복사된 보기의 이름이 `Original view name (copy)` 패턴을 따르며 보기의 **내 보기** 섹션에 표시됩니다.
+
+   이 보기의 소유자이며 이름을 바꾸고, 편집하고, 공유하거나 삭제할 수 있습니다. 원본 뷰의 소유자가 해당 뷰에 대한 공유 액세스를 제거하면 원본을 복사하여 만든 뷰에 대한 액세스 권한이 계속 유지됩니다.
+
+   >[!NOTE]
+   >
+   >**내 변경 내용과 함께 복사** 옵션은 시스템 보기 또는 나와 공유된 보기를 변경한 경우에만 사용할 수 있습니다.
+
+</div>
+
 <!--
-At release, replace "Copy a view" section above with this:
-
+Old info - replaced - Dec 3, 2026: 
 ### Copy a view
-
-Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
-
-#### Copy a view in the Production environment
 
 >[!NOTE]
 >
@@ -420,61 +463,17 @@ Depending on which environment you use to copy a view, do one of the following a
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
    You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
 
    >[!NOTE]
    >
-   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
-
-<div class="preview">
-
-#### Copy a view in the Preview environment
-
->[!NOTE]
->
->Not all enhanced lists have all the elements described in this section.
-
-There are two ways to copy a view:
-
-* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option removes any settings that you changed in the view and copies the original settings.
-
-* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option copies all modifications that you have made to the view settings.
-
-To copy a view with its original settings:
-
-1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy** option is available on all views.
-
-To copy a view with your modifications:
-
-1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
-
-</div>
-
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
 -->
+
 
 ### 보기 재설정
 
@@ -689,34 +688,32 @@ Workfront은 사전 정의된 그룹화를 제한적으로 제공하며 사용�
    * XLSX
 1. 파일을 저장할 위치를 찾은 다음 저장합니다.
 
-<!--
-
 <div class="preview">
 
-## Create custom sections for views
+## 보기를 위한 사용자 정의 섹션 만들기
 
 >[!NOTE]
 >
->Not all enhanced lists have all the elements described in this section.
+>모든 고급 목록에 이 섹션에 설명된 모든 요소가 있는 것은 아닙니다.
 
-In addition to the default sections that list views are organized by, you can add custom sections.
+목록 보기를 구성하는 기본 섹션 외에 사용자 정의 섹션을 추가할 수 있습니다.
 
-1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+1. (선택 사항) 만들었거나 나와 공유된 보기에서 보기 이름을 마우스로 가리킨 다음 **자세히** 메뉴 ![추가 메뉴](assets/more-icon.png) > **섹션으로 이동** > 섹션을 선택하여 보기를 다른 섹션으로 이동합니다
 
-   Or
+   또는
 
-   Click **New section** to create a section.
+   섹션을 만들려면 **새 섹션**&#x200B;을 클릭합니다.
 
-   The **New section** box opens.
-1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+   **새 섹션** 상자가 열립니다.
+1. (조건부) **새 섹션** 상자에서 섹션 이름을 추가한 다음 **만들기**&#x200B;를 클릭합니다.
 
 
-   The view you selected is placed under the new section. You can move views between sections any time.
-   Sections you create are visible only to you. Other users can create their own sections.
+   선택한 뷰가 새 섹션 아래에 배치됩니다. 언제든지 섹션 간에 뷰를 이동할 수 있습니다.
+   생성한 단면은 사용자에게만 표시됩니다. 다른 사용자는 자신의 섹션을 만들 수 있습니다.
 
-1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+1. (선택 사항) 구역 이름을 마우스로 가리키고 **자세히** 메뉴 ![추가 메뉴](assets/more-icon.png)를 클릭한 다음 **이름 바꾸기**&#x200B;를 클릭하여 구역 이름을 변경합니다.
 
 </div>
--->
+
 
 

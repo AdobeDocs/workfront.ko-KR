@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 2%
+source-wordcount: '1653'
+ht-degree: 1%
 ---
 # 레코드 보기 관리
 
-<!--
+<span class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >일부 보기 요소는 모든 보기에서 사용할 수 없습니다.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* 레코드 보기는 기본적으로 다음 섹션으로 구성됩니다.
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **내 보기**: 사용자가 만든 보기.
+  * **공유 보기**: 다른 사용자가 귀하와 공유한 보기.
+  * **시스템 보기**: 시스템에서 만든 보기입니다. 시스템 보기는 목록 보기에만 사용할 수 있습니다.
 
-    You cannot rename of modify default view sections. 
+  기본 보기 섹션의 이름은 변경할 수 없습니다.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* 보기에 대한 사용자 정의 섹션을 만들고 보기 또는 사용자와 공유된 보기를 사용자 정의 섹션으로 이동할 수 있습니다. 시스템 보기를 사용자 정의 보기로 이동할 수 없습니다.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## 레코드 보기 간의 유사성 및 차이점
 
@@ -284,6 +278,8 @@ Old:
 | 전체 화면으로 표시 | ✓ | ✓ | ✓ |  |
 | 보기에서 레코드 만들기 | ✓ | ✓ | ✓ | ✓ |
 | 연결별로 레코드 분류 |          | ✓ |    |  |
+| 보기 복사 또는 복제 | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">사용자 지정 섹션 보기</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## 보기 만들기 또는 편집 {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Old:
    * 타임라인
    * 캘린더
 
-1. 보기 유형을 선택한 다음 **만들기**&#x200B;를 클릭합니다. 새 보기가 드롭다운 메뉴 <!--<span class="preview">in the **My views** section</span>-->에 추가됩니다.
+1. 보기 유형을 선택한 다음 **만들기**&#x200B;를 클릭합니다. 새 보기가 **내 보기** 섹션</span>의 드롭다운 메뉴 <span class="preview">에 추가됩니다.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">공유 보기는 **공유 보기** 섹션 아래에 나열됩니다. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Old:
 
    ![보기 상자 만들기](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(선택 사항) 만들었거나 사용자와 공유된 보기에서 보기 이름을 마우스로 가리킨 다음 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png) > **섹션으로 이동** > 보기를 다른 섹션으로 이동할 섹션을 선택하십시오</span>
+
+   <span class="preview">또는</span>
+
+   <span class="preview">섹션을 만들려면 **새 섹션**&#x200B;을 클릭합니다.</span>
+
+   <span class="preview">**새 섹션** 상자가 열립니다.</span>
+
+1. <span class="preview">(조건부) **새 섹션** 상자에서 섹션의 이름을 추가한 다음 **만들기**&#x200B;를 클릭합니다.</span>
+
+   <span class="preview">![보기에 대한 새 섹션 상자](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">선택한 보기는 새 섹션 아래에 배치됩니다. 언제든지 섹션 간에 보기를 이동할 수 있습니다.</span>
+
+   <span class="preview">만든 섹션은 자신에게만 표시됩니다. 다른 사용자는 자신의 섹션을 만들 수 있습니다.</span>
+
+1. <span class="preview">(선택 사항) 구역 이름을 마우스로 가리키고 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **이름 바꾸기**&#x200B;를 클릭하여 구역 이름을 변경합니다.</span>
+
 1. (선택 사항) 기존 보기를 편집하려면 현재 보기 이름 오른쪽에 있는 드롭다운 메뉴를 클릭한 다음 **검색** 필드에 보기 이름을 입력하고 키보드에서 Enter 키를 누릅니다.
 
    >[!TIP]
@@ -382,7 +386,6 @@ Old:
    보기가 새 탭으로 표시됩니다. 보기가 만들어지거나 사용자와 공유될 때부터 시간 순서대로 표시됩니다.
 1. (선택 사항) 선택한 레코드 종류에 대한 모든 보기를 표시하려면 마지막 보기 옆의 **자세히** 메뉴 ![추가 삽입 아래쪽 아이콘 보기](assets/more-caret-down-icon-views.png)를 클릭합니다.
 
-   마지막 보기 탭 뒤에 **자세히** 메뉴 아래에 추가 보기가 표시됩니다. **자세히** 메뉴 옆의 숫자는 추가 보기 수를 표시합니다.
 1. (선택 사항) 보기가 만들어진 후 보기의 이름을 바꾸려면 보기 드롭다운 메뉴를 클릭한 다음 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png) > **이름 바꾸기**&#x200B;를 클릭하여 보기 이름을 업데이트합니다
 
    또는

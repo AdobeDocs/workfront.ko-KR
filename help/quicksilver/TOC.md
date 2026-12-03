@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
+source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
 workflow-type: tm+mt
-source-wordcount: '14791'
+source-wordcount: '14801'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -23,8 +23,10 @@ ht-degree: 2%
       * [2027년 1분기 애자일 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [2027년 1분기 AI 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [2027년 1분기 문서 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc}[2027년 1분기 Financial Management 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * [2027년 1분기 재무 관리 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [2027년 1분기 프로젝트 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
+      * [2027년 1분기 보고 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md)
+      * [2027년 1분기 개선 요청](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md)
       * [2027년 1분기 기타 개선 사항](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * 2026년 4분기 릴리스 {#release-26-q4}
       * [2026년 4분기 릴리스 개요](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)

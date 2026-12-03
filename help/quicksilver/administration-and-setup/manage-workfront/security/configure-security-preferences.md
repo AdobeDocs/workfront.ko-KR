@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 7%
 ---
 # 시스템 환경 설정 구성
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -160,6 +162,10 @@ Workfront 구현 중에 시스템 환경 설정을 구성하고, 그 이후에 �
      <tr>
       <td>벌크 편집에서 항상 필수 필드 적용</td>
       <td><p>오브젝트를 벌크 편집할 때 사용자가 필수 필드에 정보를 입력하도록 할지 여부를 선택할 수 있습니다.</p> <p>이 옵션을 선택한 경우 벌크 편집 모드로 저장하기 전에 필수 필드에 값이 있어야 합니다. 필수 필드에 벌크로 선택된 하나 이상의 객체에 대한 값이 없으면 저장할 수 없습니다.</p> <p>이 옵션을 선택하지 않으면 사용자가 필드를 수정할 때만 필수 필드가 적용됩니다. 필드가 수정되지 않으면 선택 사항으로 처리되고 확인되지 않습니다.</p></td>
+     </tr>
+     <tr>
+      <td><span class="preview">일괄 편집에서 고급 표시 논리 활성화</span></td>
+      <td><span class="preview"><p>오브젝트를 벌크 편집할 때 고급 표시 논리를 적용할지 여부를 선택할 수 있습니다. (이 옵션은 고급 표시 논리에만 적용됩니다. 이 논리 유형에 액세스하려면 조직이 Workflow Prime 이상의 패키지에 있어야 합니다.)</p> <p>이 옵션을 선택하면 개체를 대량 편집하는 동안 고급 표시 논리가 평가되고 적용됩니다. 필드의 가시성과 동작은 구성된 규칙 및 조건을 기반으로 동적으로 제어됩니다.</p> <p>이 옵션을 선택하지 않으면 대량 선택한 객체의 필드에 논리가 적용되지 않습니다.</p></span></td>
      </tr>
      <tr>
       <td role="rowheader">Admin Console에서 생성된 사용자의 액세스 수준</td>

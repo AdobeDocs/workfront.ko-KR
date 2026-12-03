@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 2%
 ---
 # 테이블 보기에서 레코드 내보내기
@@ -172,10 +172,10 @@ Old:
 
 테이블 뷰 또는 레코드 유형에서 정보를 내보내려면 다음을 수행합니다.
 
-1. 레코드 유형 페이지로 이동하고 표 보기 탭을 클릭합니다.
+1. 레코드 유형 페이지로 이동하여 보기 드롭다운 메뉴에서 표 보기를 클릭합니다.
 1. 다음 중 하나를 수행하십시오.
 
-   * 테이블 보기 탭의 이름을 마우스로 가리킨 다음 보기 이름의 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **내보내기**&#x200B;를 클릭합니다.
+   * 테이블 보기의 이름 위로 마우스를 가져간 다음 보기 이름 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **내보내기**&#x200B;를 클릭합니다.
 
    ![보기에 있는 기타 메뉴](assets/view-more-menu-with-duplicate-option.png)
 

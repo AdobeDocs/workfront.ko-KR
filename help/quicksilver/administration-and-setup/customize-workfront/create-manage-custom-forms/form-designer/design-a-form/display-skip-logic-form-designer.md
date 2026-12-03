@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 0%
 ---
 # 사용자 정의 양식 및 필드에 논리 규칙 추가
+
+{{preview-fast-release-general}}
 
 논리 규칙을 사용하면 양식의 필드를 추가로 사용자 지정할 수 있습니다.
 
@@ -196,6 +198,10 @@ ht-degree: 0%
 1. **고급 모드**&#x200B;를 켭니다.
 
    단순 표시 논리 모드를 지원하지 않는 필드 유형의 경우 이 옵션이 자동으로 켜질 수 있습니다.
+
+   >[!NOTE]
+   >
+   ><span class="preview">기본 표시 논리가 이미 필드에 적용된 경우 고급 모드를 켜면 기존 기본 논리가 자동으로 고급 표시 논리 수식으로 변환됩니다. 논리를 다시 만들 필요가 없습니다.</span>
 
    ![표시 논리에 대한 고급 모드](assets/advanced-display-logic-blank-editor.png)
 

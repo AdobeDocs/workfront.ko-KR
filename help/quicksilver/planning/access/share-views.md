@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 1%
 ---
 # 보기 공유
@@ -259,7 +259,7 @@ Old:
 
 1. **저장**&#x200B;을 클릭합니다.
 
-   보기를 공유한 사용자는 인앱 및 이메일 알림을 모두 수신합니다. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   보기를 공유한 사용자는 인앱 및 이메일 알림을 모두 수신합니다. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. 복사한 링크를 다른 사용자와 공유합니다. 링크를 받은 사용자는 활성 사용자여야 하며 레코드 유형 페이지에 액세스하여 선택한 보기에 표시할 수 있도록 Workfront에 로그인해야 합니다.
 
@@ -293,9 +293,9 @@ Workfront Planning에서 보기를 공개적으로 공유하려면 다음을 수
 
    그러면 레코드 유형 페이지가 열립니다.
 
-1. 보기 탭에서 다음 중 하나를 수행합니다.
+1. 보기 드롭다운 메뉴에서 다음 중 하나를 수행합니다.
 
-   * 공유하려는 보기의 탭 이름을 마우스로 가리킨 다음 보기 이름 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **공유**&#x200B;를 클릭합니다.
+   * 공유할 보기의 보기 이름을 마우스로 가리킨 다음 보기 이름 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **공유**&#x200B;를 클릭합니다.
 
    ![공유 옵션으로 확장된 보기에 대한 추가 메뉴](assets/more-menu-for-views-expanded-with-share-option.png)
    * **공유** > **현재 보기 공유**&#x200B;를 클릭합니다.
@@ -390,9 +390,9 @@ Workfront Planning에서 보기를 공개적으로 공유하려면 다음을 수
 {{step1-to-planning}}
 
 1. 공유를 중지할 보기를 가진 작업 영역을 연 다음 레코드 유형 카드를 클릭합니다. 그러면 레코드 유형 페이지가 열립니다.
-1. 보기 탭에서 다음 중 하나를 수행합니다.
+1. 보기 드롭다운 메뉴에서 다음 중 하나를 수행합니다.
 
-   * 공유하려는 보기의 탭 이름을 마우스로 가리킨 다음 보기 이름 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **공유**&#x200B;를 클릭합니다.
+   * 공유할 보기 이름 위로 마우스를 가져간 후 보기 이름 오른쪽에 있는 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **공유**&#x200B;를 클릭합니다.
 
    * **공유** > **현재 보기 공유**&#x200B;를 클릭합니다.
 

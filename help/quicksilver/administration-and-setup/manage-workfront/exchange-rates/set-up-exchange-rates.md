@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '1085'
 ht-degree: 3%
 ---
 # 환율 설정
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -105,7 +107,13 @@ Adobe Workfront 관리자는 Workfront에서 통화 환율을 설정할 수 있�
      >
      >기본 통화는 목록 정렬 방식에 관계없이 항상 목록에 먼저 표시됩니다.
 
-1. (선택 사항) 통화를 삭제하려면 통화 이름 옆에 있는 확인란을 선택하고 화면 하단의 작업 표시줄에서 **삭제**&#x200B;를 선택합니다. 기본 통화는 삭제할 수 없습니다.
+1. <span class="preview">(선택 사항) 환율에 사용할 통화를 비활성화하려면 통화 이름 옆에 있는 확인란을 선택하고 화면 하단의 작업 표시줄에서 **비활성화**&#x200B;를 선택한 다음 확인 상자에서 **비활성화**&#x200B;를 클릭합니다. 기본 통화를 비활성화할 수 없습니다.</span>
+
+   <span class="preview">통화를 삭제하는 대신 비활성화하면 나중에 다시 활성화할 수 있습니다. 비활성화된 통화는 목록에 표시되지 않으며, 비활성화된 통화는 프로젝트의 기본 통화로 설정할 수 없습니다. 비활성화 전 통화 및 환율로 프로젝트가 설정된 경우 해당 통화는 프로젝트에 남아 있습니다.</span>
+
+   <span class="preview">비활성화된 통화에서는 **활성** 상자를 선택 취소됨으로 표시합니다. 통화를 다시 활성화하려면 통화 이름 옆에 있는 확인란을 선택하고 화면 하단의 작업 표시줄에서 **활성화**&#x200B;를 선택한 다음 확인 상자에서 **활성화**&#x200B;을 클릭합니다.</span>
+
+1. (선택 사항) 통화를 삭제하려면 통화 이름 옆에 있는 확인란을 선택하고 화면 하단의 작업 표시줄에서 **삭제**&#x200B;를 선택한 다음 확인 상자에서 **삭제**&#x200B;를 클릭합니다. 기본 통화는 삭제할 수 없습니다.
 
 ## 통화 환율에 대한 유효 일자 설정
 

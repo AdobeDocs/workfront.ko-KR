@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 7%
 ---
 # 레이아웃 템플릿을 사용하여 고정된 페이지 사용자 지정
+
+{{preview-fast-release-general}}
 
 레이아웃 템플릿에서 사용자가 Adobe Workfront의 맨 위에서 항상 사용할 수 있도록 하려는 페이지를 고정할 수 있습니다. 기본 메뉴 ![기본 메뉴 아이콘](assets/main-menu-icon-left-nav.png)을 통해 액세스하는 페이지 또는 대시보드일 수 있습니다.
 
@@ -109,6 +111,11 @@ ht-degree: 7%
      * 사용자
      * 블루프린트
      * 계획 수립
+     * <span class="preview">사용자 지정 응용 프로그램</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">사용자 지정 응용 프로그램을 별도로 만들어야 기본 메뉴 옵션으로 사용할 수 있습니다. 자세한 내용은 [Adobe App Builder을 사용하여 Workfront용 사용자 지정 응용 프로그램 만들기](/help/quicksilver/app-builder/app-builder.md).</span>를 참조하십시오.
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ ht-degree: 7%
      >
      >* Workfront Planning에 대한 자세한 내용은 [Adobe Workfront Planning 시작](/help/quicksilver/planning/general/planning-overview.md)을 참조하십시오.
 
-   * **대시보드 추가**&#x200B;를 클릭합니다
-     * &#x200B;<!--**Quick link name**-->**사용자 지정 이름** 필드에 수사적 이름을 입력하십시오.
-     * **대시보드 추가** 필드 <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->에서 대시보드를 선택하십시오.
+   * **대시보드 추가**&#x200B;를 클릭합니다.
+     * **빠른 링크 이름** 필드에 수사적 이름을 입력하십시오.
+     * 대시보드 유형을 선택한 다음 대시보드를 선택합니다.
      * **추가를 클릭합니다**.
 
 1. 다른 페이지를 고정하려면 이전 단계를 반복합니다.
 
-1. (선택 사항) 핀을 이동하려면 핀 위로 마우스를 가져간 후 핀 이름 옆에 있는 기타 메뉴 아이콘 ![기타 아이콘](assets/more-icon.png)을 클릭한 다음 **왼쪽으로 이동** 또는 **오른쪽으로 이동**&#x200B;을 클릭하여 선택한 방향으로 핀을 이동하거나 **맨 앞으로 이동**&#x200B;을 클릭하여 핀을 맨 왼쪽 위치로 이동합니다.
+1. (선택 사항) 고정된 페이지의 이름을 바꾸고, 순서를 변경하고, 제거하려면 다음을 수행합니다.
 
-1. (선택 사항) 핀 이름을 바꾸려면 핀 위로 마우스를 가져간 후 핀 이름 옆에 있는 기타 메뉴 아이콘 ![기타 아이콘](assets/more-icon.png)을 클릭한 다음 **핀 이름 바꾸기**&#x200B;를 클릭합니다. 새 이름을 입력한 다음 **저장**&#x200B;을 클릭합니다.
+   1. 고정 항목 행에서 기타 메뉴 아이콘 ![기타 아이콘](assets/more-icon.png)을 클릭하고 **고정 항목 관리**&#x200B;를 선택합니다.
+   1. **고정 항목 관리** 상자에서 다음 중 하나 이상을 실행하십시오.
 
-1. (선택 사항) 핀을 삭제하려면 핀 위로 마우스를 가져간 후 핀 이름 옆에 있는 기타 메뉴 아이콘 ![기타 아이콘](assets/more-icon.png)을 클릭한 다음 **핀 제거**&#x200B;를 클릭합니다.
+      * 고정된 페이지의 이름을 바꾸려면 **편집** 아이콘을 클릭하십시오. 새 이름을 입력하고 확인 표시 아이콘을 클릭하여 확인합니다.
+      * 고정된 페이지를 표시할 순서대로 끌어서 놓습니다.
+      * 목록에서 고정된 페이지를 제거하려면 **삭제** 아이콘을 클릭하십시오.
 
 1. 레이아웃 템플릿을 계속 사용자 지정합니다. 언제든지 **적용**&#x200B;을 클릭하여 진행 상황을 저장할 수 있습니다.
 

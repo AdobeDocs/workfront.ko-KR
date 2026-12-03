@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1272'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning 액세스 개요
@@ -40,11 +40,11 @@ ht-degree: 1%
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
+
+<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ Workfront Planning을 사용하려면 다음 액세스 권한이 있어야 합�
    <tr>
    <td role="rowheader"><p>레이아웃 템플릿</p></td>
    <td> 
-   <p>Planning Standard 사용자 및 관리자는 기본적으로 계획 영역이 활성화되어 있습니다.</p>
-   <p> 워크플로 조명 또는 계획 기여자 라이선스가 있는 사용자에게 다음 영역에 계획 옵션이 포함된 레이아웃 템플릿을 할당해야 합니다.</p>
-   <ul><li>메인 메뉴</li>
-   <li>프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널</li>
-   </ul>   
+   <p>프로덕션 환경에서:</p>
+   <ul><li>Workflow Standard 사용자 및 관리자는 기본적으로 계획 영역을 사용할 수 있습니다</li>
+   <li><p> 워크플로 표시등 또는 기여자 라이선스가 있는 사용자에게는 기본 메뉴와 프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널에 있는 계획 옵션이 포함된 레이아웃 템플릿을 할당해야 합니다</li></ul>
+
+<div class="preview">
+
+<p>미리보기 환경에서:</p>
+   <ul><li>Planning Standard 사용자 및 관리자는 기본적으로 계획 영역이 활성화되어 있습니다</li>
+   <li><p> Planning Light 또는 기여자 라이선스가 있는 사용자에게는 프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널과 기본 메뉴에 Planning 옵션이 포함된 레이아웃 템플릿을 할당해야 합니다</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ Adobe Workfront 라이선스 유형은 Workfront Planning 라이선스 유형 �
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-표준 사용자 및 시스템 관리자는 기본적으로 다음 영역에서 계획 영역을 사용할 수 있습니다.
+다음과 같은 시나리오가 있습니다.
 
-* 메인 메뉴
-* 프로젝트, 포트폴리오 또는 프로그램의 왼쪽 패널
+* 프로덕션 환경에서:
 
-다른 Workfront 라이센스가 있고 Workfront Planning 작업에 기여해야 하는 경우 시스템 관리자가 계획 영역을 추가해야 합니다.
+  * Workflow Standard 또는 System Administrator 라이선스가 있는 사용자는 기본적으로 다음 영역에서 계획 영역을 사용할 수 있습니다.
 
-관리자는 사용자를 수정하여 레이아웃 템플릿에 할당함으로써 다음 영역에 Planning 옵션을 추가할 수 있습니다.
+    * 메인 메뉴
+    * 프로젝트, 포트폴리오 또는 프로그램의 왼쪽 패널
 
-* 메인 메뉴
-* 랜딩 페이지
-* 프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널
-* 고정 항목
+  * 다른 모든 Workflow 라이선스 사용자의 경우, Workfront 관리자는 사용자를 수정하고 레이아웃 템플릿에 할당하여 다음 영역에 계획 옵션을 추가할 수 있습니다.
+
+    * 메인 메뉴
+    * 랜딩 페이지
+    * 프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널
+    * 고정 항목
+
+<div class="preview">
+
+* 미리보기 환경에서 워크플로 라이선스는 Planning에 대한 액세스 권한을 결정하지 않습니다. 대신 다음 사용자는 Planning 라이선스 및 할당된 레이아웃 템플릿에 따라 Planning에 대해 다음과 같은 액세스 권한을 가질 수 있습니다.
+
+  * Planning에 대한 모든 사용자의 액세스 권한은 할당된 레이아웃 템플릿에 의해 결정됩니다. 할당된 레이아웃 템플릿에 Planning 영역이 포함된 경우 Planning 라이선스에 관계없이 Planning에 액세스합니다.
+  * 사용자에게 레이아웃 템플릿이 할당되지 않은 경우 Workfront은 Planning 라이선스에 따라 Planning 영역에 액세스할 수 있는 사용자를 결정합니다.
+
+    * Planning Standard 또는 System Administrator 라이센스가 있는 사용자는 기본적으로 다음 영역에서 Planning 영역을 사용할 수 있습니다.
+
+      * 메인 메뉴
+      * 프로젝트, 포트폴리오 또는 프로그램의 왼쪽 패널
+
+    * 다른 모든 Planning 라이선스 사용자는 기본적으로 Planning 액세스 권한이 없습니다. 다음 영역에 대한 액세스 권한이 포함된 레이아웃 템플릿에 할당해야 합니다.
+
+      * 메인 메뉴
+      * 랜딩 페이지
+      * 프로젝트, 포트폴리오 및 프로그램의 왼쪽 패널
+      * 고정 항목
+
+
+</div>
 
 Workfront 인스턴스 사용자로부터 Workfront Planning 영역을 추가하거나 제거하려면 다음을 수행합니다.
 

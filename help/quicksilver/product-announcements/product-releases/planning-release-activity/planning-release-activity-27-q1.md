@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bcd87200467aa7f62af4c4c54f692b174ab3e517
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '1848'
+source-wordcount: '4010'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning의 2027년 1분기 릴리스 활동
@@ -28,6 +28,330 @@ ht-degree: 0%
 이 문서에서는 2027년 1분기 릴리스 동안 Workfront Planning에 대해 릴리스되는 기능에 대해 설명합니다.
 
 Adobe Workfront Planning에 대해 릴리스된 모든 기능 목록을 보려면 [Adobe Workfront Planning 릴리스 활동: 문서 색인](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)을 참조하십시오.
+
+## 양식 빌더에서 요청 양식 제목 및 설명 편집 권한
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 2일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 요청 양식의 제목과 설명을 양식 빌더에서 직접 편집할 수 있으므로 양식 제목의 기타 메뉴에서 열 별도의 편집 상자가 없습니다.
+
+자세한 내용은 [Adobe Workfront Planning에서 요청 양식 만들기 및 관리](/help/quicksilver/planning/requests/create-request-form.md)를 참조하십시오.
+
+## 승인된 요청에서 계획 레코드를 생성할 수 없을 때 더 명확한 피드백
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 2일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+다른 레코드에서 일대일로 연결된 항목을 이미 사용하고 있기 때문에 승인된 요청에서 계획 레코드를 만들 수 없는 경우, Workfront은 이제 요청자에게 이를 알리고 그 이유를 설명합니다. 충돌을 일으킨 계획 참조 필드는 요청에서 강조 표시되므로 요청자가 요청을 편집하고 다른 옵션을 선택할 수 있습니다.
+
+## 새 요청 경험을 위한 재구성된 요청 랜딩 페이지
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 2일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+새 요청 경험을 사용할 때 요청 랜딩 페이지에 다음과 같은 사항이 개선되었습니다.
+
+* 페이지 머리글의 디자인 및 느낌 재지정
+* 이제 요청 양식을 찾기 위한 검색 상자에 **+ 요청** 단추가 있습니다.
+
+자세한 내용은 [레코드를 만들도록 Adobe Workfront Planning 요청 제출](/help/quicksilver/planning/requests/submit-requests.md)을 참조하십시오.
+
+## GenStudio 활성화의 기본 브랜드 연결 필드
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 3일
+>모두를 위한 프로덕션: 2026년 12월 3일
+>[!BADGE 일정 해제]{type=Neutral}
+
+>[!NOTE]
+>
+>이 기능은 Adobe GenStudio for Performance Marketing에 액세스하는 고객이 사용할 수 있습니다.
+
+활성화 레코드 유형에는 이제 기존 브랜드 필드를 대체하는 기본 브랜드 연결 필드가 포함됩니다. 기존 브랜드 값이 새 필드로 자동으로 마이그레이션되고 기존 필드가 환경에서 제거됩니다. 작업이 필요하지 않습니다.
+
+## 이제 Workfront MCP 서버를 통해 계획 캘린더 및 타임라인 이벤트를 사용할 수 있습니다.
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 Workfront MCP 서버의 Planning 달력 도구를 사용하여 Workfront Planning 달력, 휴일 및 사용자 정의 이벤트를 만들고 관리할 수 있습니다. 이러한 도구는 Claude, Copilot 및 기타 AI 장비를 포함한 모든 MCP 호환 AI 클라이언트에서 작동합니다.
+
+자세한 내용은 [Adobe Workfront MCP 서버 도구](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)를 참조하십시오.
+
+## 사용자 지정 이벤트 및 휴일 구성
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 시스템 관리자는 회사에서 Workfront Planning 패키지를 구입한 경우 설정 영역에서 공유 이벤트 달력을 설정할 수 있습니다. 여기에는 지역 공휴일, 회계 분기 및 사용자 지정 이벤트 달력이 포함됩니다. 사용자 지정 이벤트는 CSV 또는 Excel 파일에서 일괄로 가져올 수 있습니다. 휴일 및 사용자 지정 이벤트는 Workfront에서 표시되지 않습니다. 조직 전체의 Planning 타임라인 및 달력 보기에서만 볼 수 있습니다.
+
+자세한 내용은 [사용자 지정 분기, 날짜 및 이벤트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)을 참조하십시오.
+
+## 레코드 사용 권한에 세부 기간을 추가하고 레코드 유형의 레코드 설정 영역을 다시 디자인합니다.
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 레코드를 공유할 때 **초대된 사용자만 액세스** 옵션을 사용하여 레코드에 대한 권한이 있는 사용자를 제한할 수 있습니다. 작업 영역 권한이 있는 사용자만 레코드에 추가할 수 있습니다.
+
+이 개선 이전에는 작업 영역의 모든 사용자가 기본적으로 모든 레코드에 대한 보기 권한이 있었습니다.
+
+이 업데이트의 일부로 다음 업데이트도 수행했습니다.
+
+* 레코드에 기본 권한을 부여하기 위해 레코드 유형의 레코드 설정 영역을 다시 디자인했습니다.
+* 레코드에 기본 권한을 부여하기 위해 작업 영역의 레코드 유형 영역을 제거했습니다.
+
+자세한 내용은 [레코드 공유](/help/quicksilver/planning/access/share-records.md) 및 [레코드에 대한 기본 권한 설정](/help/quicksilver/planning/access/set-default-record-permissions.md)을 참조하십시오.
+
+## Planning에서 재무 필드를 편집하는 데 필요한 재무 데이터
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 사용자가 액세스 수준에서 재무 데이터에 액세스해야 Workfront Planning에서 재무 필드를 관리할 수 있습니다.
+
+Workfront Planning에서 통화 필드를 만들거나 편집할 때 필드를 관리하는 데 필요한 재무 데이터 액세스 수준을 지정할 수 있는 새로운 설정이 있습니다. 추가 액세스가 필요하지 않은 옵션이 있습니다.
+
+>[!NOTE]
+>
+>이 설정은 통화 필드에만 사용할 수 있습니다.
+
+자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)를 참조하십시오.
+
+## 제출된 요청에 대한 요청자 이외의 사용자에 대한 추가 권한
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 Workspace 관리자는 요청자가 아닌 사용자가 제출한 요청에 액세스할 수 있는 권한을 정의할 수 있습니다.
+
+요청 양식의 권한 영역을 편집하여 양식을 사용하여 제출된 요청에 대한 다른 사용자의 추가 액세스 권한을 정의할 수 있습니다.
+
+작업 공간 사용자 또는 시스템의 다른 사용자, 그룹, 팀, 작업 역할 또는 회사에 권한을 부여할 수 있습니다. 요청 대기열에 정의되면 요청이 제출될 때 권한이 자동으로 부여되고 모든 권한 변경 사항은 새 요청에만 적용됩니다.
+
+이 개선 이전에는 요청자에게만 권한을 부여할 수 있었습니다.
+
+자세한 내용은 [Adobe Workfront Planning에서 요청 양식 만들기 및 관리](/help/quicksilver/planning/requests/create-request-form.md)를 참조하십시오.
+
+## 이제 사용자 지정 레이아웃 템플릿이 할당되지 않은 경우 주 메뉴에서 계획 가시성이 Planning 라이선스를 따릅니다.
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+Workfront Planning과 Workflow를 모두 사용하는 조직의 경우, 이제 할당된 레이아웃 템플릿이 없는 사용자에게 Workflow 라이선스가 아닌 Planning 라이선스에 따라 기본 메뉴에 Planning이 표시됩니다.
+
+Planning Standard 라이센스가 있는 사용자는 Workflow Light를 포함하여 워크플로 라이센스 유형에 관계없이 Planning을 볼 수 있습니다. Planning Contributor 라이센스가 있거나 Planning 라이센스가 없는 사용자는 기본 메뉴에 Planning이 표시되지 않습니다. 액세스하려면 계획 영역을 포함하는 레이아웃 템플릿이 필요합니다.
+
+레이아웃 템플릿이 할당된 사용자는 영향을 받지 않습니다. 기존 메뉴 구성은 계속 적용됩니다.
+
+자세한 내용은 [Adobe Workfront Planning 액세스 개요](/help/quicksilver/planning/access/access-overview.md)를 참조하십시오.
+
+## 숫자 및 한 줄 텍스트 필드에 대한 고유 값
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 필드를 만들거나 기존 필드를 편집할 때 숫자 및 한 줄 텍스트 필드 값을 고유하게 만들 수 있습니다. 가져오기, 요청 양식 및 Workfront MCP 서버 사용 시 등을 포함하여 중복 값이 있는 필드에 플래그가 지정되고 거부됩니다. 빈 값은 무시됩니다. 레코드의 세부 정보 페이지에서 중복이 식별되지 않습니다.
+
+자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)를 참조하십시오.
+
+## 보조 작업 영역의 글로벌 레코드 종류에 필드 만들기
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 기존 글로벌 레코드 유형을 사용하여 만든 레코드 유형에 새 필드를 추가할 수 있습니다. 레코드 유형을 추가한 보조 작업 영역에서 필드를 만들 수 있습니다.
+
+이러한 필드는 보조 작업 공간에 고유하며 중앙 집중식 레코드 유형이 있는 원래 작업 공간이나 이 필드를 사용하는 다른 보조 작업 공간에는 표시되지 않습니다.
+
+>[!NOTE]
+>
+>보조 작업 영역에서 공유한 보기에 해당 작업 영역에서 만든 필드가 포함되어 있는 경우 다른 작업 영역에서 해당 보기에 액세스할 수 없습니다. 기본 작업 영역에서 생성된 필드만 다른 작업 영역에서 볼 수 있습니다.
+
+자세한 내용은 [작업 영역 간 레코드 형식 개요](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)를 참조하십시오.
+
+## 이제 글로벌 레코드 유형에 대한 필드 제한이 작업 영역별로 계산됩니다
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 글로벌 레코드 유형에 대한 필드 제한이 레코드 유형이 속한 작업 영역에 따라 설정됩니다.
+
+이 업데이트에서는 다음과 같은 제한이 구현됩니다.
+
+* 글로벌 레코드 유형은 원래 작업 공간에 최대 500개의 필드를 포함할 수 있습니다.
+* 글로벌 레코드 유형은 보조 작업 공간에 최대 100개의 로컬 필드를 포함할 수 있습니다. 글로벌 레코드 유형은 원래 작업 공간의 필드도 표시합니다.
+* 글로벌 레코드 유형은 100개의 작업 공간으로 가져올 수 있습니다.
+
+전체 제한 사항 외에도 각 레코드 종류가 허용되는 조회, 긴 텍스트 및 연결 필드 수에 대한 제한이 있습니다. 이러한 제한은 변경되지 않습니다.
+
+자세한 내용은 [작업 영역 간 레코드 형식 개요](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md) 및 [Adobe Workfront Planning 개체 제한 개요](/help/quicksilver/planning/general/limitations-overview.md)를 참조하십시오.
+
+## 하나의 레코드 종류에 대한 레코드 수 증가
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+Planning은 이제 성능이 향상된 최대 100,000개의 레코드를 포함하는 레코드 유형을 지원합니다. 이제 계획 보기는 점진적으로 정보를 로드하므로 많은 수의 레코드가 있는 레코드 유형에서도 보기가 빠르고 신속하게 응답합니다.
+
+다음은 Planning 패키지에 따라 하나의 레코드 유형에 대한 새 레코드 제한입니다.
+
+* Planning의 경우 선택: 레코드 25,000개
+* Planning Prime의 경우: 50,000개의 레코드
+* Planning Ultimate의 경우: 레코드 10만 개
+
+이 개선 이전에는 모든 패키지에 대한 제한이 25,000개의 레코드였습니다.
+
+자세한 내용은 [Adobe Workfront Planning 개체 제한 사항 개요](/help/quicksilver/planning/general/limitations-overview.md)를 참조하십시오.
+
+## 테이블 보기의 그룹화에 사용할 수 있는 필드 집계기
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 테이블 보기의 그룹화된 레코드에는 각 그룹화에 대한 요약 행과 집계자를 사용할 수 있는 각 열에 대한 전체 요약이 표시됩니다. 그룹화 및 그랜드 요약은 동일한 집계자를 사용하며 중첩된 그룹화는 모든 하위 레코드를 포함하는 자체 요약을 가져옵니다. 집계자는 레코드를 필터링, 검색, 다시 그룹화 또는 편집할 때 자동으로 업데이트됩니다.
+
+자세한 내용은 [테이블 보기 관리](/help/quicksilver/planning/views/manage-the-table-view.md)를 참조하십시오.
+
+## 표 보기용으로 확장된 리치 텍스트 편집기
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 서식 있는 텍스트 셀을 더 큰 편집기로 확장하여 긴 단락 필드를 읽고 편집할 수 있습니다. 셀 편집기에서 **편집기 확장** 아이콘을 선택하여 서식 지정 도구 모음 및 문자 제한을 사용하여 보기를 엽니다. 변경 사항을 저장하여 필드에 적용해야 합니다. 편집 권한이 없는 필드의 편집기 상자가 읽기 전용 보기로 열립니다.
+
+자세한 내용은 [레코드 편집](/help/quicksilver/planning/records/edit-records.md)을 참조하세요.
+
+## Workfront Planning에서 보기를 구성하기 위한 사용자 정의 섹션 추가
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+보기를 보다 효율적으로 구성할 수 있도록 Planning의 보기 목록에 다음 섹션을 추가했습니다.
+
+* 직접 만든 보기를 표시하려면 **내 보기**&#x200B;를 클릭하세요. 이전에는 내 보기를 목록 보기에서 사용할 수 있었습니다. 이제 모든 레코드 보기에 사용할 수 있습니다.
+* 나와 공유된 보기를 **공유 보기**&#x200B;합니다. 이전에는 공유 보기를 목록 보기에서 사용할 수 있었습니다. 이제 모든 레코드 보기에 사용할 수 있습니다.
+
+또한 이제 보기를 이동하거나 사용자와 공유된 보기를 이동할 수 있는 사용자 정의 섹션을 만들 수 있습니다. 시스템 보기(목록 보기에만 사용 가능)는 이동할 수 없습니다.
+
+자세한 내용은 [레코드 보기 관리](/help/quicksilver/planning/views/manage-record-views.md)를 참조하십시오.
+
+## 목록 보기 복사 변경 사항
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+목록 보기의 보기를 복사하는 기능을 다음과 같이 업데이트했습니다.
+
+* 새 옵션 **복사**&#x200B;를 사용하면 편집 권한이 없는 보기를 복사할 수 있습니다. 여기에는 시스템 보기 또는 사용자와 공유되는 보기가 포함될 수 있습니다. 복사 옵션은 항상 원래 보기 설정을 복사하며 보기에 대한 변경 내용을 포함하지 않습니다. 복사된 보기가 내 보기에 저장됩니다.
+* **기본 설정을 사용하여 복사**&#x200B;에 대한 옵션 이름이 **내 변경 내용을 사용하여 복사**&#x200B;로 변경되었습니다. 이 옵션은 변경한 시스템 보기 또는 변경한 사용자와 공유된 보기에서만 사용할 수 있습니다. 복사된 보기가 내 보기에 저장됩니다.
+* 이제 관리하는 보기를 복사할 수 있습니다. 이전에는 가능하지 않았습니다.
+
+이 기능은 Planning에 있는 레코드의 프로젝트 연결 페이지에서 사용할 수 있습니다.
+
+자세한 내용은 [Adobe Workfront Planning에서 목록 보기 관리](/help/quicksilver/planning/views/manage-the-list-view.md)를 참조하십시오.
+
+<!--
+
+## Filter date fields by relative dates in Planning list views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in Planning list views.
+
+These options display in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for filters in the list view in Planning.
+
+For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
+
+## Workfront 개체에 대한 필터 연결된 레코드 필드
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 2일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 Planning에서 연결된 필드로 추가할 때 특정 기준을 충족하는 Workfront 객체 유형을 필터링할 수 있습니다.
+
+필터링 기준을 충족하는 Workfront 개체만 레코드를 편집할 때 연결된 필드에 옵션으로 표시됩니다.
+
+이 기능을 위해 프로젝트, 포트폴리오, 프로그램, 그룹, 회사 등의 Workfront 개체 유형을 연결할 때 새 연결 탭에 새 **필터링 규칙 기록** 옵션을 추가했습니다. 이 개선 이전에는 두 개의 레코드 유형을 연결할 때만 필터를 사용할 수 있었습니다.
+
+자세한 내용은 [레코드 종류 연결](/help/quicksilver/planning/architecture/connect-record-types.md)을 참조하세요.
+
+## 작업 영역을 &quot;내가 진행 중인 작업 영역&quot;의 맨 위에 고정
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 2일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 가장 많이 사용하는 작업 공간을 고정하여 &quot;내가 진행 중인 작업 공간&quot; 페이지에 가장 먼저 나타나도록 할 수 있습니다. 고정된 작업 영역은 고정된 순서대로 맨 위에 표시되고 다른 모든 작업 영역은 알파벳순으로 표시됩니다. 순서를 변경하거나 재설정하려면 작업공간을 고정 해제하고 다시 고정하십시오.
+
+자세한 내용은 [작업 영역 편집](/help/quicksilver/planning/architecture/edit-workspaces.md)을 참조하십시오.
 
 ## 새 Workfront 템플릿: AEM 워크플로우로 프로젝트 만들기 및 여러 레코드 만들기
 
@@ -127,20 +451,6 @@ Adobe Workfront Planning에 대해 릴리스된 모든 기능 목록을 보려�
 
 자세한 내용은 [테이블 보기 관리](/help/quicksilver/planning/views/manage-the-table-view.md)를 참조하십시오.
 
-<!--
-
-## Record-level permissions - restricted access to records
-
-PLACEHOLDER: The release note field on the Workfront task points to an anchor story that no longer exists, so there is no description yet. Add the description and help link before unhiding.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
--->
-
 ## 작업 영역 간 연결이 해제된 경우 보조 작업 영역에서 연결된 글로벌 레코드 유형의 연결 레코드 허용
 
 >[!NOTE]
@@ -170,54 +480,6 @@ PLACEHOLDER: The release note field on the Workfront task points to an anchor st
 레코드 수는 빠른 검색 상자 왼쪽, 테이블, 타임라인 또는 목록 보기의 오른쪽 상단 모서리에 표시됩니다.
 
 자세한 내용은 [테이블 보기 관리](/help/quicksilver/planning/views/manage-the-table-view.md)를 참조하십시오.
-
-<!--
-
-## Field aggregators available for groupings in the table view
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Grouped records in the table views now show a summary row for each grouping, plus a grand total for the full table. Groupings and the grand total use the same summary functions, and nested groupings get their own summaries that include all child records. Aggregators update automatically as you filter, search, regroup, or edit records.
-
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-## Add sections to organize Planning views
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the Workfront Planning View dropdown menu to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
-
--->
-
-<!--
-
-## Filters for Workfront objects connected record fields
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now filter for certain Workfront object types that meet a filter criteria when you add them as a connected field in Planning.
-
-Only those Workfront objects that meet your filtering criteria will display as options in connected fields when editing a record.
-
-For this feature, we added a new Record filtering rules option in the New connection tab when connecting the following Workfront object types: projects, portfolios, programs, groups, companies. Prior to this enhancement, filters were available only when connecting two record types.
-
-For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).
-
--->
 
 ## 조회 필드 번호 제한
 
@@ -299,28 +561,6 @@ For more information, see [Configure business rules](/help/quicksilver/planning/
 * 타임라인 보기에서 빠른 검색을 적용할 때 발견된 항목이 1000개가 넘는 경우 타임라인 하단의 추가 로드 를 클릭하여 검색과 일치하는 더 많은 레코드를 표시할 수 있습니다.
 
 자세한 내용은 [테이블 보기 관리](/help/quicksilver/planning/views/manage-the-table-view.md) 및 [타임라인 보기 관리](/help/quicksilver/planning/views/manage-the-timeline-view.md)를 참조하십시오.
-
-<!--
-
-## Additional permissions for users other than requestors to submitted requests
-
->[!NOTE]
->
->Preview: October 28, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Workspace managers can now define what access to submitted requests users other than requestors have.
-
-By editing the Permissions area of a request form, you can define additional access for other users to requests submitted using the form.
-
-You can grant permissions to workspace users or any other users, groups, teams, job roles or companies in the system. Once defined in the request queue, the permissions are granted automatically when the request is submitted, and any permission changes apply only to new requests.
-
-Prior to this enhancement, you could only grant permissions to requestors.
-
-For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-
--->
 
 ## 타임라인 보기에서 수동 그룹화 재정렬
 

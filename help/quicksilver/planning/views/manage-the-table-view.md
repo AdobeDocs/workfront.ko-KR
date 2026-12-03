@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 2%
 ---
 # 표 보기 관리
@@ -236,7 +236,7 @@ Old:
 
 테이블 보기에서 최대 500개의 필드(또는 열)를 추가할 수 있습니다.
 
-1. 레코드 유형 페이지로 이동하여 테이블 보기 탭을 클릭하거나 **+ 보기**&#x200B;를 클릭하여 새 보기를 추가한 다음 **테이블**&#x200B;을 선택합니다.
+1. 레코드 유형 페이지로 이동하여 보기 드롭다운 메뉴에서 표 보기 이름을 클릭하거나 새 보기를 추가한 다음 **표**&#x200B;를 선택합니다.
 
 1. [필드 만들기](/help/quicksilver/planning/fields/create-fields.md) 문서에 설명된 대로 필드(또는 열)를 추가하기 시작합니다.
 
@@ -328,7 +328,7 @@ Old:
 
 1. (조건부) 보고 있는 필드 유형에 따라 다음 중 하나를 수행합니다.
 
-   * 이러한 필드 유형으로 서식이 지정된 숫자, 통화, 백분율 및 수식 필드의 경우 <!--<span class="preview">or at the bottom of a grouping</span>--> 열 아래쪽의 집계 드롭다운 메뉴를 확장하고 다음 옵션 중에서 선택합니다.
+   * 이러한 필드 유형으로 형식이 지정된 숫자, 통화, 백분율 및 공식 필드의 경우 열 하단의 집계 드롭다운 메뉴를 확장하고 다음 옵션 중에서 선택합니다.
 
      * **SUM**: 열에 있는 모든 셀의 합계를 표시합니다.
      * **MIN**: 열의 모든 셀에서 가장 낮은 값을 표시합니다.
@@ -362,7 +362,8 @@ Old:
      * 마지막 수정자
      * 레코드 ID
    * 공식 필드와 조회 필드에는 해당 필드 형식에 해당하는 집계자가 있습니다.
-   * &#x200B;<!--column-level <span class="preview">or group-level</span>--> 집계기는 화면에 로드된 모든 레코드를 계산할 때 결과를 표시하지만 사용 가능한 모든 레코드는 표시하지 않습니다.
+   * <span class="preview"> 열 맨 아래에 집계를 적용하면 집계가 전체 열 값(표 맨 아래)에 적용되고, 그룹화가 적용된 경우 각 그룹화의 맨 아래에 적용됩니다. </span>
+   * 열 수준 <span class="preview"> 또는 그룹 수준 </span> 집계기는 화면에 로드된 모든 레코드를 계산할 때 결과를 표시하며 사용 가능한 모든 레코드는 계산하지 않습니다.
 
 
 
@@ -675,13 +676,12 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
    그룹화가 테이블에 자동으로 적용되며 그룹화 구분선 아래에 레코드가 표시됩니다.
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   기본적으로 500개의 레코드가 표시됩니다. 기본적으로 업로드되지 않은 표시 그룹화에 속하는 레코드가 더 있을 수 있습니다. 스크롤하여 모든 레코드를 업로드합니다.
 
-    </div>
-    -->
+   </div>
+
 
 1. (선택 사항) **조건 추가**&#x200B;를 클릭하고 위의 단계를 반복하여 최대 3개의 그룹화를 추가합니다.
 
