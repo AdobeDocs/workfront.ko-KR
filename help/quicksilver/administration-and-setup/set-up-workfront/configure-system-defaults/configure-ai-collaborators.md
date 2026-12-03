@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '1961'
-ht-degree: 1%
+source-wordcount: '2681'
+ht-degree: 2%
 ---
 # AI 공동 작업자 구성
+
+<!--
+becky check me: Added the Preview notice below because this article now has highlighted content for the new Add Collaborator page. Confirm the Preview and release dates and remove the notice and the preview highlighting when the feature is GA.
+-->
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
 AI 공동 작업자는 프로젝트, 작업 및 문제에 AI 에이전트를 온보딩하는 방법입니다. AI 공동 작업자를 구성한 다음 사용자와 마찬가지로 할당할 수 있습니다.
 
@@ -45,6 +51,27 @@ AI 공동 작업자가 사용한 라이선스는 청구되지 않습니다. 조�
 * 프로젝트 코디네이터: 외부 에이전트를 구성할 필요 없이 프로젝트 상태를 모니터링하고 프로젝트 업데이트를 전송하는 즉시 사용 가능한 공동 작업자입니다.
 
   자세한 내용은 [프로젝트 코디네이터 공동 작업자 사용](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)을 참조하십시오.
+
+<!--
+becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
+1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
+2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
+3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
+4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
+-->
+
+<div class="preview">
+
+미리 보기 환경에서 **공동 작업자 추가** 페이지는 공동 작업자 유형(검토자, 작업 에이전트 또는 프로젝트 코디네이터)과 프로덕션 환경에서 사용되는 **계속**&#x200B;의 선택을 대체합니다. 이 페이지에서는 옵션을 다음 영역으로 구성합니다.
+
+* **사용자 지정 공동 작업자**: 다른 플랫폼에서 에이전트를 연결하거나(**타사 에이전트를 연결하거나**) Adobe 에이전트 빌더에서 빌드한 에이전트를 연결하거나(**사용자 지정 에이전트를 연결하십시오**).
+* **Adobe 기본 공동 작업자**: Adobe에서 제공하는 공동 작업자 중 하나를 선택하십시오. **검토 에이전트**, **프로젝트 코디네이터**, **Intake 코디네이터** 또는 **CX Coworker**. 각 카드는 검토, 프로젝트 또는 작업/문제와 같이 공동 작업자가 수행하는 작업 유형을 표시합니다.
+* **사용할 준비가 되었습니다**: 전환으로 메타데이터 관리자, 프로덕션 전문가, 버전 비교자 또는 컨텍스트 요약 작성기와 같은 미리 빌드된 공동 작업자를 켭니다.
+
+사전 빌드된 공동 작업자에 대한 설명은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
+
+</div>
 
 
 ## 액세스 요구 사항
@@ -114,7 +141,12 @@ Workfront 브랜드 또는 Adobe Brand Intelligence을 사용하도록 AI 검토
 
 1. 왼쪽 탐색에서 **AI 공동 작업자**&#x200B;를 클릭합니다.
 1. 화면 오른쪽 상단의 **새 공동 작업자**&#x200B;를 클릭합니다.
-1. **검토자**&#x200B;를 클릭한 다음 **계속**&#x200B;을 클릭합니다.
+1. 프로덕션 환경에서 **검토자**&#x200B;를 클릭한 다음 **계속**&#x200B;을 클릭합니다.
+
+   또는
+
+   <span class="preview">미리 보기 환경의 **Collaborator 추가** 페이지에서 **Adobe 기본 공동 작업자**&#x200B;에서 **에이전트 검토**.</span>
+
 1. Collaborator Name 필드에 Collaborator의 이름을 입력합니다. 작업에서 사용 가능한 할당자 목록에 표시되는 이름입니다.
 1. 공동 작업자가 검토에 브랜드를 사용할지 Adobe Brand Intelligence을 사용할지 선택합니다.
 1. (조건부) AI 공동 작업자가 브랜드를 사용하는 경우 사용할 브랜드 및 브랜드 지침을 선택합니다.
@@ -132,10 +164,11 @@ Workfront 브랜드 또는 Adobe Brand Intelligence을 사용하도록 AI 검토
 
 작업 에이전트로 작업할 에이전트를 만드는 모범 사례 목록을 보려면 [작업 에이전트용 에이전트 만들기 모범 사례](#best-practices-for-creating-an-agent-for-a-work-agent)를 참조하십시오.
 
-* [Workfront에서 작업 에이전트 구성](#configure-a-work-agent-in-workfront)
+* [프로덕션 환경에서 작업 에이전트 구성](#configure-a-work-agent-in-workfront)
+* [미리보기 환경에서 협력자 구성](#configure-a-collaborator-in-the-preview-environment)
 * [작업 에이전트용 에이전트 생성 모범 사례](#best-practices-for-creating-an-agent-for-a-work-agent)
 
-### Workfront에서 작업 에이전트 구성
+### 프로덕션 환경에서 작업 에이전트 구성 {#configure-a-work-agent-in-workfront}
 
 {{step-1-to-setup}}
 
@@ -178,6 +211,59 @@ Workfront 브랜드 또는 Adobe Brand Intelligence을 사용하도록 AI 검토
    * 프로젝트 필드 쓰기: 에이전트가 쓸 수 있는 양식 및 필드를 선택합니다.
 
 1. **저장**&#x200B;을 클릭합니다.
+
+### 미리보기 환경에서 협력자 구성 {#configure-a-collaborator-in-the-preview-environment}
+
+<div class="preview">
+
+{{step-1-to-setup}}
+
+1. 왼쪽 탐색에서 **AI 공동 작업자**&#x200B;를 클릭합니다.
+1. 화면 오른쪽 상단의 **새 공동 작업자**&#x200B;를 클릭합니다.
+1. **Collaborator 추가** 페이지에서 구성할 Collaborator 형식을 클릭합니다.
+
+   * Copilot Studio, Claude, OpenAI, IBM 또는 Writer와 같은 플랫폼에서 에이전트를 연결하려면 **사용자 지정 공동 작업자**&#x200B;에서 **타사 에이전트 연결**&#x200B;을 클릭합니다.
+   * Adobe 에이전트 빌더에서 빌드한 에이전트에 연결하려면 **사용자 지정 공동 작업자**&#x200B;에서 **사용자 지정 에이전트 연결**&#x200B;을 클릭합니다.
+   * Adobe에서 제공하는 공동 작업자를 사용하려면 **Adobe 기본 공동 작업자**&#x200B;에서 **CX Coworker** 또는 **Intake 코디네이터**&#x200B;를 클릭하십시오.
+
+1. AI 공동 작업자 이름 필드에 공동 작업자의 이름을 입력합니다. 작업에서 사용 가능한 할당자 목록에 표시되는 이름입니다.
+1. AI Collaborator 설명 필드에 Collaborator의 목적이나 수행하는 작업에 대한 설명을 입력합니다.
+1. 액세스 수준 필드에서 이 공동 작업자의 액세스 수준을 선택합니다. 이 액세스 수준은 사용자가 수행할 수 있는 작업을 제어하는 것과 같은 방식으로 공동 작업자가 수행할 수 있는 작업을 제어합니다.
+1. (선택 사항) 그룹 필드에서 공동 작업자가 연결될 그룹을 선택합니다.
+
+   >[!NOTE]
+   >
+   >그룹 관리자인 경우 이 필드에는 관리자인 그룹만 표시됩니다. 그룹 관리자는 그룹을 하나 이상 선택해야 합니다.
+
+1. (조건부) Adobe 기본 공동 작업자를 선택한 경우 외부 플랫폼 자격 증명을 제공할 필요가 없습니다. 설명을 포함하여 Adobe 기본 공동 작업자에 대한 자세한 내용은 [미리 빌드된 AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
+
+   >[!NOTE]
+   >
+   >사전 빌드된 AI Collaborator를 켜면 프로비저닝되는 데 약 30초가 소요됩니다. 협력자가 준비될 때까지 회전자가 표시됩니다.
+
+1. (조건부) **타사 에이전트 연결**&#x200B;을 선택한 경우 에이전트 플랫폼에 대한 인증 세부 정보를 입력하십시오.
+
+   | 플랫폼 | 필수 인증 |
+   |---|---|
+   | Claude Managed Agents | Anthropic API 키<br>에이전트 ID<br>환경 ID |
+   | 코파일럿 스튜디오 | 웹 채널 암호 |
+   | IBM watsonx Orchestrate | 서비스 URL<br>API 키<br> 에이전트 ID |
+   | OpenAI 에이전트 | API 키 <br>에이전트 ID |
+   | 라이터 플레이북 | API 키 </br>플레이북 ID |
+
+1. (조건부) **타사 에이전트 연결** 또는 **사용자 지정 에이전트 연결**&#x200B;을 선택한 경우 **연결 테스트**&#x200B;를 클릭합니다. 이렇게 하면 연결이 올바르게 설정되었는지 여부를 알 수 있습니다.
+1. **트리거** 영역에서 공동 작업자가 할당된 작업 또는 문제에 대해 시작할 시기를 검토합니다. 기본적으로 공동 작업자는 작업이 할당되고 작업이 시작될 준비가 되면 시작됩니다. 변경하려면 **편집** 아이콘을 클릭하고 트리거를 선택하십시오. 자세한 내용을 보려면 **트리거가 작동하는 방법**&#x200B;을 클릭하세요.
+1. (조건부) 타회사 또는 사용자 지정 에이전트를 선택한 경우 **Collaborator의 작업이 완료된 후** 영역에서 Collaborator가 수행할 작업을 전환할 수 있습니다.
+
+   * 알림 보내기: 에이전트는 업데이트 스트림에 댓글을 달며 작업을 요청하거나, 에이전트를 할당하거나, 프로젝트를 소유한 사용자에게 태그를 지정합니다.
+   * 텍스트 기반 문서 업로드
+   * 작업을 완료로 표시
+   * 작업 필드 쓰기: 에이전트가 쓸 수 있는 양식 및 필드를 선택합니다.
+   * 프로젝트 필드 쓰기: 에이전트가 쓸 수 있는 양식 및 필드를 선택합니다.
+
+1. **저장**&#x200B;을 클릭합니다.
+
+</div>
 
 작업에 할당하는 방법을 포함하여 작업 에이전트에 대한 자세한 내용은 [작업 에이전트 사용](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)을 참조하십시오.
 
@@ -223,11 +309,17 @@ Workfront에서 작업 에이전트로 사용할 에이전트를 생성할 때 �
 
 프로젝트 코디네이터는 프로젝트 상태를 모니터링하고 작업을 추적하는 데 도움이 되는 기본 공동 작업자입니다. 작업 에이전트와 달리 프로젝트 코디네이터는 외부 에이전트를 구성할 필요가 없습니다.
 
+
 {{step-1-to-setup}}
 
 1. 왼쪽 탐색에서 **AI 공동 작업자**&#x200B;를 클릭합니다.
 1. 화면 오른쪽 상단의 **새 공동 작업자**&#x200B;를 클릭합니다.
-1. **프로젝트 코디네이터**&#x200B;를 선택한 다음 **계속**&#x200B;을 클릭합니다.
+1. 프로덕션 환경에서 **프로젝트 코디네이터**&#x200B;를 선택한 다음 **계속**&#x200B;을 클릭합니다.
+
+   또는
+
+   <span class="preview">미리 보기 환경의 **Collaborator 추가** 페이지에서 **Adobe 기본 공동 작업자**&#x200B;에서 **프로젝트 코디네이터**.</span>
+
 1. **AI 공동 작업자 이름** 필드에 프로젝트 코디네이터의 이름을 입력하십시오. 프로젝트에서 공동 작업자로 표시되는 이름입니다.
 1. (선택 사항) **AI Collaborator 설명** 필드에 프로젝트 코디네이터가 수행하는 작업 또는 목적에 대한 설명을 입력합니다.
 1. **액세스 수준** 필드에서 프로젝트 코디네이터의 액세스 수준을 선택합니다. 이 액세스 수준은 사용자가 수행할 수 있는 작업을 제어하는 것과 같은 방식으로 공동 작업자가 프로젝트에서 수행할 수 있는 작업을 제어합니다.

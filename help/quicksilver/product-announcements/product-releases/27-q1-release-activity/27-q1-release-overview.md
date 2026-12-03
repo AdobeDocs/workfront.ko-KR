@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
-ht-degree: 2%
+source-wordcount: '2723'
+ht-degree: 1%
 ---
 
 # 2027년 1분기 릴리스 개요
@@ -211,8 +211,8 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">이제 Workfront MCP 서버를 통해 계획 캘린더 및 타임라인 이벤트를 사용할 수 있습니다.</a></p>
-                <p>이제 Workfront MCP 서버의 Planning 달력 도구를 사용하여 Workfront Planning 달력, 휴일 및 사용자 정의 이벤트를 만들고 관리할 수 있습니다.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">새 AI 공동 작업자를 위한 공동 작업자 추가 페이지</a></p>
+                <p>AI Collaborator를 추가하면 새 Collaborator 추가 페이지에서 사용자 지정, Adobe 기본 및 바로 사용 가능한 공동 작업자를 구성하고 트리거 영역을 추가합니다.</p>
             </td>
             <td><p>2026년 12월 3일</p></td>
             <td><p>2026년 12월 17일</p></td>
@@ -220,8 +220,17 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">프로덕션 전문가 사전 빌드된 AI Collaborator 구성</a></p>
-                <p>이제 관리자는 사전 빌드된 AI 공동 작업자인 프로덕션 전문가를 필요한 모든 크기의 이미지를 생성하는 작업 에이전트로 구성할 수 있습니다.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">즉시 사용 가능한 새로운 AI 공동 작업자</a></p>
+                <p>이제 공동 작업자 추가 페이지에서 메타데이터 관리자, 프로덕션 전문가, 버전 비교자 및 컨텍스트 요약 작성기 사전 빌드된 AI 공동 작업자를 켤 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">이제 Workfront MCP 서버를 통해 계획 캘린더 및 타임라인 이벤트를 사용할 수 있습니다.</a></p>
+                <p>이제 Workfront MCP 서버의 Planning 달력 도구를 사용하여 Workfront Planning 달력, 휴일 및 사용자 정의 이벤트를 만들고 관리할 수 있습니다.</p>
             </td>
             <td><p>2026년 12월 3일</p></td>
             <td><p>2026년 12월 17일</p></td>
@@ -693,7 +702,7 @@ Desktop Proofing Viewer가 버전 2.3.0으로 업데이트되었습니다. 이 �
 
 * 성능 및 보안 개선을 위해 기본 프레임워크(Electron)를 Chrome 버전 156에서 실행되는 최신 버전으로 업데이트했습니다.
 
-Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용은 [Desktop Proofing Viewer 업데이트](https://experienceleague.adobe.com/ko/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)를 참조하십시오.
+Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용은 [Desktop Proofing Viewer 업데이트](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)를 참조하십시오.
 
 ## 공지
 
@@ -750,10 +759,10 @@ Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=ko).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
 ### 교육 업데이트
 
-각 Adobe Workfront 제품 릴리스의 학습 프로그램, 학습 경로, 비디오 및 안내서에 대한 최신 업데이트를 살펴보십시오. 자세한 내용은 [Workfront 자습서 페이지](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html?lang=ko)의 &quot;새로운 기능&quot; 섹션을 참조하십시오.
+각 Adobe Workfront 제품 릴리스의 학습 프로그램, 학습 경로, 비디오 및 안내서에 대한 최신 업데이트를 살펴보십시오. 자세한 내용은 [Workfront 자습서 페이지](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html)의 &quot;새로운 기능&quot; 섹션을 참조하십시오.

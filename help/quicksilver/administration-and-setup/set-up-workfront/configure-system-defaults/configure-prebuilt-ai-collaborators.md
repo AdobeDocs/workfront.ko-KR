@@ -6,12 +6,18 @@ description: Adobe Workfront 관리자는 Intake 코디네이터와 같은 Adobe
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: c95c5a71a2706d4ddbf3e53a579b348bd072a04e
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 4%
+source-wordcount: '721'
+ht-degree: 2%
 ---
 # 사전 빌드된 AI 공동 작업자 구성
+
+<!--
+becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
+-->
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
 ## 개요
 
@@ -48,15 +54,31 @@ ht-degree: 4%
 
 +++
 
+<!--
+becky check me: Updated the steps below for the new Add Collaborator page. Confirm that the Adobe Native cards and the Ready to use toggles are how an administrator turns on a prebuilt collaborator, and confirm the Ready to use list.
+-->
+
 ## 전제 조건
 
 조직에 Adobe CX Coworker이 활성화되어 있어야 합니다. 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 ## 사전 빌드된 AI Collaborator 구성
 
+### 프로덕션 환경에서
+
 작업 에이전트를 구성할 때 사전 빌드된 AI Collaborator를 구성합니다. **에이전트의 원본 선택** 영역에서 **Adobe 네이티브**&#x200B;를 선택한 다음 아래 목록에서 사용할 미리 빌드된 공동 작업자를 선택하십시오.
 
-전체 단계는 [Workfront에서 작업 에이전트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)을 참조하십시오.
+전체 단계는 [프로덕션 환경에서 작업 에이전트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)을 참조하십시오.
+
+### 미리보기 환경에서
+
+<div class="preview">
+
+**Collaborator 추가** 페이지에서 미리 빌드된 AI Collaborator를 설정합니다. **Adobe 기본 공동 작업자**&#x200B;에서 구성할 공동 작업자(예: **Intake 코디네이터** 또는 **CX Coworker**)를 클릭합니다. 일부 사전 빌드된 공동 작업자는 **사용할 준비가 됨** 아래에 나열되며, 여기서 토글을 사용하여 이를 켭니다.
+
+세부 정보 및 트리거 영역의 단계는 [미리 보기 환경에서 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)을 참조하십시오.
+
+</div>
 
 공동 작업자가 구성되면 사용자는 이를 작업 또는 문제에 할당할 수 있습니다. 자세한 내용은 [작업 에이전트 사용](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)을 참조하세요.
 
@@ -77,38 +99,47 @@ Intake 코디네이터는 요청의 세부 사항, 사용자 정의 양식 및 �
 >규칙이 만들어질 때 Intake 조정자를 라우팅 규칙에 할당할 수 있지만 나중에 할당할 수는 없습니다.
 
 <!--
-### Context Carrier {#context-carrier}
+becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
+1. The four collaborators and their descriptions. The descriptions come from the Add Collaborator page cards, combined with earlier source descriptions.
+2. The Requirement lines. They came from earlier sources (Context Carrier, Production Specialist, Version Comparer, Metadata Manager). Confirm they are still accurate.
+3. The Context Summarizer was called Context Carrier and Campaign Summarizer in earlier sources. Confirm that they are the same collaborator.
+4. The steps for turning on and using each collaborator are not documented yet (the previous "Steps to be added" placeholders were removed from the visible text). The only information is that you turn each one on with a toggle on the Add Collaborator page.
+5. Whether more Ready to use collaborators display below the screenshot, such as the Resource PTO Detector (still commented out below).
+-->
 
-The Context Carrier keeps brief information flowing downstream so that context doesn't get scattered. It helps campaign managers and project managers keep the project team current without writing reports.
+## AI 공동 작업자 사용 준비 완료
 
-Requirements: A Workfront project and a Workfront Planning project must be connected to a Planning record. The Context Carrier must be triggered to run.
+<div class="preview">
 
-Steps to be added.
+다음 AI 공동 작업자가 사용할 준비가 되었습니다. **Collaborator 추가** 페이지의 **사용 준비** 영역에서 사용할 Collaborator에 대한 토글을 켜십시오.
+
+### 컨텍스트 요약 작성기 {#context-summarizer}
+
+컨텍스트 요약 작성기는 캠페인을 요약하고 이 요약을 연결된 프로젝트에 대한 업데이트로 게시합니다. 간략한 정보가 계속 다운스트림으로 흘러가게 하여 컨텍스트가 분산되지 않도록 합니다. 캠페인 관리자와 프로젝트 관리자는 보고서를 작성하지 않고도 프로젝트 팀을 최신 상태로 유지할 수 있습니다.
+
+요구 사항: Workfront 프로젝트 및 Workfront Planning 프로젝트는 Planning 레코드에 연결되어 있어야 합니다. 컨텍스트 요약 작성기가 실행되도록 트리거되어야 합니다.
 
 ### Production Specialist {#production-specialist}
 
-The Production Specialist produces images in every size you need, so designers don't have to resize them manually.
+프로덕션 전문가는 필요한 모든 크기의 이미지를 생성하므로 디자이너는 수동으로 크기를 조정할 필요가 없습니다. 작업 목록 크기에 맞게 크기가 조정된 버전을 만들고 업로드하기 전에 질문합니다.
 
-Requirement: Users must assign the Production Specialist to a task or issue.
+요구 사항: 사용자는 작업 또는 문제에 프로덕션 전문가를 할당해야 합니다.
 
-Steps to be added.
+### 버전 비교자 {#version-comparer}
 
-### Version Comparer {#version-comparer}
+버전 비교자는 문서의 두 버전을 비교하여 프로젝트 팀이 손으로 차이점을 찾는 대신 콘텐츠를 더 빠르게 이동할 수 있습니다. 변경 사항에 대한 간단한 요약과 함께 표시됩니다.
 
-The Version Comparer compares versions of a document so project teams can move content faster instead of spotting differences by hand.
+요구 사항: 문서에 버전이 두 개 이상 있어야 합니다.
 
-Requirement: The document must have more than one version.
+### 메타데이터 관리자 {#metadata-manager}
 
-Steps to be added.
+메타데이터 관리자는 마케팅 팀이 작업이 진행되는 동안 나중에 프로세스가 진행되는 대신 문서를 찾고, 태그를 지정하고, 레이블을 지정할 수 있도록 지원합니다. 검색 가능한 이미지 메타데이터를 제안하고 적용하기 전에 질문합니다.
 
-### Metadata Manager {#metadata-manager}
+요구 사항: 메타데이터 관리자는 문서를 업로드할 때 사용할 수 있습니다. 사용자는 도구 모음에서 트리거해야 합니다.
 
-The Metadata Manager helps marketing teams find, tag, and label documents while work is in progress instead of later in the process.
+</div>
 
-Requirement: The Metadata Manager is available when you upload a document. Users must trigger it from the toolbar.
-
-Steps to be added.
-
+<!--
 ### Resource PTO Detector {#resource-pto-detector}
 
 The Resource PTO Detector helps project teams make sure delivery isn't affected by time off, by identifying tasks assigned to people who are out of office.
@@ -116,8 +147,4 @@ The Resource PTO Detector helps project teams make sure delivery isn't affected 
 Requirements: Tasks must be assigned, and PTO must be logged in Workfront.
 
 Steps to be added.
-
-### Campaign Summarizer {#campaign-summarizer}
-
-Description and steps to be added.
 -->
