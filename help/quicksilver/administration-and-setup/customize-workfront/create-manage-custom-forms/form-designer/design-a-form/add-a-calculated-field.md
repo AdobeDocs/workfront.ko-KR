@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 1%
 ---
 # 양식에 계산된 필드 추가
@@ -64,6 +64,8 @@ ht-degree: 1%
 >[!NOTE]
 >
 >직접 필드를 변경하면 계산된 필드 값의 업데이트가 자동으로 트리거됩니다. (직접 필드는 Workfront API 탐색기에서 사용할 수 있는 필드이거나 개체에 첨부된 사용자 지정 양식의 사용자 지정 필드입니다.) 참조 또는 수식을 변경하려면 필드 값을 수동으로 다시 계산해야 합니다.
+
+<span class="preview">여러 사용자 정의 양식에서 식을 다시 사용하려면 계산에서 수식 상수를 참조할 수 있습니다. 자세한 내용은 [수식 상수 만들기 및 사용](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>을 참조하세요.
 
 ## 액세스 요구 사항
 
@@ -215,7 +217,7 @@ ht-degree: 1%
    </table>
 
 1. **계산** 상자에서 계산 빌드를 시작합니다.
-   1. **최대화**&#x200B;를 클릭하여 계산 편집기를 열고 계산을 빌드합니다.
+   1. **최대화**를 클릭하여 계산 편집기를 열고 계산을 빌드합니다.
       일반적으로 계산은 표현식으로 시작하며, 그 뒤에는 사용자 정의 양식을 오브젝트에 첨부할 때 참조할 필드를 포함하는 괄호가 옵니다.
 
       각 필드는 중괄호로 묶어야 합니다. 필드 이름을 입력할 때 시스템에서 제안을 하며 이를 선택하여 계산에 삽입할 수 있습니다.
@@ -331,6 +333,8 @@ ht-degree: 1%
       **필드**&#x200B;에서 개체 이름을 확장하여 해당 개체에 사용할 수 있는 모든 필드를 봅니다. 목록은 200개 항목으로 제한됩니다. 필드 이름을 알고 있으면 검색할 수 있습니다.
 
       큰 텍스트 상자에 식이나 필드를 입력한 다음 표시될 때 선택할 수도 있습니다. 각 항목은 필드에 &quot;F&quot;를 표시하거나 표현식에 &quot;E&quot;를 표시합니다.
+
+      <span class="preview">재사용 가능한 식을 삽입하려면 **수식 상수** 섹션에서 수식 상수를 선택하세요. 자세한 내용은 [수식 상수 만들기 및 사용](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>을 참조하세요.
 
       여는 괄호를 입력하면 닫는 괄호가 자동으로 추가됩니다.
 
