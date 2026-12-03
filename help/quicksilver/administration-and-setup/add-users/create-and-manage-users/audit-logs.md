@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # 감사 로그 개요
@@ -80,6 +80,7 @@ Adobe Workfront 관리자는 아래에 설명된 감사 로그를 사용하여 �
 
 ## 감사 로그 유형 및 이를 트리거하는 작업
 
+* [모든 로그 유형](#all-log-types)
 * [액세스 수준](#access-level)
 * [비즈니스 프로필](#business-profiles)
 * [비즈니스 규칙](#business-rules)
@@ -98,6 +99,20 @@ Adobe Workfront 관리자는 아래에 설명된 감사 로그를 사용하여 �
 * [작업 및 문제 환경 설정](#tasks-issues-preferences)
 * [사용자](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### 모든 로그 유형
+
+감사 로그는 다음을 기록합니다.
+
+* 로그인 성공
+* 명시적 로그아웃
+* Adobe Admin Console 온보딩 후 인증 서비스에서 받은 이벤트를 포함하여 Workfront에서 처리한 로그인 실패 이벤트.
+
+적용 범위는 인증 흐름에 따라 다릅니다. 이러한 로그는 실패한 Adobe IMS 또는 외부 ID 공급자 인증 시도에 대한 전체 레코드가 아니며 모든 세션 만료 또는 종료가 반드시 기록되지는 않습니다.
+
+항목은 브라우저를 모바일 활동과 구별하지 않으며, 반드시 새로운 대화형 로그인을 나타내지는 않습니다.
+
+Workfront 관리자가 다음으로 로그인을 사용하면 결과 로그인 감사 항목에 개별 사용자의 이름이 아닌 사용자 이름 필드에 시스템이 표시됩니다. 시스템 속성은 다른 시스템 컨텍스트 이벤트에도 사용되며 다른 이름으로 로그인 작업을 식별하지는 않습니다.
 
 ### 액세스 수준 {#access-level}
 
@@ -277,21 +292,29 @@ Adobe Workfront 관리자는 아래에 설명된 감사 로그를 사용하여 �
 
 작업 역할 구성에 대한 자세한 내용은 [작업 역할 만들기 및 관리](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)를 참조하십시오.
 
-### 로그인 시도 {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-사용자가 다음 작업 중 하나를 수행하면 시스템에서 로그인 시도 감사 로그 항목을 생성합니다.
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Workfront(브라우저 및 모바일 앱)에서 로그인하거나 로그아웃하거나 로그인에 실패합니다.
-* 모든 Workfront 통합(예: Slack용 Workfront)에서 로그인하거나 로그아웃하거나 로그인 시도에 실패합니다.
-* Workfront API에 로그인하거나 로그아웃합니다.
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Workfront 관리자가 다음으로 로그인 기능을 사용하는 경우 로그인 시도 로그가 기록되지 않습니다.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### 우선순위 {#priority}
 

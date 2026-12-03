@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=ko ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -612,12 +612,12 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
      * **청구**: **청구 요금 보기**&#x200B;가 있으면 필드를 볼 수 있고 **청구 요금 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
      * **비용**: **비용 비율 보기**&#x200B;가 있으면 필드를 볼 수 있고 **비용 비율 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
 
-     >[!NOTE]
-     >
-     >통화 유형 필드에만 재무 데이터에 대한 권한이 필요합니다. 자세한 내용은 [재무 데이터에 대한 액세스 권한 부여](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)를 참조하십시오.
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">통화 유형 필드에만 재무 데이터에 대한 권한이 필요합니다. 자세한 내용은 [재무 데이터에 대한 액세스 권한 부여](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>를 참조하십시오.
+
 
    * **음수 허용**: 이 필드에 음수 통화 값을 허용하려면 이 옵션을 선택하십시오. 이 옵션은 기본적으로 선택되지 않습니다.
    * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
@@ -686,7 +686,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    >
    >* 현재 레코드 유형에서 최대 4개의 필드(및 개체)가 떨어진 필드를 참조할 수 있습니다. 예를 들어, 활동 레코드 유형(1)에 대한 공식 필드를 생성하고 활동이 Workfront 프로젝트(3)에 연결된 캠페인 레코드 유형(2)에 연결된 경우, 활동 레코드 유형에 대해 생성 중인 공식에서 프로젝트의 예산 필드(4)를 참조할 수 있습니다.
    >
-   >![공식 예제 프로젝트 예산 4개 필드 제거됨 &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![공식 예제 프로젝트 예산 4개 필드 제거됨 ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (선택 사항) **최대화**&#x200B;를 클릭하여 더 넓은 영역에서 수식 상자를 엽니다.
@@ -715,6 +715,9 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
      >[!WARNING]
      >
      >공식의 결과가 선택한 형식과 일치하지 않으면 필드에 오류 메시지가 표시됩니다.
+
+1. 
+   * **필드 액세스** 필드를 업데이트하여 이 필드에 다른 사용자가 사용할 수 있는 권한을 지정하십시오.
 
 1. Click **Create**.
 
