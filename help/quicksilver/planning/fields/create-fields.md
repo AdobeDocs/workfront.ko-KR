@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
+source-wordcount: '6105'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=ko ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    * **이름**: 테이블이나 레코드의 세부 정보 페이지에 표시되는 필드의 이름입니다. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **설명**: 필드에 대한 추가 정보입니다. 테이블에 있는 필드의 열 헤더 위로 마우스를 가져갈 때 또는 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭할 때 필드에 대한 설명이 표시됩니다.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**모든 레코드에 대해 이 필드의 값을 고유하게 설정**: 이 형식의 모든 레코드에 대한 필드 값을 고유하게 설정하려면 이 설정을 활성화하십시오. 예를 들어 이 필드에 일련 코드와 같은 고유한 텍스트 식별자가 저장되어 있으면 각 레코드에 대해 코드가 고유해야 합니다. 필드를 글로벌 레코드 유형의 보조 레코드 공간에 가져오는 경우 필드 제한은 보조 작업 영역에도 적용됩니다. 하지만 동일한 작업 영역에 속하는 레코드에 대해서만 값이 제한됩니다. 레코드를 만들거나 편집할 때 중복 값은 경고와 함께 강조 표시됩니다. 이 경고는 레코드를 만들거나 편집하는 방법(수동으로, 가져오기, 요청 양식 사용 또는 Workfront MCP 서버 사용)에 관계없이 모든 레코드에 적용됩니다. </span>
+
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 1. Click **Create**.
 
    새 한 줄 필드가 레코드 유형에 열로 추가되고 해당 값을 레코드와 연결할 수 있습니다.
@@ -369,6 +369,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 1. **새 필드** 탭에 다음 정보를 추가하십시오.
    * **이름**: 테이블이나 레코드의 세부 정보 페이지에 표시되는 필드의 이름입니다. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **설명**: 필드에 대한 추가 정보입니다. 테이블의 필드 열을 마우스로 가리키거나 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭하면 필드에 대한 설명이 표시됩니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 1. Click **Create**.
 
    새 단락 필드가 레코드 종류에 열로 추가되고 해당 값을 레코드와 연결할 수 있습니다.
@@ -425,6 +426,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    > ![값 표시 전환](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (선택 사항) API 호출 및 기타 통합에서 선택 값을 사용합니다.
+1. **필드 액세스** 필드를 업데이트하여 다른 사용자에게 이 필드에 대한 사용 권한을 지정하십시오.
 
 ### 단일 선택 {#single-select}
 
@@ -475,6 +477,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    > ![값 표시 전환](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (선택 사항) API 호출 및 기타 통합에서 선택 값을 사용합니다.
+1. **필드 액세스**&#x200B;를 업데이트하여 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
 ### 일자 {#date}
 
@@ -501,6 +504,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
      * **24시간**: 예: 18:00
      * **12시간**: 예: 오후 6:00
      * **모든 사용자에게 동일한 시간대 표시**, **표준 시간대 선택**: 사용자의 표준 시간대와 상관없이 필드를 보는 모든 사람에게 동일한 타임스탬프를 표시하려면 이 옵션을 선택하십시오. 선택한 시간대가 이 필드의 열 헤더에 추가됩니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
 1. Click **Create**.
 
@@ -525,11 +529,12 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 
    * **이름**: 테이블이나 레코드 페이지에 표시되는 필드의 이름입니다.
    * **설명**: 필드에 대한 추가 정보입니다. 테이블의 필드 열을 마우스로 가리키거나 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭하면 필드에 대한 설명이 표시됩니다.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**모든 레코드에 대해 이 필드의 값을 고유하게 설정**: 이 형식의 모든 레코드에 대한 필드 값을 고유하게 설정하려면 이 설정을 활성화하십시오. 예를 들어 이 필드에 일련 번호와 같은 고유한 번호 식별자가 저장되어 있으면 이 번호는 각 레코드에 대해 고유해야 합니다. 필드를 글로벌 레코드 유형의 보조 레코드 공간에 가져오는 경우 필드 제한은 보조 작업 영역에도 적용됩니다. 하지만 동일한 작업 영역에 속하는 레코드에 대해서만 값이 제한됩니다. 레코드를 만들거나 편집할 때 중복 값은 경고와 함께 강조 표시됩니다. 이 경고는 레코드를 만들거나 편집하는 방법(수동으로, 가져오기, 요청 양식 사용 또는 Workfront MCP 서버 사용)에 관계없이 모든 레코드에 적용됩니다. </span>
+
    * **전체 자릿수**: 필드에 기록할 소수 자릿수입니다. 최대 6개의 소수 자리를 표시할 수 있습니다.
    * **음수 허용**: 이 필드에 음수를 허용하려면 이 옵션을 선택하십시오. 이 옵션은 기본적으로 선택되지 않습니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
      * **숫자**: 백분율 값이 숫자와 백분율 기호로 표시됩니다.
      * **막대**: 백분율 값이 백분율 숫자 옆에 막대로 표시됩니다. 막대의 채우기 색상은 백분율 값을 나타냅니다. 이것이 기본 선택입니다.
      * **원**: 백분율 값이 백분율 숫자 옆에 원의 윤곽선으로 표시됩니다. 원 윤곽선의 채우기 색상은 백분율 값을 나타냅니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    * **통화**: 이 필드에 표시할 통화 유형입니다. ISO(International Organization of Standardization)에 따른 통화 목록입니다.
    * **전체 자릿수**: 필드에 기록할 소수 자릿수입니다. 최대 6개의 소수를 표시할 수 있습니다.
    * **음수 허용**: 이 필드에 음수 통화 값을 허용하려면 이 옵션을 선택하십시오. 이 옵션은 기본적으로 선택되지 않습니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 1. **새 필드** 탭에 다음 정보를 추가하십시오.
    * **이름**: 테이블이나 레코드 페이지에 표시되는 필드의 이름입니다. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **설명**: 필드에 대한 추가 정보입니다. 테이블의 필드 열을 마우스로 가리키거나 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭하면 필드에 대한 설명이 표시됩니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 1. Click **Create**.
 
    새 확인란 필드가 레코드 유형에 열로 추가되고 해당 값을 레코드와 연결할 수 있습니다.
@@ -639,6 +647,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    * **이름**: 새 필드의 이름을 입력하십시오.
    * **설명**: 새 필드에 대한 정보를 추가합니다. 테이블의 필드 열을 마우스로 가리키거나 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭하면 필드에 대한 설명이 표시됩니다.
    * **수식**: 식에 액세스하기 위해 문자를 하나 이상 입력한 다음 목록에 표시되면 선택합니다.
+   * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
 1. 선택한 표현식을 클릭하여 정의를 표시하고 형식을 확인합니다.
 
@@ -663,7 +672,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    >
    >* 현재 레코드 유형에서 최대 4개의 필드(및 개체)가 떨어진 필드를 참조할 수 있습니다. 예를 들어, 활동 레코드 유형(1)에 대한 공식 필드를 생성하고 활동이 Workfront 프로젝트(3)에 연결된 캠페인 레코드 유형(2)에 연결된 경우, 활동 레코드 유형에 대해 생성 중인 공식에서 프로젝트의 예산 필드(4)를 참조할 수 있습니다.
    >
-   >![공식 예제 프로젝트 예산 4개 필드 제거됨 &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![공식 예제 프로젝트 예산 4개 필드 제거됨 ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (선택 사항) **최대화**&#x200B;를 클릭하여 더 넓은 영역에서 수식 상자를 엽니다.
@@ -733,6 +742,8 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    >[!TIP]
    >
    >이 설정에서 기본 사용자로 선택된 사용자를 비활성화하면 사용자의 이름이 기본값으로 유지됩니다. 비활성화된 사용자는 필드 값에서 제거되지 않으며 다른 사용자에게는 비활성화된 사용자가 표시되지 않습니다.
+
+1. **필드 액세스** 필드를 업데이트하여 이 필드에 다른 사용자가 사용할 수 있는 권한을 지정하십시오.
 
 1. Click **Create**.
 
