@@ -95,14 +95,14 @@ ht-degree: 3%
 >**예:** 다음 수식 상수는 프로젝트의 계획된 시작 날짜와 사용자 지정 릴리스 날짜 사이의 일수를 계산합니다.
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">이름</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">표현식</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">설명</td><td>계획된 시작 일자와 릴리스 일자 사이의 일수를 계산합니다.</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">이름</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">표현식</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">설명</td><td>계획된 시작 일자와 릴리스 일자 사이의 일수를 계산합니다.</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >이 식은 네이티브 필드(`plannedStartDate`)와 사용자 지정 필드(`releaseDate`)를 결합합니다.
 
