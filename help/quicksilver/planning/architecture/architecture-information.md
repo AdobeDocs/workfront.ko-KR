@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 9%
+source-wordcount: '250'
+ht-degree: 8%
 ---
 # 아키텍처: 문서 인덱스
 
@@ -58,10 +58,11 @@ Workfront Planning을 사용하면 조직에서 사용하는 개체 유형(또�
 * [레코드 종류의 설정 영역 구성](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [계층 구조 및 이동 경로 개요](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [작업 영역 계층 만들기](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [종속 연결 관리](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [레코드 유형 비즈니스 규칙 구성](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [종속 연결 관리](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [레코드 유형 비즈니스 규칙 구성](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Adobe Workfront Planning을 위한 사용자 정의 분기 구성](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>

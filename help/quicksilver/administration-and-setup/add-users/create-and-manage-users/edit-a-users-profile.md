@@ -30,12 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
+source-wordcount: '3800'
 ht-degree: 1%
 ---
 # 사용자 프로필 편집
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
+
 
 Adobe Workfront 관리자는 사용자를 만들고 기존 사용자의 프로필을 관리할 수 있습니다. 사용자 만들기에 대한 자세한 내용은 [사용자 추가](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md)를 참조하십시오.
 
@@ -276,10 +281,36 @@ Adobe Workfront 관리자는 사용자를 만들고 기존 사용자의 프로�
   리소스 관리 환경 설정 구성에 대한 자세한 내용은 [리소스 관리 환경 설정 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)을 참조하십시오.
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+(선택 사항) **날짜별로 역할 정의**: 사용자의 작업 역할이 시간이 지남에 따라 변경되는 경우 사용자에게 기간별로 다른 작업 역할을 제공할 수 있습니다. Workfront에서는 사용자의 현재 역할만 사용하는 대신 재무 정보를 계산할 때 작업 날짜에 활성 상태인 작업 역할을 사용합니다.
+
+**날짜별 역할 정의**&#x200B;를 클릭하고 **기본 역할** 및 **다른 역할**&#x200B;을 선택한 다음 각 역할에 대한 할당 비율을 입력합니다. 역할은 기존 역할(다른 백분율 사용)과 동일하거나 새 역할일 수 있습니다. 이러한 역할이 활성화된 경우 **시작 날짜**&#x200B;를 선택하십시오. 미래의 날짜가 될 수 있습니다.
+
+시작되지 않은 역할은 향후 블록에 표시되고 종료된 역할은 만료된 것으로 표시됩니다. 최신 역할이 활성화되면 **이전 역할 표시**&#x200B;를 클릭하여 이전의 비활성 역할을 볼 수 있습니다. 날짜를 제거하려면 **날짜 정의 제거**&#x200B;를 클릭하세요.
+
+예를 들어 사용자는 1월부터 3월까지는 주니어 Designer, 4월부터 12월까지는 시니어 Designer, 그 다음해에는 아트 디렉터입니다. 2월에 기록된 시간은 Junior Designer 요금에 따라 비용이 청구되고, 사용자가 아트 디렉터가 된 후에도 Senior Designer 요금에 따라 5월에 기록된 시간이 청구됩니다. 다음 해에 계획된 작품들은 예술 감독 비율을 사용한다.
+
+Workfront은 다음 영역에서 날짜 유효 작업 역할을 사용합니다.
+
+* 시간이 기록된 날짜의 사용자 역할을 기반으로 하는 실제 비용 및 수익
+* 작업 및 할당에 대한 계획된 비용 및 수익. 계획된 일자 동안 사용자의 역할이 변경된 경우 비율의 평균이 계산됩니다.
+* 직원 채용 플랜
+* 리소스 플래너의 시간당 비용입니다. 이는 사용자 일자 역할의 평균 비율입니다.
+
+>[!NOTE]
+>
+>사용자 프로필에 직접 설정된 비용 요금 또는 청구 요금은 항상 작업 역할 요금보다 우선합니다. 작업 역할의 날짜는 사용자가 프로필에 비율을 설정하지 않은 경우에만 비율에 영향을 미칩니다.
+
+</div>
 
 * **일정**: 일정을 사용자와 연결합니다. 사용자의 일정은 사용자가 할당된 작업의 타임라인을 계산합니다.
 

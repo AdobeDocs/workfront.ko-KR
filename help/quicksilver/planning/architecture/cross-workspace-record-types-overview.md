@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1973'
+source-wordcount: '2078'
 ht-degree: 0%
 ---
 # 작업 영역 간 레코드 유형 개요
@@ -153,13 +153,15 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
 
 * 원래 작업 영역에서 글로벌 레코드 유형에 대해 생성된 필드는 레코드 유형이 추가된 모든 작업 영역에서 볼 수 있습니다.
 
+  기본 작업 영역의 레코드 유형에 최대 500개의 필드를 추가할 수 있습니다.
+
   원래 작업 영역에서만 필드 설정을 편집할 수 있습니다.
 
   원래 작업 영역에서 생성된 필드의 설정은 보조 작업 영역에 대한 권한에 관계없이 모든 구성원의 보조 작업 영역에서 읽기 전용입니다.
 
   보조 작업 영역 관리자는 원래 작업 영역에 구성된 필드의 필드 설정을 수정할 수 없습니다. 원래 작업 영역의 작업 영역 관리자만 원래 작업 영역에서 필드 설정을 수정할 수 있습니다.
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">보조 작업 영역의 글로벌 레코드 형식에 대해 만든 필드가 기본 작업 영역에 표시되지 않습니다.</span>
 
 ### 보조 작업 영역의 글로벌 레코드 유형에 대한 고려 사항
 
@@ -193,18 +195,17 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
 
     보조 작업 영역의 레코드 유형에 추가된 비즈니스 규칙은 이 작업 영역의 레코드에만 적용됩니다.
 
+  * 새 필드 추가
+
+    필드는 보조 작업공간에만 존재하며 다른 작업공간에서는 볼 수 없습니다.
+
+    보조 작업 영역의 레코드 유형에 최대 100개의 로컬 필드를 추가할 수 있습니다.
+
+    보조 작업 영역에서 공유한 보기에 해당 작업 영역에서 만든 필드가 포함되어 있는 경우 다른 작업 영역에서 해당 보기에 액세스할 수 없습니다.
+
+    기본 작업 영역에서 생성된 필드만 다른 작업 영역에서 볼 수 있습니다.
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

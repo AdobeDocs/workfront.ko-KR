@@ -19,21 +19,21 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
-ht-degree: 2%
+source-wordcount: '1654'
+ht-degree: 1%
 ---
 
 # Workfront Planning 필드 공유
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
+
+<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
+
 
 Adobe Workfront Planning 레코드 필드를 다른 사용자와 공유하여 Workfront Planning 사용 시 공동 작업을 보장할 수 있습니다.
 
@@ -130,6 +130,25 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 * 필드에 대한 권한 변경이 알림을 트리거하지 않습니다.
 * 글로벌 레코드 유형의 경우 필드 권한은 모든 보조 작업 영역에 적용되며 로컬로 조정할 수 없습니다.
 * 누군가 기본 작업 영역의 글로벌 레코드 유형에 필드를 추가하면 비공개 보기가 만들어집니다.  보조 글로벌 레코드 작업 영역에서는 이 보기에 액세스할 수 없습니다. 권한이 제한되지 않은 경우 추가된 필드가 숨겨진 필드로 표시되는 새 보기가 있는 전역 레코드를 보조 작업 영역에서 열어야 합니다.
+
+<div class="preview">
+
+* 통화 유형 필드에 액세스하려면 사용자가 자신의 액세스 수준에서 재무 데이터에 액세스해야 할 수 있습니다.
+
+  다음은 재무 데이터에 대한 액세스 권한 및 해당 필드에 받게 되는 권한 목록입니다.
+
+  * **권한이 필요하지 않습니다**: 필드에 액세스하려면 재무 데이터에 액세스하지 않아도 됩니다.
+  * **일반**: **일반 재무 보기** 액세스 권한이 있는 경우 필드를 볼 수 있으며 **일반 재무 편집**&#x200B;이 있는 경우 필드 값을 편집할 수 있습니다.
+  * **청구**: **청구 요금 보기** 액세스 권한이 있으면 필드를 볼 수 있고, **청구 요금 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+  * **비용**: **비용 비율 보기** 액세스 권한이 있으면 필드를 볼 수 있고, **비용 비율 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+
+  >[!NOTE]
+  >
+  >통화 유형 필드에만 재무 데이터에 대한 권한이 필요합니다. 자세한 내용은 [재무 데이터에 대한 액세스 권한 부여](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)를 참조하십시오.
+
+  자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)를 참조하십시오.
+
+  </div>
 
 
 <!--

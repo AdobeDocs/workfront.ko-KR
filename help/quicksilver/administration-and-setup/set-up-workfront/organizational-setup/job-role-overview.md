@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '504'
 ht-degree: 3%
 ---
 # 작업 역할 개요
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
+
 
 작업 역할은 사용자가 채울 수 있는 기능 역량 또는 스킬 세트를 나타냅니다. 이 문서에서는 [!DNL Adobe Workfront]의 다양한 작업 역할 사용에 대해 설명합니다.
 
@@ -50,6 +55,9 @@ ht-degree: 3%
 작업 역할은 다음과 같은 용도로 사용할 수 있습니다.
 
 * 사용자를 작업 역할과 연결하여 수행할 수 있는 기술을 나타낼 수 있습니다. 사용자를 여러 작업 역할과 연결할 수 있습니다. 자세한 내용은 [사용자 추가](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) 및 [사용자 프로필 편집](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)을 참조하십시오.
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">사용자에게는 기간별로 다른 작업 역할을 제공할 수 있습니다. 그런 다음 Workfront은 비용 및 수익을 계산할 때 작업 날짜에 유효한 작업 역할을 사용합니다. 자세한 내용은 [사용자 프로필 편집](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>을 참조하세요.
 * [!DNL Workfront] 리소스 관리 도구를 사용할 때는 사용자를 작업 역할과 연결해야 합니다. 경우에 따라 [!DNL Workfront]에서 리소스를 관리하기 위한 전제 조건입니다. 자세한 내용은 [리소스 관리 시작](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md)을 참조하세요.
 * 리소스 풀에 작업 역할을 추가할 수 있습니다. 추가된 역할과 연관된 모든 사용자는 리소스 풀의 일부가 됩니다. 자세한 내용은 [리소스 풀 만들기](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)를 참조하세요.
 * 아직 누가 작업을 완료할 수 있을지 모를 때 작업 항목에 작업 역할을 할당하기 위한 자리 표시자로 작업 역할을 사용할 수 있습니다.

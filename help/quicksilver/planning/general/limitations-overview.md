@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 3%
+source-wordcount: '653'
+ht-degree: 2%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -51,7 +51,8 @@ Adobe Workfront Planning에는 인스턴스에서 생성할 수 있는 객체 �
 | 하나의 Workfront 인스턴스에 대한 작업 공간 수 | 무제한* |
 | 하나의 작업 영역에 대한 섹션 수 | 50 |
 | 하나의 작업 영역에 대한 레코드 유형 수 | 100(모든 섹션의 레코드 유형과 작업 공간 템플릿을 사용할 때 생성되는 레코드 유형 포함) |
-| 하나의 레코드 유형에 대한 레코드 수 | 25,000 |
+| 프로덕션의 한 레코드 유형에 대한 레코드 수 | 25,000 |
+| 미리 보기의 한 레코드 형식에 대한 <span class="preview">레코드 수</span> | <span class="preview">계획 선택: 25,000 <br> 계획 Prime: 50,000 <br> 계획 Ultimate: 100,000</span> |
 | 하나의 작업 영역에 대한 레코드 수 | 계획 선택: 25,000 <br> 계획 Prime: 500,000 <br> 계획 Ultimate: 1,000,000 |
 | Workfront Planning 인스턴스 하나에 대한 총 레코드 수 | Planning 선택: 500,000 <br> Planning Prime: 2,000,000 <br> Planning Ultimate: 무제한 |
 | 하나의 레코드 유형 또는 분류법에 대한 필드 수 | 500 |
@@ -78,6 +79,10 @@ Adobe Workfront Planning에는 인스턴스에서 생성할 수 있는 객체 �
 | <span class="preview">레코드 종류당 조회 필드 수</span> | 40 |
 | <span class="preview">레코드 종류당 긴 텍스트 조회 필드 수</span> | 5 |
 | <span class="preview">단일 긴 텍스트 조회 필드 셀의 값(표 보기)에 있는 문자 수</span> | 50,000자 |
+| <span class="preview">글로벌 레코드 종류를 </span>(으)로 가져올 수 있는 작업 영역 수 | 100 |
+| <span class="preview">글로벌 레코드 형식에 사용할 수 있는 필드 수 </span> | 기본 원본 작업 영역의 <span class="preview">500 <br> 다른 모든 보조 작업 영역의 로컬 필드 100개</span> |
+
+
 
 *작업 영역은 관리하기 어려워질 수 있고 워크플로가 너무 많이 조각날 수 있으므로 너무 많이 사용하지 않는 것이 좋습니다.
 

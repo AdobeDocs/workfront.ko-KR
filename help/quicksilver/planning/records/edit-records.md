@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '3174'
+source-wordcount: '3191'
 ht-degree: 0%
 ---
 # 레코드 편집
@@ -84,6 +84,12 @@ ht-degree: 0%
 <tr> 
    <td role="rowheader"><p>Adobe Planning 라이선스</p></td> 
    <td><p>계획 수립 표준</p>
+   </td> 
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Adobe Workfront 라이선스 구성</p></td> 
+   <td><p><span class="preview">통화 유형 필드를 편집하려면 재무 데이터에 대한 편집 액세스 권한이 있어야 합니다.</span></p>
    </td> 
   </tr> 
   <tr> 

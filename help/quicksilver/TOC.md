@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14791'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -650,6 +650,7 @@ ht-degree: 2%
         * [사용자 정의 양식 만들기](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
         * [복사본으로 양식 만들기](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-from-copy.md)
         * [양식에 계산된 필드 추가](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md)
+        * [수식 상수 만들기 및 사용](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md)
         * [사용자 정의 양식 및 필드에 논리 규칙 추가](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)
         * [사용자 정의 양식의 고급 논리 예](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md)
         * [사용자 정의 필드에서 재무 데이터에 대한 액세스 제한](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md)
@@ -2252,6 +2253,7 @@ ht-degree: 2%
     * [작업 영역 간 레코드 유형 개요](planning/architecture/cross-workspace-record-types-overview.md)
     * [레코드 유형에 대한 작업 영역 간 기능 구성](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [레코드 유형 비즈니스 규칙 구성](planning/architecture/configure-business-rules.md)
+    * [Adobe Workfront Planning에 대한 사용자 정의 분기 구성](planning/architecture/configure-dates-and-events-for-planning.md)
     * [레코드 종류의 설정 영역 구성](planning/architecture/configure-record-type-settings.md)
     * [다른 작업 영역에서 기존 레코드 유형 추가](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [레코드 유형 연결 개요](planning/architecture/connect-record-types-overview.md)

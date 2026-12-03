@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
+source-wordcount: '5209'
 ht-degree: 1%
 ---
 # 타임라인 보기 관리
@@ -677,6 +677,22 @@ Old:
    선택한 레코드 유형에 대해 색상으로 구분된 옵션이 있는 필드가 없는 경우 이 옵션은 흐리게 표시됩니다.
 
 1. (선택 사항) **분류** 옵션을 사용하는 경우 타임라인에 표시된 연결된 각 레코드에 대해 4단계부터 시작하는 단계를 반복합니다.
+
+1. <span class="preview">휴일 및 이벤트&#x200B;**를 클릭합니다.** Workfront 관리자가 휴일 및 이벤트 일정을 시스템에 추가한 경우 타임라인에서 표시할 일정을 선택하십시오.</span>
+
+1. <span class="preview">다음 중 선택:</span>
+
+   * <span class="preview">이벤트를 보려면 **사용자 지정 이벤트** 선택</span>
+   * <span class="preview">해당 국가의 휴일을 보려면 **휴일**&#x200B;에서 일정 선택</span>
+
+   <span class="preview">가능한 경우 기본적으로 두 옵션이 모두 선택됩니다.</span>
+
+1. <span class="preview">(조건부 및 선택 사항) 시스템 관리자인 경우 다음 중 하나를 클릭하여 설정 영역으로 이동하여 이벤트 또는 휴일 달력을 설정합니다.</span>
+
+   * <span class="preview">**이벤트 캘린더 편집**</span>
+   * <span class="preview">**휴일 일정 편집**</span>
+
+   자세한 내용은 [Adobe Workfront Planning에 대한 사용자 정의 영역 구성](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)을 참조하십시오.
 
 1. **저장**&#x200B;을 클릭합니다.
 

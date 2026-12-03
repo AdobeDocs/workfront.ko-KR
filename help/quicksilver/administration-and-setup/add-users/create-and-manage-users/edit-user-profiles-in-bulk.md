@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
+source-wordcount: '2675'
 ht-degree: 1%
 ---
 # 사용자 프로필 일괄 편집
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
+
 
 사용자 계정을 일괄적으로 편집할 수 있습니다. 사용자를 일괄 편집할 때 특별히 선택한 필드만 선택한 모든 사용자에 대해 동일한 정보로 업데이트됩니다. 선택하지 않은 다른 모든 필드는 각 사용자에 대해 다르더라도 각 개별 사용자에 대해 동일하게 유지됩니다.
 
@@ -194,6 +197,8 @@ ht-degree: 1%
 
   관리자 액세스 권한을 가진 사용자 설정에 대한 자세한 내용은 [사용자에게 액세스 권한 부여](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md)를 참조하십시오.
 
+  <div class="preview">사용자에게 날짜별로 정의된 작업 역할이 있는 경우 사용자를 일괄 편집할 때 날짜가 유지됩니다. 날짜별로 작업 역할을 정의하려면 사용자 프로필을 편집합니다. 자세한 내용은 <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">사용자 프로필 편집</a>을 참조하세요.</div>
+
 * (조건부) 하나 이상의 **다른 역할**&#x200B;을(를) 선택한 경우 각 역할에 대해 **FTE 가용성의 백분율** 필드가 표시됩니다. 사용자의 일정 중 각 작업 역할에 할당되는 시간의 백분율을 지정합니다. 다른 역할에 대한 FTE 가용성 백분율의 기본값은 0%입니다.
 
   다른 역할에 0% FTE 가용성이 있는 경우 사용자가 이러한 역할의 작업에 할당되지 않는 한 리소스 플래너에 표시되지 않습니다.
@@ -279,6 +284,7 @@ ht-degree: 1%
 사용자 및 해당 사용자 프로필의 업데이트 영역에 보낼 주석을 입력합니다.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ ht-degree: 1%
      </tr> 
     </tbody> 
    </table>
+
 -->
 

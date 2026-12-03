@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
+source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3776'
 ht-degree: 3%
 ---
 
@@ -249,6 +249,31 @@ AI 아젠틱 플랫폼이 Workfront 항목을 찾을 수 있지만 생성, 업�
 | 리소스 검색 | `planning_search_resources` | 작업 영역, 레코드 유형 및 보기를 이름별로 검색합니다. | 읽기 |
 | 공유 데이터 검색 | `planning_search_sharing_data` | 공유 및 권한을 위해 이름별로 사용자, 그룹, 팀, 역할 및 회사를 찾습니다. | 읽기 |
 | 사용자 검색 | `planning_search_users` | 페이지 매김이 지원되는 사용자를 검색합니다. | 읽기 |
+
+<div class="preview">
+
+### 계획 달력
+
+이 도구는 설정의 날짜 및 시간 섹션에 있는 Planning의 지역 공휴일 및 사용자 정의 이벤트를 참조합니다.
+
+| 제목 | 도구 이름 | 기능 | 액션 |
+| ------- | ----------- | -------------- | -------- |
+| 캘린더 목록 | planning_get_calendar_list | 달력 목록을 반환합니다. | 읽기 |
+| 휴일 일정이 있는 국가 찾기 | planning_get_holiday_countries | 휴일 캘린더에 사용할 수 있는 국가를 반환합니다. | 읽기 |
+| 휴일 미리 보기 | planning_preview_holidays | 캘린더에 추가되기 전에 휴일을 미리 봅니다. | 읽기 |
+| 휴일 찾기 | planning_get_calendar_holidays | 달력에서 휴일을 반환합니다. | 읽기 |
+| 일정 타임라인 찾기 | planning_get_calendar_timeline | 일정의 타임라인을 반환합니다. | 읽기 |
+| 캘린더 이벤트 검색 | planning_search_calendar_events | 달력에서 이벤트를 검색합니다. | 읽기 |
+| 캘린더 만들기 | planning_create_calendar | 달력을 만듭니다. | 쓰기 |
+| 캘린더 업데이트 | planning_update_캘린더 | 달력을 업데이트합니다. | 쓰기 |
+| 캘린더 삭제 | planning_delete_calendar | 달력을 삭제합니다. | 쓰기 |
+| 달력 이벤트 만들기 | planning_create_calendar_events | 하나 이상의 달력 이벤트를 만듭니다. | 쓰기 |
+| 캘린더 이벤트 업데이트 | planning_update_calendar_event | 달력 이벤트를 업데이트합니다. | 쓰기 |
+| 캘린더 이벤트 삭제 | planning_delete_calendar_events | 하나 이상의 달력 이벤트를 삭제합니다. | 쓰기 |
+
+</div>
+
+
 
 ## 워크플로 도구
 
