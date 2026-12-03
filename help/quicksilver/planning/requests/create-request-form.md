@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
-ht-degree: 2%
+source-wordcount: '3468'
+ht-degree: 1%
 ---
 # Adobe Workfront Planning에서 요청 양식 만들기 및 관리
 
@@ -171,6 +171,11 @@ Workfront Planning 요청 제출에 대한 자세한 내용은 [레코드를 만
    **요청 양식 만들기** 상자가 열립니다.
 
 1. **요청 양식 만들기** 상자에서 요청 양식의 이름을 업데이트합니다. 기본적으로 양식 이름은 **제목 없는 양식**&#x200B;입니다. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. (권장) 요청 양식 이름 옆에 있는 **자세히** 메뉴를 클릭한 다음, **이름 바꾸기**&#x200B;를 클릭하여 이름을 업데이트합니다
+
+   또는
+
+   <span class="preview">미리 보기 환경에서 요청 양식의 양식 이름 필드 내부를 클릭하여 이름을 업데이트합니다.</span>
 1. (선택 사항) 요청 양식에 대해 **설명**&#x200B;을(를) 추가합니다.
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -273,7 +278,7 @@ Workfront Planning 요청 제출에 대한 자세한 내용은 [레코드를 만
 
 완료 옵션을 사용하면 요청된 개체를 만들 때 요청이 완료됨으로 표시되는지 또는 만들어진 개체가 완료되었을 때 요청이 완료됨으로 표시되는지 여부를 설정할 수 있습니다. 지정된 조건을 기반으로 개체가 완료되는 시기를 정의합니다.
 
-요청 양식의 설정 영역에서 권한 섹션을 사용하여 양식을 사용하여 만든 요청에 대한 <!--and non-requestors--> 요청자의 기본 권한을 정의합니다.
+요청 양식의 설정 영역에서 권한 섹션을 사용하여 양식을 사용하여 만든 요청에 대한 요청자 <span class="preview"> 및 비요청자</span>의 기본 권한을 정의합니다.
 
 양식 설정을 구성하려면:
 
@@ -297,43 +302,51 @@ Workfront Planning 요청 제출에 대한 자세한 내용은 [레코드를 만
 1. (조건부) 요청된 객체가 완료될 때 요청이 완료로 표시되도록 선택한 경우 객체가 완료되는 시기를 나타내는 필드 및 값을 선택합니다. 예를 들어 생성된 객체의 상태가 완료로 설정된 경우 Status 필드와 Complete 값을 선택하여 요청을 완료할 수 있습니다.
 
 1. 기본적으로 이 양식을 사용하여 제출한 요청에 대해 사용자가 가질 권한을 구성하려면 왼쪽 패널의 **권한**&#x200B;을 클릭하십시오. 여기서 부여하는 권한은 향후 요청에 즉시 적용되며 기존 요청에 영향을 주지 않습니다.
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> 이 양식을 사용하여 요청을 제출하는 사용자에 대해 이 양식에 제출된 요청에 대한 권한 수준을 선택합니다.
+1. <span class="preview">**요청자 액세스** 섹션에서,</span> 이 양식을 사용하여 요청을 제출하는 사용자에 대해 이 양식에 제출된 요청에 대한 권한 수준을 선택합니다.
 
    * **보기**: 모든 요청자가 양식에 댓글을 달고 공유할 수 있습니다.
    * **참여**: 모든 요청자가 양식에 대해 댓글을 달고, 공유하고, 편집할 수 있습니다.
    * **관리**: 모든 요청자는 양식에 대해 댓글 달기, 공유, 편집 및 삭제할 수 있습니다. 기본 권한입니다.
 
-1. (선택 사항) <!--<span class="preview">In the **Requestor access** section,</span>--> 요청자가 다음 작업을 수행하지 못하도록 각 권한 수준에 대한 세분화된 권한을 선택 취소합니다.
+1. (선택 사항) <span class="preview">**요청자 액세스** 섹션에서,</span> 각 권한 수준에 대한 세분화된 권한을 선택 해제하여 **이 요청을 제출한 모든 사용자**&#x200B;가 다음 작업을 수행하지 않도록 합니다.
 
    * 댓글
    * 공유
    * 편집. 보기에 사용할 수 없습니다.
    * 삭제. Contribute 및 [보기]에는 사용할 수 없습니다.
 
+     >[!TIP]
+     >
+     >여기에서 선택 취소한 세부 권한은 요청 페이지의 해당 사용자와 요청을 공유할 때 흐리게 표시됩니다.
+
+1. <span class="preview">**다른 사용자의 액세스** 섹션에서 **이 작업 영역의 모든 사용자**&#x200B;에 대해 이 양식에 제출한 요청에 대한 권한 수준을 선택합니다. </span>
+
+   <div class="preview">
+
+   * **액세스 권한 없음**: 작업 영역의 사용자가 이 양식을 사용하여 제출된 요청에 액세스할 수 없습니다.
+   * **보기**: Workspace 사용자는 양식에 댓글을 달고 공유할 수 있습니다. 기본 권한입니다.
+   * **참여**: Workspace 사용자는 양식에 대해 댓글을 달고, 공유하고, 편집할 수 있습니다.
+   * **관리**: Workspace 사용자는 양식에 대해 댓글을 달고, 공유하고, 편집하고, 삭제할 수 있습니다.
+
+   </div>
+
+1. <span class="preview">(선택 사항) 가능한 권한 목록에서 작업 영역 사용자가 다음 작업을 수행하지 못하도록 각 권한 수준에 대한 세분화된 권한을 선택 해제합니다.</span>
+
+   <div class="preview">
+
+   * 댓글
+   * 공유
+   * 편집. 보기에 사용할 수 없습니다.
+   * 삭제. Contribute 및 [보기]에는 사용할 수 없습니다.
+
+   </div>
+
+1. <span class="preview"> 이 섹션의 아래쪽에 제공된 상자에 사람, 그룹, 팀, 회사의 역할을 추가하여 요청을 제출하지 않은 사용자에게 지정된 권한이 있는지 표시합니다. </span>
+
+1. <span class="preview"> **사람, 그룹, 팀, 역할 및 회사 검색** 필드에서 엔터티를 추가하고 보기, 기여 또는 관리 권한을 부여합니다.</span>
    >[!TIP]
    >
-   >여기에서 선택 취소한 세부 권한은 요청 페이지의 해당 사용자와 요청을 공유할 때 흐리게 표시됩니다.
-
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
+   ><span class="preview">요청 페이지에서 해당 사용자와 요청을 공유할 때 여기에서 선택 해제한 세부 권한이 흐리게 표시됩니다.</span>
 
 1. 요청을 제출할 때 **양식 채우기** 기능을 사용할 때 사용자 지정 프롬프트를 구성하려면 <span class="preview">**AI 양식 채우기**&#x200B;를 클릭하십시오. </span>
 
