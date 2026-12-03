@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # 수익 및 원가 계층 개요
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Workfront 관리자는 선택적으로 청구 요금, 비용 요금 및 기타 �
 >[!NOTE]
 >
 >작업 할당이 유효 일자로 정의되지 않았습니다. 대신 할당은 비율 카드, 사용자 프로파일 또는 발령 레벨 대체에 관계없이 시스템에서 적용 가능한 비율을 가져옵니다. 유효 일자는 작업 시점을 기준으로 정확한 비율이 적용되도록 보장하지만, 발령을 직접 정의하지는 않습니다.
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### 사용자에 대한 일자 유효 작업 역할
+
+사용자에게 일자 유효 작업 역할이 있는 경우 이 문서의 계층에서 작업 역할 비율은 작업 일자에 유효한 사용자 작업 역할의 비율입니다.
+
+* 실제 비용 및 매출의 경우, Workfront은 시간이 기록된 날짜에 사용자의 작업 역할을 사용합니다.
+* 계획된 비용 및 매출의 경우, Workfront은 계획된 일자에 사용자의 작업 역할을 사용합니다. 해당 기간 동안 사용자의 역할이 변경되면 비율이 평균화됩니다.
+
+사용자 프로필에 직접 설정된 비율은 항상 작업 역할 비율보다 우선합니다. 날짜별 작업 역할 정의에 대한 자세한 내용은 [사용자 프로필 편집](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md)을 참조하십시오.
+
+</div>
 
 ## 청구에 대한 작업 역할 개요
 
