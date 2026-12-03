@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
 workflow-type: tm+mt
-source-wordcount: '1837'
+source-wordcount: '2682'
 ht-degree: 2%
 ---
 
@@ -41,7 +41,10 @@ ht-degree: 2%
 * [애자일 개선 사항](#agile-enhancements)
 * [AI 개선 사항](#ai-enhancements)
 * [문서 개선 사항](#documents-enhancements)
+* [향상된 Financial Management](#financial-management-enhancements)
 * [프로젝트 개선 사항](#project-enhancements)
+* [보고 개선 사항](#reporting-enhancements)
+* [개선 요청](#requesting-enhancements)
 * [기타 개선 사항](#other-enhancements)
 
 ### 관리자 개선 사항
@@ -54,6 +57,73 @@ ht-degree: 2%
             <td><strong>미리보기</strong></td>
             <td><strong>빠른 릴리스</strong></td>
             <td><strong>분기별</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">일괄 편집에서 고급 표시 논리를 적용하는 새로운 시스템 환경 설정</a></p>
+                <p>[!BADGE 워크플로우 Prime 이상]{type=Informative}</p>
+                <p>이제 시스템 기본 설정의 새 설정을 사용하여 오브젝트를 벌크 편집할 때 고급 표시 논리가 작동되는지 여부를 구성할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">기본 표시 논리를 고급 표시 논리로 변환</a></p>
+                <p>[!BADGE 워크플로우 Prime 이상]{type=Informative}</p>
+                <p>고급 논리 옵션을 켜면 기존 기본 표시 논리가 고급 표시 논리 공식으로 자동 변환됩니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">레이아웃 템플릿에서 사용자 정의 애플리케이션을 고정 페이지로 추가</a></p>
+                <p>이제 관리자는 사용자 정의 애플리케이션을 레이아웃 템플릿의 고정 페이지로 추가할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Control MCP tools access by access level</a></p>
+                <p>You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Share companies</a></p>
+                <p>You can now share companies the same way you share other objects such as projects and tasks.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">사용자 정의 영역 변경</a></p>
+                <p>[설정]의 [사용자 정의 분기] 영역이 [날짜 및 이벤트]로 이름이 변경되었으며, [계획] 패키지도 있는 고객을 위한 새로운 섹션이 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">공식 상수</a></p>
+                <p>이제 관리자는 계산된 필드에서 참조할 수 있는 전역적으로 정의된 재사용 가능한 표현식을 만들 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 2일</p></td>
+            <td><p>TBD</p></td>
+            <td><p>TBD</p></td>
         </tr>
         <tr>
             <td>
@@ -76,8 +146,8 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">사용자 정의 필드를 즐겨찾기로 표시</a></p>
-                <p>이제 사용자 지정 필드를 즐겨찾기로 표시하여 필터, 보기 및 그룹화를 작성할 때 사용 가능한 필드의 맨 위와 양식 디자이너 필드 라이브러리에 표시할 수 있습니다.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">사용자 정의 필드를 중요 필드로 표시</a></p>
+                <p>이제 사용자 지정 필드를 추천 필드로 표시하여 필터, 보기 및 그룹화를 작성할 때 사용 가능한 필드의 맨 위와 양식 디자이너 필드 라이브러리에 표시할 수 있습니다.</p>
             </td>
             <td><p>2026년 10월 29일</p></td>
             <td><p>2026년 12월 17일</p></td>
@@ -141,6 +211,24 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">이제 Workfront MCP 서버를 통해 계획 캘린더 및 타임라인 이벤트를 사용할 수 있습니다.</a></p>
+                <p>이제 Workfront MCP 서버의 Planning 달력 도구를 사용하여 Workfront Planning 달력, 휴일 및 사용자 정의 이벤트를 만들고 관리할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">프로덕션 전문가 사전 빌드된 AI Collaborator 구성</a></p>
+                <p>이제 관리자는 사전 빌드된 AI 공동 작업자인 프로덕션 전문가를 필요한 모든 크기의 이미지를 생성하는 작업 에이전트로 구성할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Intake Coordinator가 미리 빌드한 AI Collaborator 구성</a></p>
                 <p>[!BADGE 동시 릴리스]{type=Neutral}</p>
                 <p>이제 관리자는 사전 빌드된 AI 공동 작업자인 Intake 코디네이터를 정보 누락, 불명확성 또는 불일치 여부를 확인하는 작업 에이전트로 구성할 수 있습니다.</p>
@@ -192,7 +280,16 @@ ht-degree: 2%
             <td><strong>빠른 릴리스</strong></td>
             <td><strong>분기별</strong></td>
         </tr>
-            <tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">통합 문서 승인 위임</a></p>
+                <p>이제 통합 문서 승인을 다른 사용자에게 위임할 수 있으며, 다른 사용자는 사용자를 대신하여 검토를 완료하도록 승인, 거부 또는 표시할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobe 클라우드 스토리지 및 통합 검토 및 승인을 위한 Workfront Fusion 시나리오 평가</a></p>
                 <p>이제 Adobe 클라우드 스토리지 및 통합 검토 및 승인을 지원하는 Workfront 버전으로 이동하기 전에 Fusion 마이그레이션 평가 기술을 사용하여 Workfront Fusion 시나리오 중 업데이트가 필요한 항목을 확인할 수 있습니다. </p>
@@ -235,17 +332,6 @@ ht-degree: 2%
             <td><p>January 21, 2027</p></td>
         </tr>
 -->
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
-                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">통합 검토 및 승인 이메일 알림 구성</a></p>
@@ -258,32 +344,48 @@ ht-degree: 2%
     </tbody>
 </table>
 
-<!--
-
-### Financial Management enhancements
+### 향상된 Financial Management
 
 <table>
     <tbody>
         <tr>
-            <td><strong>Feature</strong>
+            <td><strong>기능</strong>
             </td>
-            <td><strong>Preview</strong></td>
-            <td><strong>Fast release</strong></td>
-            <td><strong>Quarterly</strong></td>
+            <td><strong>미리보기</strong></td>
+            <td><strong>빠른 릴리스</strong></td>
+            <td><strong>분기별</strong></td>
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
-                <p>System administrators can now deactivate currencies from the list of exchange rates and activate them again later.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">사용자에 대한 일자 유효 작업 역할</a></p>
+                <p>이제 사용자에게 기간별로 다른 작업 역할을 제공할 수 있으며, Workfront에서는 작업 날짜에 활성화된 역할을 사용하여 재무 정보를 계산합니다.</p>
             </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Apply markup to billable expenses</a></p>
+                <p>You can now apply markup to billable expenses, which is added to the planned and actual revenue of the project.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">환율 비활성화</a></p>
+                <p>시스템 관리자는 이제 환율 목록에서 통화를 비활성화하고 나중에 다시 활성화할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
         </tr>
     </tbody>
 </table>
-
--->
 
 ### 프로젝트 개선 사항
 
@@ -296,6 +398,26 @@ ht-degree: 2%
             <td><strong>빠른 릴리스</strong></td>
             <td><strong>분기별</strong></td>
         </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Project hierarchy now available</a></p>
+                <p>The new Hierarchy area of a project, program, or portfolio shows a collapsible list of all associated projects, tasks, and issues.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Associate projects with a parent project</a></p>
+                <p>You can now group related projects under a parent project to create object hierarchies that represent the relationships between projects.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">댓글 스레드 해결</a></p>
@@ -327,6 +449,106 @@ ht-degree: 2%
     </tbody>
 </table>
 
+### 보고 개선 사항
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>기능</strong>
+            </td>
+            <td><strong>미리보기</strong></td>
+            <td><strong>빠른 릴리스</strong></td>
+            <td><strong>분기별</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">캔버스 대시보드의 Workfront 개체 보고서에 연결된 계획 레코드 포함</a></p>
+                <p>이제 캔버스 대시보드 보고서에 Workfront 개체에 연결된 Planning 레코드의 데이터를 포함할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">테이블 및 드릴다운에서 시간 세그먼트별로 날짜 필드 그룹화</a></p>
+                <p>이제 테이블이나 드릴다운에서 날짜 필드로 그룹화할 때 일, 주, 월 또는 년과 같이 그룹화할 시간 세그먼트를 선택할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">볼 수 없는 대시보드에 대한 액세스 요청</a></p>
+                <p>이제 볼 수 있는 권한이 없는 대시보드에서 직접 액세스를 요청할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">캔버스 대시보드의 테이블 보고서 정렬 환경 설정</a></p>
+                <p>이제 보고서 작성자는 캔버스 대시보드 테이블 보고서에 최대 3개의 기본 정렬 수준을 저장할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">캔버스 대시보드의 계획 단락 필드 필터링 및 빠른 검색</a></p>
+                <p>이제 캔버스 대시보드의 서식 있는 텍스트(단락) 필드 콘텐츠별로 Planning 레코드를 찾을 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">캔버스 대시보드에서 기존 클래식 보고서를 보다 쉽게 찾고 선택할 수 있습니다.</a></p>
+                <p>이제 보고서 목록을 캔버스 대시보드에 추가할 때 올바른 클래식 보고서를 찾을 수 있는 더 많은 방법을 제공합니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">기존 보고서 및 목록의 PDF 내보내기에 유지된 서식 있는 텍스트 서식</a></p>
+                <p>서식 있는 텍스트 사용자 지정 필드에서 적용한 서식은 이제 기존 보고서나 목록을 PDF으로 내보낼 때 표시됩니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### 개선 요청
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>기능</strong>
+            </td>
+            <td><strong>미리보기</strong></td>
+            <td><strong>빠른 릴리스</strong></td>
+            <td><strong>분기별</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">새 요청 경험을 위한 재구성된 요청 랜딩 페이지</a></p>
+                <p>요청 랜딩 페이지에는 다시 설계된 페이지 헤더가 있고, 요청 대기열을 찾기 위한 검색 상자에는 이제 + 요청 버튼이 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 2일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+    </tbody>
+</table>
+
 ### 기타 개선 사항
 
 <table>
@@ -340,6 +562,44 @@ ht-degree: 2%
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">향상된 목록에서 새로 만들기 및 내보내기 단추 다시 디자인</a></p>
+                <p>이제 향상된 목록의 새로 만들기, 추가 및 내보내기 단추가 새로 만들기 및 추가에 대한 파란색 단추와 레이블이 지정된 내보내기 단추와 일치합니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">사용자 정의 섹션을 추가하여 향상된 보기 구성</a></p>
+                <p>이제 고급 목록에서 사용자 정의 섹션을 만들어 내 보기, 공유 보기 및 시스템 보기와 함께 보기를 구성할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">향상된 목록의 보기 복사 변경 사항</a></p>
+                <p>새 복사 옵션은 편집할 수 없는 보기를 복사하고, 이제 기본 설정을 사용하여 복사는 내 변경 사항을 사용하여 복사이며, 관리하는 보기를 복사할 수 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Filter date fields by relative dates in enhanced lists</a></p>
+                <p>You can now filter date fields by relative dates, such as "Is today" or "Is this month," in enhanced lists.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">작업, 문제 및 문서에 대한 요약 패널의 모양과 느낌이 업데이트됨</a></p>
                 <p>요약 패널에는 정보 및 필드가 별도의 탭으로 구성된 업데이트된 모양과 느낌이 있습니다.</p>
             </td>
@@ -347,17 +607,6 @@ ht-degree: 2%
             <td><p>2026년 12월 17일</p></td>
             <td><p>2027년 1월 21일</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Enhanced list button and icon improvements</a></p>
-                <p>Button text and icons in all enhanced lists now match for a more consistent interface across Workfront.</p>
-            </td>
-            <td><p>November 5, 2026</p></td>
-            <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">향상된 목록에서 총 레코드 수 보기</a></p>
@@ -376,17 +625,6 @@ ht-degree: 2%
             <td><p>2026년 11월 12일</p></td>
             <td><p>2027년 1월 21일</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add sections to organize enhanced views</a></p>
-                <p>You can now create sections in the View dropdown menu of an enhanced list to organize related views.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">향상된 목록 업데이트</a></p>
@@ -455,7 +693,7 @@ Desktop Proofing Viewer가 버전 2.3.0으로 업데이트되었습니다. 이 �
 
 * 성능 및 보안 개선을 위해 기본 프레임워크(Electron)를 Chrome 버전 156에서 실행되는 최신 버전으로 업데이트했습니다.
 
-Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용은 [Desktop Proofing Viewer 업데이트](https://experienceleague.adobe.com/ko/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)를 참조하십시오.
+Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용은 [Desktop Proofing Viewer 업데이트](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)를 참조하십시오.
 
 ## 공지
 
@@ -512,10 +750,10 @@ Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=ko).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
 ### 교육 업데이트
 
-각 Adobe Workfront 제품 릴리스의 학습 프로그램, 학습 경로, 비디오 및 안내서에 대한 최신 업데이트를 살펴보십시오. 자세한 내용은 [Workfront 자습서 페이지](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html?lang=ko)의 &quot;새로운 기능&quot; 섹션을 참조하십시오.
+각 Adobe Workfront 제품 릴리스의 학습 프로그램, 학습 경로, 비디오 및 안내서에 대한 최신 업데이트를 살펴보십시오. 자세한 내용은 [Workfront 자습서 페이지](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html)의 &quot;새로운 기능&quot; 섹션을 참조하십시오.

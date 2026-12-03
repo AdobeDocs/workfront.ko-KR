@@ -4,9 +4,9 @@ description: 2027년 1분기 릴리스 기간 동안의 기타 개선 사항
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 654328db7759fdbcf472017936b565ce17f10a54
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1060'
 ht-degree: 0%
 ---
 
@@ -15,6 +15,76 @@ ht-degree: 0%
 이 페이지에서는 미리보기 환경에 대한 2027년 1분기 릴리스의 개선 사항에 대해 설명합니다. 이러한 개선 사항은 언급된 대로 프로덕션 환경에서 사용할 수 있습니다.
 
 2027년 1분기 릴리스 주기에 이 시점에서 사용할 수 있는 모든 변경 사항 목록은 [2027년 1분기 릴리스 개요](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)를 참조하십시오.
+
+## 향상된 목록에서 새로 만들기 및 내보내기 단추 다시 디자인
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+새로 만들기, 추가 및 내보내기 단추 텍스트와 아이콘이 일치하도록 조정되어 Workfront 전반에서 보다 일관된 사용자 경험을 제공합니다. 이제 새로 만들기 및 추가 기능에서 새 파란색 단추를 사용하여 목록에 항목을 추가하거나 만들 수 있으며, 옆에 아이콘과 함께 레이블이 있는 새 내보내기 단추를 사용할 수 있습니다.
+
+자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
+
+## 사용자 정의 섹션을 추가하여 향상된 보기 구성
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+향상된 목록을 보다 효율적으로 구성할 수 있도록 다음 섹션을 추가했습니다.
+
+* 직접 만든 보기를 표시하려면 **내 보기**
+* 나와 공유된 보기에 대해 **공유 보기**
+* 시스템에서 만든 보기의 경우 **시스템 보기**
+
+또한 보기 또는 공유된 보기를 이동할 수 있는 사용자 정의 섹션을 만들 수 있습니다. 시스템 보기는 이동할 수 없습니다.
+
+이 개선 사항은 다음 영역에서 사용할 수 있습니다.
+
+* 요청
+* 홈
+* 홈 또는 메인 메뉴의 우선 순위
+
+자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
+
+## 향상된 목록의 보기 복사 변경 사항
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+향상된 목록의 보기를 복사하는 기능에 대해 다음과 같이 업데이트되었습니다.
+
+* 새 옵션 **복사**&#x200B;를 사용하면 편집 권한이 없는 보기를 복사할 수 있습니다. 여기에는 시스템 보기 또는 사용자와 공유되는 보기가 포함될 수 있습니다. 복사 옵션은 항상 원래 보기 설정을 복사하며 보기에 대한 변경 내용을 포함하지 않습니다. 복사된 보기가 내 보기에 저장됩니다.
+* **기본 설정을 사용하여 복사**&#x200B;에 대한 옵션 이름이 **내 변경 내용을 사용하여 복사**&#x200B;로 변경되었습니다. 이 옵션은 시스템 보기 또는 변경한 사용자와 공유된 보기에서만 사용할 수 있습니다. 복사된 보기가 내 보기에 저장됩니다.
+* 이제 관리하는 보기를 복사할 수 있습니다. 이전에는 가능하지 않았습니다.
+
+자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
+
+<!--
+
+## Filter date fields by relative dates in enhanced lists
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in enhanced lists. These options appear in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for enhanced lists where you can apply a filter.
+
+For information, see [Use enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+
+-->
 
 ## 작업, 문제 및 문서에 대한 요약 패널의 모양과 느낌이 업데이트됨
 
@@ -30,22 +100,6 @@ ht-degree: 0%
 
 * [요약 개요](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md)
 * [문서에 대한 요약 개요](/help/quicksilver/documents/managing-documents/summary-for-documents.md)
-
-<!--
-
-## Enhanced list button and icon improvements
-
->[!NOTE]
->
->Preview: November 5, 2026
->Production fast release: December 17, 2026
->Production for everyone: January 21, 2027
-
-Button text and icons in all enhanced lists have been adjusted to match, to achieve a more consistent user interface across Workfront.
-
-For information, see [Enhanced lists](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
-
--->
 
 ## 향상된 목록에서 총 레코드 수 보기
 
@@ -72,26 +126,6 @@ For information, see [Enhanced lists](/help/quicksilver/workfront-basics/navigat
 이 개선 이전에는 모든 항목이 검색 결과와 일치하는 항목이 강조 표시된 상태로 표시되었습니다.
 
 자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
-
-<!--
-
-## Add sections to organize enhanced views
-
-NOTE FROM CSV: Check whether the areas affected listed below are complete or if there are others. Confirm whether this belongs in the general Workfront release notes.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the View dropdown menu of an enhanced list to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-This enhancement is available in the following areas: Requests, Home, Priorities in the Main Menu.
-
-For information, see [Use enhanced lists](https://experienceleague.adobe.com/ko/docs/workfront/using/basics/navigate/lists-in-adobe-workfront/enhanced-lists).
-
--->
 
 ## 향상된 목록 업데이트
 

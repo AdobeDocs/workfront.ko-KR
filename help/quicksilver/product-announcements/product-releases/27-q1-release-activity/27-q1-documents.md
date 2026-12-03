@@ -4,9 +4,9 @@ description: 2027년 1분기 문서 개선 사항
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: ff4e9e992a9f0cb216bc788a5811e7a34fb51f1b
 workflow-type: tm+mt
-source-wordcount: '548'
+source-wordcount: '624'
 ht-degree: 0%
 ---
 
@@ -15,6 +15,20 @@ ht-degree: 0%
 이 페이지에서는 미리보기 환경에 대한 2027년 1분기 릴리스의 문서 개선 사항에 대해 설명합니다. 이러한 개선 사항은 언급된 대로 프로덕션 환경에서 사용할 수 있습니다.
 
 2027년 1분기 릴리스 주기에 이 시점에서 사용할 수 있는 모든 변경 사항 목록은 [2027년 1분기 릴리스 개요](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)를 참조하십시오.
+
+## 통합 문서 승인 위임
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 3일
+>프로덕션 빠른 릴리스: 2026년 12월 17일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 다른 사용자에게 통합 문서 승인을 위임할 수 있으며, 다른 사용자는 위임 기간 동안 사용자를 대신하여 검토를 완료하도록 승인, 거부 또는 표시할 수 있습니다. 위임된 결정은 승인 워크플로에서 두 이름을 모두 표시하므로 각 결정을 내린 사람이 분명합니다.
+
+기존 문서 및 증명 승인은 지원되지 않습니다.
+
+자세한 내용은 [승인 요청 위임](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md)을 참조하십시오.
 
 ## Adobe 클라우드 스토리지 및 통합 검토 및 승인을 위한 Workfront Fusion 시나리오 평가
 
@@ -51,24 +65,6 @@ Adobe Cloud Drive v1.2.0에는 파일을 업로드하고, 동기화를 관리하
 * **Workfront에서 열기:** Finder, 파일 탐색기 또는 동기화 활동에서 직접 항목의 Workfront 위치를 엽니다.
 
 자세한 내용은 [Adobe 클라우드 드라이브 사용](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) 및 [Adobe 클라우드 드라이브 문제 해결](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md)을 참조하십시오.
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
 
 <!--
 
