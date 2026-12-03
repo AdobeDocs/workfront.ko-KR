@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 3%
+source-wordcount: '973'
+ht-degree: 2%
 ---
 
 # 레코드에 대한 기본 권한 설정
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>\
+<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 작업 공간에 대한 기본 레코드 권한 구성
 
+>[!IMPORTANT]
+>
+><span class="preview">미리 보기 환경에서 작업 영역에 대한 기본 레코드 권한을 더 이상 구성할 수 없습니다.</span>
+
+
 1. 작업 영역 > **기타** 메뉴 ![기타 메뉴](assets/more-menu.png) > **설정** > **레코드 종류**&#x200B;로 이동합니다.
 
    ![Workspace 레코드 종류 설정 영역](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 레코드 유형에 대한 기본 레코드 권한 구성
 
+레코드에 액세스하는 데 사용하는 환경에 따라 레코드 유형에 대한 기본 레코드 권한을 구성하는 방법이 다릅니다.
+
+### 프로덕션에서 레코드 유형에 대한 기본 레코드 권한 구성
+
 1. 레코드 종류 > **기타** 메뉴 ![기타 메뉴](assets/more-menu.png) > **설정** > **레코드 설정**&#x200B;으로 이동합니다.
 
    ![레코드 종류 설정 영역의 레코드 설정 탭](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ at GA, check that the Workfront plans article linked below has Planning info
    >* 레코드 유형에 대한 기여 또는 관리 권한이 이미 있는 항목만 선택할 수 있습니다.
 
    변경 사항은 자동으로 저장됩니다. 저장되면 규칙은 즉시 적용되며 향후 해당 레코드 유형에 대해 생성된 모든 레코드에 자동으로 적용됩니다.
+
+
+<div class="preview">
+
+### 미리보기에서 레코드 종류에 대한 기본 레코드 권한 구성
+
+1. 레코드 종류 > **기타** 메뉴 ![기타 메뉴](assets/more-menu.png) > **설정** > **레코드 설정**&#x200B;으로 이동합니다.
+
+   ![레코드 종류 설정 영역의 레코드 설정 탭](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. 권한 드롭다운 메뉴에서 **레코드 종류에 대한 액세스 권한이 있는 모든 사용자가 볼 수 있음**&#x200B;을 선택하여 이 레코드 종류의 모든 레코드를 볼 수 있는 액세스 권한을 모든 사용자에게 부여합니다.
+1. (선택 사항) 레코드 유형에서 **상속된 사용 권한**&#x200B;에 대한 **꺼짐** 설정을 선택 취소합니다. 이 옵션을 선택 취소하면 레코드 유형에서 권한을 상속할 사용자가 없습니다.
+
+   레코드 작성자는 항상 레코드를 관리할 수 있는 권한이 있습니다.
+
+1. 권한 드롭다운 메뉴에서 **초대된 사람만 액세스 가능**&#x200B;을 선택한 다음 **사람 선택** 필드에 사용자, 그룹, 팀, 역할 또는 회사를 추가합니다.
+1. 추가한 각 엔티티에 대한 권한을 조정합니다.
+
+   >[!NOTE]
+   >
+   >레코드 생성자는 항상 포함되며 제거할 수 없습니다.
+
+   변경 사항은 자동으로 저장됩니다. 저장되면 규칙은 즉시 적용되며 향후 해당 레코드 유형에 대해 생성된 모든 레코드에 자동으로 적용됩니다.
+
+</div>

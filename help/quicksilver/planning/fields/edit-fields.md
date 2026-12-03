@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
+source-wordcount: '1083'
 ht-degree: 1%
 ---
 # 필드 설정 편집
@@ -51,7 +51,11 @@ ht-degree: 1%
 
 Adobe Workfront Planning에서 기존 필드의 설정을 편집할 수 있습니다.
 
-Adobe Workfront Planning 필드 만들기에 대한 자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)를 참조하십시오.
+필드를 편집하는 것은 필드를 만드는 것과 비슷합니다. Adobe Workfront Planning 필드 만들기에 대한 자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)를 참조하십시오.
+
+>[!NOTE]
+>
+>필드를 만들고 저장한 후에는 필드에 대한 일부 정보를 편집할 수 없습니다.
 
 이 문서에서는 Workfront Planning 필드의 설정을 편집하는 방법에 대해 설명합니다. 레코드의 필드 값 편집에 대한 자세한 내용은 [레코드 편집](/help/quicksilver/planning/records/edit-records.md)을 참조하십시오.
 

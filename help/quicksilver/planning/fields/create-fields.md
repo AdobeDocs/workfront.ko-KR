@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
+source-wordcount: '6309'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=ko ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 
    >[!TIP]
    >
-   >보조 작업 영역 <!--in the Production environment-->에서 글로벌 레코드 유형에 대한 필드를 만들 수 없습니다.
+   >프로덕션 환경의 보조 작업 영역에서는 글로벌 레코드 유형에 대한 필드를 만들 수 없습니다.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">미리 보기 환경의 보조 작업 영역에서 글로벌 레코드 형식에 대한 필드를 만들 수 있습니다. 보조 작업 영역에 대해 로컬인 필드는 해당 작업 영역에서만 볼 수 있습니다. </span>
 
 
 1. 기록 유형의 카드를 클릭합니다.
@@ -309,12 +309,9 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
 
    >[!IMPORTANT]
    >
-   >필드를 저장한 후에는 필드의 필드 유형을 변경할 수 없습니다.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* 필드를 저장한 후에는 필드의 필드 유형을 변경할 수 없습니다.
+   >
+   >* 필드 유형 이름과 관련될 수 있는 모든 키워드를 사용할 수 있습니다. 예를 들어 &quot;예산&quot;을 검색하면 숫자 또는 통화 필드 유형이 표시됩니다.
 
 1. 아래 섹션에 설명된 대로 각 필드를 계속 추가합니다.
 1. (선택 사항 및 조건부) 필드를 추가한 후 테이블 보기 열 헤더의 필드 이름 위로 마우스를 가져간 후 **자세히** 드롭다운 메뉴를 클릭한 다음 **필드 편집**&#x200B;을 클릭하여 필드를 편집합니다.
@@ -605,6 +602,23 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    * **설명**: 필드에 대한 추가 정보입니다. 테이블의 필드 열을 마우스로 가리키거나 레코드의 세부 정보 페이지에서 필드 이름 옆에 있는 정보 아이콘을 클릭하면 필드에 대한 설명이 표시됩니다.
    * **통화**: 이 필드에 표시할 통화 유형입니다. ISO(International Organization of Standardization)에 따른 통화 목록입니다.
    * **전체 자릿수**: 필드에 기록할 소수 자릿수입니다. 최대 6개의 소수를 표시할 수 있습니다.
+
+   <div class="preview">
+
+   * **재무 데이터 액세스 형식**: 사용자가 이 필드를 보거나 편집하려면 액세스 수준에 있어야 하는 재무 데이터 액세스 형식에 대한 옵션을 선택하십시오. 다음 옵션 중에서 선택합니다.
+
+     * **권한이 필요하지 않습니다**: 이 필드에 액세스하려면 재무 데이터에 액세스하지 않아도 됩니다.
+     * **일반**: **일반 재무 보기**&#x200B;가 있으면 필드를 볼 수 있고 **일반 재무 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+     * **청구**: **청구 요금 보기**&#x200B;가 있으면 필드를 볼 수 있고 **청구 요금 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+     * **비용**: **비용 비율 보기**&#x200B;가 있으면 필드를 볼 수 있고 **비용 비율 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+
+     >[!NOTE]
+     >
+     >통화 유형 필드에만 재무 데이터에 대한 권한이 필요합니다. 자세한 내용은 [재무 데이터에 대한 액세스 권한 부여](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)를 참조하십시오.
+
+
+   </div>
+
    * **음수 허용**: 이 필드에 음수 통화 값을 허용하려면 이 옵션을 선택하십시오. 이 옵션은 기본적으로 선택되지 않습니다.
    * **필드 액세스**: 이 필드에 다른 사용자가 사용할 수 있는 권한을 나타냅니다.
 
@@ -672,7 +686,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    >
    >* 현재 레코드 유형에서 최대 4개의 필드(및 개체)가 떨어진 필드를 참조할 수 있습니다. 예를 들어, 활동 레코드 유형(1)에 대한 공식 필드를 생성하고 활동이 Workfront 프로젝트(3)에 연결된 캠페인 레코드 유형(2)에 연결된 경우, 활동 레코드 유형에 대해 생성 중인 공식에서 프로젝트의 예산 필드(4)를 참조할 수 있습니다.
    >
-   >![공식 예제 프로젝트 예산 4개 필드 제거됨 &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![공식 예제 프로젝트 예산 4개 필드 제거됨 ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (선택 사항) **최대화**&#x200B;를 클릭하여 더 넓은 영역에서 수식 상자를 엽니다.
