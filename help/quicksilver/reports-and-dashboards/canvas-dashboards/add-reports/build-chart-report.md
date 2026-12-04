@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
+source-wordcount: '1957'
 ht-degree: 4%
 ---
 # 캔버스 대시보드에서 차트 보고서 작성
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -188,13 +190,21 @@ ht-degree: 4%
 
 1. **열 추가**&#x200B;를 클릭한 다음 테이블에 열로 표시할 필드를 선택합니다. 추가할 각 열에 대해 이 프로세스를 반복합니다.
 
+1. <span class="preview">기본 정렬 옵션 구성:</span>
+
+   1. <span class="preview">열에 대한 정렬을 사용하려면 **열** 탭에서 **정렬** ![정렬 아이콘](assets/add-sort-icon.png) 아이콘을 클릭합니다.</span>
+   1. <span class="preview">오름차순 또는 내림차순을 기본값으로 설정하려면 페이지 상단 근처에 있는 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **오름차순** ![오름차순 아이콘](assets/ascending-icon.png) 또는 **내림차순** ![내림차순 아이콘](assets/descending-icon.png) 정렬 아이콘을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
+   1. <span class="preview">열을 기준으로 정렬하는 기능을 제거하려면 페이지 상단의 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **삭제** ![오름차순 아이콘](assets/delete.png)을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
+
 ### 드릴다운 그룹 설정
 
-왼쪽 패널에서 **드릴다운 그룹 설정** ![그룹 설정](assets/drilldown-group-icon.png) 아이콘을 클릭한 다음 드릴다운 테이블에 대한 그룹화를 추가합니다.
+1. 왼쪽 패널에서 **드릴다운 그룹 설정** ![그룹 설정](assets/drilldown-group-icon.png) 아이콘을 클릭한 다음 드릴다운 테이블에 대한 그룹화를 추가합니다.
 
-자세한 내용은 [차트 및 KPI 보고서에서 드릴다운 그룹화 구성](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)([캔버스 대시보드의 보고서 데이터 그룹화](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md))을 참조하십시오.
+1. <span class="preview">(선택 사항) 날짜 필드를 특정 기간별로 그룹화하려면 **그룹화 기준**&#x200B;을 클릭하고 원하는 옵션을 선택합니다.</span>
 
-보고서를 만들고 대시보드에 추가하려면 **저장**&#x200B;을 클릭하세요.
+   자세한 내용은 [차트 및 KPI 보고서에서 드릴다운 그룹화 구성](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)([캔버스 대시보드의 보고서 데이터 그룹화](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md))을 참조하십시오.
+
+1. 보고서를 만들고 대시보드에 추가하려면 **저장**&#x200B;을 클릭하세요.
 
 ## 차트 보고서 예제 작성
 

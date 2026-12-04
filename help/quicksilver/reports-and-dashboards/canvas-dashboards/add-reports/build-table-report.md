@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 8%
+source-wordcount: '1290'
+ht-degree: 7%
 ---
 # 캔버스 대시보드에서 표 보고서 작성
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ ht-degree: 8%
 
 1. 아래 단계에 따라 **테이블 빌드** 섹션을 구성하십시오.
 
-   1. 왼쪽 패널에서 **테이블 열** ![테이블 작성 아이콘](assets/drilldown-column.png) 아이콘을 클릭합니다.
+1. 왼쪽 패널에서 **테이블 열** ![테이블 작성 아이콘](assets/drilldown-column.png) 아이콘을 클릭합니다.
 
-   1. **열 추가**&#x200B;를 클릭한 다음 테이블에 열로 표시할 필드를 선택합니다. 오른쪽 미리보기 섹션에 열이 나타납니다.
+   1. 열 추가 또는 제거:
 
+      1. **열 추가**&#x200B;를 클릭한 다음 테이블에 열로 표시할 필드를 선택합니다. 오른쪽 미리보기 섹션에 열이 나타납니다.
+      1. 추가할 각 열에 대해 위 단계를 반복합니다.
 
+   1. <span class="preview">기본 정렬 옵션 구성:</span>
 
-   1. 추가할 각 열에 대해 위 단계를 반복합니다.
+      1. <span class="preview">열에 대한 정렬을 사용하려면 **열** 탭에서 **정렬** ![정렬 아이콘](assets/add-sort-icon.png) 아이콘을 클릭합니다.</span>
+      1. <span class="preview">오름차순 또는 내림차순을 기본값으로 설정하려면 페이지 상단 근처에 있는 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **오름차순** ![오름차순 아이콘](assets/ascending-icon.png) 또는 **내림차순** ![내림차순 아이콘](assets/descending-icon.png) 정렬 아이콘을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
+      1. <span class="preview">열을 기준으로 정렬하는 기능을 제거하려면 페이지 상단의 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **삭제** ![오름차순 아이콘](assets/delete.png)을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
 
 1. 왼쪽 패널에서 **필터** ![필터 아이콘](assets/filter-icon.png) 아이콘을 클릭한 다음 표시할 데이터를 결정하는 조건을 구성합니다.
 
