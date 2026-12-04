@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 3%
 ---
 # 캔버스 대시보드에서 보고서 데이터 그룹화
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ ht-degree: 3%
 
 1. **그룹화 추가**&#x200B;를 클릭한 다음 그룹화할 필드를 선택합니다. 오른쪽 미리보기에 그룹화가 나타납니다.
 
+1. <span class="preview">(선택 사항) 날짜 필드를 특정 기간별로 그룹화하려면 **그룹화 기준**&#x200B;을 클릭하고 원하는 옵션을 선택합니다.</span>
+
 1. (선택 사항) 더 많은 그룹화를 추가하려면 반복하십시오.
 
 ## 차트 및 KPI 보고서에서 드릴다운 그룹화 구성
@@ -97,6 +101,8 @@ ht-degree: 3%
 1. **구성** 대화 상자에서 왼쪽 패널의 **드릴다운 그룹 설정** 아이콘을 클릭합니다.
 
 1. **그룹화 추가**&#x200B;를 클릭한 다음 드릴다운 테이블을 그룹화할 필드를 선택합니다.
+
+1. <span class="preview">(선택 사항) 날짜 필드를 특정 기간별로 그룹화하려면 **그룹화 기준**&#x200B;을 클릭하고 원하는 옵션을 선택합니다.</span>
 
 ## 피벗 테이블 보고서에서 세그먼트 구성
 

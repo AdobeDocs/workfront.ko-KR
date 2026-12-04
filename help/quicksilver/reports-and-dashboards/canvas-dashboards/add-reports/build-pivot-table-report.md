@@ -5,12 +5,14 @@ title: 캔버스 대시보드에서 피벗 테이블 보고서 작성
 description: 피벗 테이블 보고서를 캔버스 대시보드에 추가하여 데이터의 집계된 합계를 테이블 형식으로 볼 수 있습니다.
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 6%
+source-wordcount: '1588'
+ht-degree: 5%
 ---
 # 캔버스 대시보드에서 피벗 테이블 보고서 작성
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -135,6 +137,12 @@ ht-degree: 6%
    1. 왼쪽 패널에서 **드릴다운 열** ![드릴다운 열 아이콘](assets/drilldown-column.png) 아이콘을 클릭합니다.
 
    1. **열 추가**&#x200B;를 클릭한 다음 드릴다운 테이블에 열로 표시할 필드를 선택합니다. 추가할 각 열에 대해 이 프로세스를 반복합니다.
+
+   1. <span class="preview">기본 정렬 옵션 구성:</span>
+
+      1. <span class="preview">열에 대한 정렬을 사용하려면 **열** 탭에서 **정렬** ![정렬 아이콘](assets/add-sort-icon.png) 아이콘을 클릭합니다.</span>
+      1. <span class="preview">오름차순 또는 내림차순을 기본값으로 설정하려면 페이지 상단 근처에 있는 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **오름차순** ![오름차순 아이콘](assets/ascending-icon.png) 또는 **내림차순** ![내림차순 아이콘](assets/descending-icon.png) 정렬 아이콘을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
+      1. <span class="preview">열을 기준으로 정렬하는 기능을 제거하려면 페이지 상단의 **정렬** 탭을 클릭한 다음 원하는 열 옆에 있는 **삭제** ![오름차순 아이콘](assets/delete.png)을 클릭합니다. 새 정렬 순서를 반영하도록 테이블 미리 보기가 업데이트됩니다.</span>
 
 1. 보고서를 만들고 대시보드에 추가하려면 **저장**&#x200B;을 클릭하세요.
 
