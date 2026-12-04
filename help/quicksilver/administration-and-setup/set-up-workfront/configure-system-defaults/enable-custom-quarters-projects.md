@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 2%
 ---
 # Workfront 프로젝트에 대한 사용자 정의 분기 활성화
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. 프로덕션 환경에서 **[!UICONTROL 사용자 지정 분기]**&#x200B;를 클릭합니다.
 
-1. <span class="preview">(조건부) 미리 보기 환경에서 **[!UICONTROL 날짜 및 이벤트]**</span>를 클릭합니다.
+1. <span class="preview">(조건부) 미리 보기 환경에서 **[!UICONTROL 날짜 및 이벤트]**.</span>를 클릭합니다.
 
    <span class="preview">**사용자 지정 분기** 페이지가 **날짜 및 이벤트** 섹션에서 열립니다.</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > 회사에서 [!DNL Workfront Planning]을(를) 구입한 경우 분기 간에 차이가 있거나 중복되는 경우 사용자 정의 분기를 저장할 수 없습니다.
    >![겹침 경고가 있는 사용자 지정 분기](assets/custom-quarters-with-overlap-warning.png)
-   >[!DNL Workfront]명의 고객에게만 분기 간 간격 및 중복이 허용됩니다.
+   >Planning 패키지가 없는 [!DNL Workfront] 고객에게만 분기 간 간격 및 겹침이 허용됩니다.
 
 1. (선택 사항 및 조건부) 회사에서 [!DNL Workfront Planning] 없이 [!DNL Workfront]만 구입한 경우 회계 분기를 참조하는 보고 요소를 만듭니다.
 

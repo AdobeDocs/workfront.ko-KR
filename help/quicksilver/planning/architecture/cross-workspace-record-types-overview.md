@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '2078'
 ht-degree: 0%
@@ -194,6 +194,10 @@ Adobe Workfront Planning에서 레코드 유형에 대해 작업 영역 간 기�
   * 비즈니스 규칙 만들기 및 관리
 
     보조 작업 영역의 레코드 유형에 추가된 비즈니스 규칙은 이 작업 영역의 레코드에만 적용됩니다.
+
+  </div>
+
+  <div class="preview">
 
   * 새 필드 추가
 

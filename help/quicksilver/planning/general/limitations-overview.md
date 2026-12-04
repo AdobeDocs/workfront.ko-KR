@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 2%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ Adobe Workfront Planning에는 인스턴스에서 생성할 수 있는 객체 �
 | <span class="preview">레코드 종류당 긴 텍스트 조회 필드 수</span> | 5 |
 | <span class="preview">단일 긴 텍스트 조회 필드 셀의 값(표 보기)에 있는 문자 수</span> | 50,000자 |
 | <span class="preview">글로벌 레코드 종류를 </span>(으)로 가져올 수 있는 작업 영역 수 | 100 |
-| <span class="preview">글로벌 레코드 형식에 사용할 수 있는 필드 수 </span> | 기본 원본 작업 영역의 <span class="preview">500 <br> 다른 모든 보조 작업 영역의 로컬 필드 100개</span> |
+| <span class="preview">글로벌 레코드 형식에 사용할 수 있는 필드 수 </span> | 기본 원본 작업 영역의 <span class="preview">500 <br> 보조 작업 영역의 로컬 필드 100개</span> |
 
 
 

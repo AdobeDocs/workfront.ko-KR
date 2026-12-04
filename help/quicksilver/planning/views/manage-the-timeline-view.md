@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 1%
@@ -689,8 +689,12 @@ Old:
 
 1. <span class="preview">(조건부 및 선택 사항) 시스템 관리자인 경우 다음 중 하나를 클릭하여 설정 영역으로 이동하여 이벤트 또는 휴일 달력을 설정합니다.</span>
 
-   * <span class="preview">**이벤트 캘린더 편집**</span>
-   * <span class="preview">**휴일 일정 편집**</span>
+   <div class="preview">
+
+   * **이벤트 캘린더 편집**
+   * **휴일 일정 편집**
+
+   </div>
 
    자세한 내용은 [Adobe Workfront Planning에 대한 사용자 정의 영역 구성](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)을 참조하십시오.
 

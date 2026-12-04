@@ -19,10 +19,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
-ht-degree: 1%
+source-wordcount: '1551'
+ht-degree: 2%
 ---
 
 # Workfront Planning 필드 공유
@@ -135,12 +135,7 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
 * 통화 유형 필드에 액세스하려면 사용자가 자신의 액세스 수준에서 재무 데이터에 액세스해야 할 수 있습니다.
 
-  다음은 재무 데이터에 대한 액세스 권한 및 해당 필드에 받게 되는 권한 목록입니다.
-
-  * **권한이 필요하지 않습니다**: 필드에 액세스하려면 재무 데이터에 액세스하지 않아도 됩니다.
-  * **일반**: **일반 재무 보기** 액세스 권한이 있는 경우 필드를 볼 수 있으며 **일반 재무 편집**&#x200B;이 있는 경우 필드 값을 편집할 수 있습니다.
-  * **청구**: **청구 요금 보기** 액세스 권한이 있으면 필드를 볼 수 있고, **청구 요금 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
-  * **비용**: **비용 비율 보기** 액세스 권한이 있으면 필드를 볼 수 있고, **비용 비율 편집**&#x200B;이 있으면 필드 값을 편집할 수 있습니다.
+  자세한 내용은 [필드 만들기](/help/quicksilver/planning/fields/create-fields.md) 문서의 &quot;통화&quot; 섹션을 참조하십시오.
 
   >[!NOTE]
   >

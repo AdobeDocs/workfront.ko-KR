@@ -5,9 +5,9 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1495'
 ht-degree: 2%
 ---
 <!--add to TOC-->
@@ -133,13 +133,17 @@ Workfront 관리자는 조직의 사용자 정의 분기를 구성할 때 Adobe 
 
 1. (선택 사항 및 조건부) Workfront Planning에서 사용자 정의 분기 및 주를 보려면 레코드 유형 페이지로 이동하여 타임라인 보기를 엽니다. 보기에는 새 사용자 정의 분기 및 주가 표시됩니다.
 
+   >[!TIP]
+   >
+   >구성만 한 경우 페이지를 새로 고쳐야 할 수 있습니다.
+
+
    자세한 내용은 [타임라인 보기 관리](/help/quicksilver/planning/views/manage-the-timeline-view.md)를 참조하십시오.
 
    >[!IMPORTANT]
    >
    > 분기 간에 간격이 있거나 겹치는 경우 사용자 정의 분기를 저장할 수 없습니다.
    >![겹침 경고가 있는 사용자 지정 분기](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >[!DNL Workfront]명의 고객에게만 분기 간 간격 및 중복이 허용됩니다.
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ Workfront 관리자는 조직의 사용자 정의 분기를 구성할 때 Adobe 
 #### 사용자 정의 영역 구성
 
 1. 위에서 설명한 대로 **날짜 및 이벤트** 구성을 시작한 다음 **사용자 지정 분기**&#x200B;를 클릭합니다.
+
+   ![Planning용 사용자 정의 분기](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. 사용자 정의 분기의 이름을 입력합니다. 예를 들어 &quot;2021년 1분기 회계&quot;
 1. 사용자 정의 분기의 시작 및 종료 날짜를 선택합니다.
@@ -221,11 +227,14 @@ Workfront 관리자는 조직의 사용자 정의 분기를 구성할 때 Adobe 
 
    ![설정의 지역 휴일](assets/regional-holidays-in-setup.png)
 
-1. **선택하지 않은 캘린더** 검색 상자에 국가 이름을 입력한 다음 + 아이콘을 클릭하여 선택한 캘린더 목록에 추가합니다.
+1. **선택하지 않은 캘린더** 검색 상자에 국가 이름을 입력한 다음 + 아이콘을 클릭하여 **선택한 캘린더** 목록에 추가하거나 개별 휴일을 선택하여 캘린더에 추가하십시오.
 
-   오른쪽 달력 미리 보기에서 해당 달력과 연결된 휴일이 표시됩니다.
+   오른쪽 달력 미리 보기에서 선택한 달력과 연관된 휴일이 표시됩니다.
 
    Workfront은 사용 가능한 달력을 구성하며 편집할 수 없습니다.
+1. (선택 사항) 선택한 달력 중 하나를 확장하고 포함하지 않을 휴일을 선택 취소합니다.
+
+   캘린더가 자동으로 저장됩니다.
 
 1. **기본 메뉴** > **계획** > 작업 공간 > 레코드 유형 > 타임라인 보기로 이동하여 타임라인 보기의 맨 위에서 **휴일 및 이벤트** 섹션을 봅니다. 보기의 **설정**&#x200B;에 이 섹션을 표시하도록 선택해야 합니다.
 
@@ -246,8 +255,13 @@ Workfront 관리자는 조직의 사용자 정의 분기를 구성할 때 Adobe 
      >사용자 지정 이벤트 달력은 기본적으로 사용할 수 있지만, 관리자가 이름을 바꿀 수도 있습니다.
    * **드롭다운 메뉴**&#x200B;에서 다른 일정을 선택하거나 **새 이벤트 일정**&#x200B;을 클릭하여 일정을 만드십시오. **이름**&#x200B;을(를) 추가한 다음 **만들기**&#x200B;를 클릭합니다.
    * 이벤트가 포함된 CSV, Excel 또는 iCalendar(.ics) 파일을 추가하려면 **파일 업로드**&#x200B;를 클릭하십시오.
+   * 캘린더에서 하루를 두 번 클릭하여 **새 이벤트** 상자를 열고 사용자 지정 이벤트를 추가하고, **이름**, **이벤트 캘린더**, **색상**, **시작 날짜** 및 **종료 날짜**&#x200B;를 선택하여 저장합니다.
 
    오른쪽의 달력 미리 보기에서 선택한 달력에서 이벤트가 보이기 시작합니다.
+
+   캘린더가 자동으로 저장됩니다.
+1. (선택 사항) 캘린더에서 이벤트를 제거하려면 캘린더 왼쪽의 목록에서 이벤트 이름을 마우스로 가리킨 다음 **자세히** > **삭제**&#x200B;를 클릭합니다. 이벤트는 달력에서 즉시 제거되며 복구할 수 없습니다.
+
 1. **기본 메뉴** > **계획** > 작업 공간 > 레코드 유형 > 타임라인 보기로 이동하여 타임라인 보기의 맨 위에서 **휴일 및 이벤트** 섹션을 봅니다. 보기의 **설정**&#x200B;에 이 섹션을 표시하도록 선택해야 합니다.
 
    자세한 내용은 [타임라인 보기 관리](/help/quicksilver/planning/views/manage-the-timeline-view.md)를 참조하십시오.
