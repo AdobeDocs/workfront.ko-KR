@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 4%
+source-wordcount: '651'
+ht-degree: 3%
 ---
 # 문서에 대한 증명 만들기
 
@@ -88,7 +88,8 @@ If a proof fails to generate after following the steps described in the followin
 
    >[!TIP]
    >
-   >이 프로세스를 자동화하려면 사용자 프로필에서 **문서를 업로드할 때 증명을 자동으로 생성** 설정을 활성화할 수 있습니다. 자세한 내용은 [내 설정 구성](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md) 을 참조하십시오.
+   >이 프로세스를 자동화하려면 사용자 프로필에서 **문서를 업로드할 때 증명을 자동으로 생성** 설정을 활성화할 수 있습니다. 자세한 내용은 [내 설정 구성](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md)을 참조하세요. <br>
+   >문서가 Adobe Experience Manager Assets과 연결된 폴더에 업로드된 경우에는 이 설정이 작동하지 않습니다. 자세한 내용은 [Experience Manager Assets 또는 Assets Essentials에 대해 연결된 에셋 증명](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md)을 참조하십시오.
 
 1. 표시되는 **새 증명** 페이지에서 다음을 수행할 수 있습니다.
 

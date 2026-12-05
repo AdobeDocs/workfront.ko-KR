@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '520'
 ht-degree: 3%
 ---
 # 미리보기 샌드박스 환경에서 보고서 보내기
@@ -88,22 +88,13 @@ ht-degree: 3%
 
 ## 미리보기 환경에서 보고서 예약
 
-* [미리보기 환경에서 보고서 예약](#schedule-reports-in-the-preview-environment)
-
-### 미리보기 환경에서 보고서 예약
-
-미리 보기 환경에서 배달된 보고서가 생성되는지 여부는 **이 테스트 환경에서 전자 메일 받기**&#x200B;의 사용 여부에 따라 달라집니다.
-
-샌드박스 환경에서 전자 메일을 사용하는 방법에 대한 자세한 내용은 [미리 보기 샌드박스 환경에서 전자 메일 배달 사용](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md)을 참조하십시오.
-
-![샌드박스에서 이메일 수신 옵션](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 미리보기 환경에서 보고서 배달을 예약하는 것은 프로덕션 환경에서 보고서를 예약하는 것과 동일합니다. 보고서 배달 예약에 대한 자세한 내용은 [보고서 배달 개요](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)를 참조하세요.
 
-미리보기 환경에서 보고서 배달을 예약할 때 다음과 같은 시나리오가 존재합니다.
+>[!IMPORTANT]
+>
+>미리보기 환경에서 보고서 배달을 예약할 때 시스템은 보고서를 받는 사용자에게 이메일을 보내지 않으며, 이 테스트 환경에서 이메일 수신 설정이 활성화되어 있더라도 파일이 만들어지지 않습니다.
 
-* 보고서를 받는 사용자에 대해 **이 테스트 환경에서 전자 메일 수신**&#x200B;을 사용하지 않도록 설정하면 보고서 배달을 예약할 때 파일이 생성되지 않습니다.
-* 보고서를 받는 사용자에 대해 **이 테스트 환경에서 전자 메일 수신**&#x200B;을 사용하도록 설정하면 보고서의 배달 일정을 예약할 때 생성되는 파일이 사용자의 문서 탭에 추가됩니다.
 
 ## 사용자 지정 새로 고침 샌드박스 환경에서 보고서 예약
 
