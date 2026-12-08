@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=ko ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -305,6 +305,12 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -686,7 +692,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
    >
    >* 현재 레코드 유형에서 최대 4개의 필드(및 개체)가 떨어진 필드를 참조할 수 있습니다. 예를 들어, 활동 레코드 유형(1)에 대한 공식 필드를 생성하고 활동이 Workfront 프로젝트(3)에 연결된 캠페인 레코드 유형(2)에 연결된 경우, 활동 레코드 유형에 대해 생성 중인 공식에서 프로젝트의 예산 필드(4)를 참조할 수 있습니다.
    >
-   >![공식 예제 프로젝트 예산 4개 필드 제거됨 &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![공식 예제 프로젝트 예산 4개 필드 제거됨 ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (선택 사항) **최대화**&#x200B;를 클릭하여 더 넓은 영역에서 수식 상자를 엽니다.
@@ -716,7 +722,7 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
      >
      >공식의 결과가 선택한 형식과 일치하지 않으면 필드에 오류 메시지가 표시됩니다.
 
-1. &#x200B;
+1. 
    * **필드 액세스** 필드를 업데이트하여 이 필드에 다른 사용자가 사용할 수 있는 권한을 지정하십시오.
 
 1. Click **Create**.
@@ -949,8 +955,31 @@ You can use the Approved by field type to add the user who last approved the req
 
    새 레코드 ID 유형 필드가 레코드 유형에 열로 추가되고 해당 값은 영숫자 값으로 미리 채워집니다.
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

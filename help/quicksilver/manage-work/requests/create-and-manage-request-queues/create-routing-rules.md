@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cda89e85b94d1669e33aa572dfd21cd9e594def9
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '553'
 ht-degree: 3%
@@ -81,7 +81,7 @@ ht-degree: 3%
 
 1. 요청에 대한 라우팅 규칙을 추가할 프로젝트로 이동합니다.
 1. 왼쪽 패널에서 **라우팅 규칙**&#x200B;을 클릭합니다.
-1. 새 규칙을 추가하려면 **새 라우팅 규칙**&#x200B;을 클릭하세요. **새 라우팅 규칙** 상자가 열립니다.
+1. 새 규칙을 추가하려면 **새 라우팅 규칙**&#x200B;을 클릭합니다. **새 라우팅 규칙** 상자가 열립니다.
 
    ![새 라우팅 규칙 상자](assets/new-routing-rule-box.png)
 

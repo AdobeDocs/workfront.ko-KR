@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 2%
 ---
 # 스코어카드 만들기
@@ -164,6 +164,7 @@ ht-degree: 2%
 1. **저장**&#x200B;을 클릭합니다.
 
    이렇게 하면 원래 스코어카드와 동일한 정보를 가진 새 스코어카드가 만들어집니다. 이제 프로젝트 관리자는 이를 프로젝트 비즈니스 사례에 첨부할 수 있습니다.
+1. (선택 사항) 스코어카드 목록을 쉼표로 구분된 또는 Excel 파일로 내보내려면 **내보내기**&#x200B;를 클릭한 다음 **CSV** 또는 **XLSX**&#x200B;를 선택합니다.
 
 ## 프로젝트에 스코어카드 적용
 

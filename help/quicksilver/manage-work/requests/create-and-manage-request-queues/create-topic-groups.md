@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 4%
 ---
 # 주제 그룹 만들기
@@ -100,6 +100,8 @@ ht-degree: 4%
 1. 왼쪽 패널에서 **주제 그룹**&#x200B;을 클릭합니다.
 1. **새 주제 그룹**&#x200B;을 클릭합니다.
 
+   **새 주제 그룹** 상자가 열립니다.
+
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
 1. 다음 정보를 지정합니다.
@@ -113,3 +115,8 @@ ht-degree: 4%
    요청 제출에 대한 자세한 내용은 [Adobe Workfront 요청 만들기 및 제출](../../../manage-work/requests/create-requests/create-submit-requests.md)을 참조하십시오.
 
 1. 기존 주제 그룹을 편집하려면 주제 그룹 목록에서 주제 그룹 옆에 있는 확인란을 선택하고 화면 하단의 작업 표시줄에서 **편집**&#x200B;을 클릭한 다음 열리는 창에서 세부 정보를 편집합니다. 변경 내용을 저장하려면 **저장**&#x200B;을 클릭하세요.
+
+1. (선택 사항) 항목 그룹 목록의 오른쪽 상단에 있는 **내보내기**&#x200B;를 클릭하여 목록을 다음 유형의 파일로 내보냅니다.
+
+   * CSV로 내보내기
+   * XLSX

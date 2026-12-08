@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1811'
+source-wordcount: '1936'
 ht-degree: 1%
 ---
 # [!DNL SharePoint] 통합 구성
@@ -142,6 +142,25 @@ SharePoint으로 문서를 전송하려면 다음 작업을 수행하십시오.
 
 1. **저장**&#x200B;을 클릭합니다.
 
+## 새 SharePoint 통합 추가
+
+1. Workfront 왼쪽 상단의 **[!UICONTROL 주 메뉴]** 아이콘 ![주 메뉴](/help/_includes/assets/main-menu-icon-left-nav.png)를 클릭한 다음 **[!UICONTROL 설정]** ![설정 아이콘](/help/_includes/assets/gear-icon-setup.png)을 클릭합니다.
+1. 왼쪽 탐색에서 **[!UICONTROL 문서]**&#x200B;를 선택한 다음 **[!UICONTROL [!DNL SharePoint]통합]**&#x200B;을 선택합니다.
+1. **SharePoint 통합 추가**&#x200B;를 클릭합니다.
+
+SharePoint 통합 상자가 열립니다.
+
+1. 다음 필드를 업데이트합니다.
+
+* **이름**: SharePoint 통합에 이름을 지정하십시오.
+* **SharePoint 호스트 인스턴스**: 프로토콜 없이 SharePoint 호스트 인스턴스를 추가합니다. 예: `mycompany.sharepoint.com`.
+* **Azure 액세스 도메인**: Office 365 사이트에 등록할 때 만들어진 `*.onmicrosoft.com` 도메인입니다.
+* 사이트 모음 인증: 모든 사용자에게 관리 권한이 있는 인증에 사용되는 사이트 모음. 예: `/sites/attaskAuthenticate`.
+* **SharePoint 클라이언트 ID**: SharePoint에 Workfront을 등록할 때 받은 SharePoint 클라이언트 ID입니다.
+* **SharePoint 클라이언트 암호**: SharePoint에 Workfront을 등록할 때 SharePoint 클라이언트 암호를 받았습니다.
+
+1. **확인**&#x200B;을 클릭합니다.
+
 ## SharePoint 통합 보기 및 관리
 
 조직의 [!DNL SharePoint] 통합을 보고 관리하려면:
@@ -152,7 +171,7 @@ SharePoint으로 문서를 전송하려면 다음 작업을 수행하십시오.
    조직의 [!DNL SharePoint] 통합 목록이 나타납니다.
 
 1. (선택 사항) [!DNL SharePoint] 통합을 편집하려면 옆에 있는 확인란을 선택한 다음 화면 하단의 파란색 막대에서 **[!UICONTROL 편집]**&#x200B;을 클릭합니다.
-1. (선택 사항) [!DNL SharePoint] 통합을 사용하지 않으려면 옆에 있는 확인란을 선택한 다음 화면 하단의 파란색 막대에서 **[!UICONTROL 사용 안 함]**&#x200B;을 클릭합니다.
+1. (선택 사항) [!DNL SharePoint] 통합을 비활성화하려면 옆에 있는 확인란을 선택한 다음 화면 하단의 파란색 막대에서 **[!UICONTROL 비활성화]**&#x200B;를 클릭합니다.
 
 ## [!DNL SharePoint] 통합에 대한 보안, 액세스 및 권한 부여 정보
 
@@ -211,7 +230,7 @@ SharePoint으로 문서를 전송하려면 다음 작업을 수행하십시오.
 
 1. Workfront 왼쪽 상단의 **[!UICONTROL 주 메뉴]** 아이콘 ![주 메뉴](/help/_includes/assets/main-menu-icon-left-nav.png)를 클릭한 다음 **[!UICONTROL 설정]** ![설정 아이콘](/help/_includes/assets/gear-icon-setup.png)을 클릭합니다.
 1. 왼쪽 탐색에서 **[!UICONTROL 문서]**&#x200B;를 선택한 다음 **[!UICONTROL 클라우드 공급자]**&#x200B;를 선택하십시오.
-1. **[!DNL SharePoint]** 옵션과 **[!UICONTROL [!DNL SharePoint] (Graph API)]** 옵션이 모두 활성화되어 있는지 확인하십시오.
+1. **[!DNL SharePoint]** 옵션과 **[!UICONTROL [!DNL SharePoint](Graph API)]** 옵션이 모두 활성화되어 있는지 확인하십시오.
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 1. 왼쪽 탐색에서 **[!UICONTROL 문서]**&#x200B;를 선택한 다음 **[!UICONTROL [!DNL SharePoint]통합]**&#x200B;을 선택합니다.
 1. 기존의 모든 통합에 대해 목록의 왼쪽에 있는 확인 표시를 선택한 다음 **[!UICONTROL 사용 안 함]**&#x200B;을 선택합니다.

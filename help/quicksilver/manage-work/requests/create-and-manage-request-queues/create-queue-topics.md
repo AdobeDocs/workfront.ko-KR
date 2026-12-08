@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 3%
+source-wordcount: '1012'
+ht-degree: 4%
 ---
 # 대기열 주제 만들기
 
@@ -197,6 +197,10 @@ drafted - replace table with P&P:
 
 1. **저장**&#x200B;을 클릭합니다.\
    이제 대기열 주제를 사용할 수 있으며, 요청 대기열 및 주제 그룹을 선택한 후에 Workfront의 요청 영역에 표시됩니다.
+1. (선택 사항) 대기열 주제 목록에서 **내보내기**&#x200B;를 클릭하여 목록을 다음 파일 중 하나로 내보냅니다.
+
+   * CSV로 내보내기
+   * XLSX
 
 ## 대기열 주제 편집
 

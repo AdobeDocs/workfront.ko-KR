@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '577'
 ht-degree: 5%
 ---
 # 레이아웃 템플릿 만들기 및 관리
@@ -109,7 +109,7 @@ Adobe Workfront 관리자 또는 그룹 관리자는 레이아웃 템플릿을 �
 
      작업 표시줄 및 고급 목록의 다른 기능에 대한 자세한 내용은 [고급 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
 
-1. 새 레이아웃 템플릿을 만드는 경우 **레이아웃 템플릿 이름**&#x200B;을(를) 입력하고 **설명**&#x200B;을(를) 입력하십시오.
+1. 레이아웃 템플릿을 만드는 경우 **레이아웃 템플릿 이름**&#x200B;을(를) 입력하고 **설명**&#x200B;을(를) 입력하십시오.
 
 1. 다음 문서에 설명된 대로 사용자 인터페이스의 영역을 사용자 정의합니다.
 
@@ -123,6 +123,10 @@ Adobe Workfront 관리자 또는 그룹 관리자는 레이아웃 템플릿을 �
    * [레이아웃 템플릿을 사용하여 랜딩 페이지 사용자 지정](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [레이아웃 템플릿을 사용하여 필터, 보기 및 그룹화 맞춤화](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [레이아웃 템플릿을 사용하여 사용자 인터페이스 용어 맞춤화](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (선택 사항) 내보내기 를 클릭하여 레이아웃 템플릿 목록을 다음 형식의 파일로 내보냅니다.
+
+   * CSV로 내보내기
+   * XLSX
 
 1. 아래 문서에 설명된 대로 레이아웃 템플릿을 계속 테스트하고 사용자가 사용할 수 있도록 합니다.
 
