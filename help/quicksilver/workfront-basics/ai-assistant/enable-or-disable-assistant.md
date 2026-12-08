@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 5%
 ---
 # AI Assistant 활성화 또는 비활성화
 
 >[!IMPORTANT]
 >
->2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다. Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+>2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다. AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다. Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 Workfront 관리자는 조직에서 AI Assistant를 활성화할 사용자를 제어할 수 있습니다. 액세스 수준을 통해 관리됩니다.
 
@@ -78,7 +78,7 @@ Workfront 관리자는 조직에서 AI Assistant를 활성화할 사용자를 �
 >[!IMPORTANT]
 >
 >AI Assistant를 사용하려면 Adobe과 파일에 대해 서명된 Gen AI 계약이 있어야 합니다.
->Gen AI 계약에 대한 자세한 내용은 Workfront의 AI Assistant 문서에서 [Adobe Gen AI 계약에 서명](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)을 참조하십시오.
+>Gen AI 계약에 대한 자세한 내용은 [Adobe Gen AI 계약에 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
 
 ## 액세스 수준에 대해 AI Assistant 활성화 또는 비활성화
 

@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '958'
+source-wordcount: '954'
 ht-degree: 3%
 ---
 # Workfront AI 검토자 시작
@@ -53,7 +53,7 @@ Workfront에서 AI 검토자를 설정하려면 시스템 관리자여야 합니
 * 조직에 GenStudio Foundation이 있어야 합니다.
   * Workfront의 AI 검토자는 GenStudio Foundation에서 에셋 검토 및 승인 워크플로에 사용할 수 있는 기능을 제공합니다. 작업을 완료하기 위해 GenStudio Foundation에 직접 액세스할 필요는 없습니다. AI 검토자를 통해 GenStudio Foundation 기능에 대한 액세스는 Workfront 계약 조건에 해당됩니다.
 * Adobe은 파일에 서명된 Adobe Gen AI 계약이 있어야 합니다.
-계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)을 참조하십시오.
+계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
 * 샌드박스 환경에서는 AI 검토자를 사용할 수 없습니다.
 
 

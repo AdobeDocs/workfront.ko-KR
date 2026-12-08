@@ -10,18 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2366'
+source-wordcount: '2332'
 ht-degree: 1%
 ---
 # CX Enterprise Coworker 프롬프트 및 우수 사례
 
 &lt;!—사용하지 않음—MCP 예제 프롬프트 문서에 대신 링크합니다. MCP에 대한 최신 릴리스로 업데이트되었는지 확인하십시오—>
-
->[!IMPORTANT]
->
->현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이러한 조직에서는 AI Assistant를 사용할 수 있습니다. 자세한 내용은 [AI Assistant 개요](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
 
 CX Enterprise Coworker을 사용하면 자연어를 사용하여 Workfront Workflow 및 Workfront Planning과 상호 작용할 수 있습니다.
 
