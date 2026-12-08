@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 2%
-
 ---
-
 # 작업 복사 및 복제
 
 프로젝트에서 다른 프로젝트로 작업을 복사하거나 동일한 프로젝트 내에서 작업을 복제할 수 있습니다.
@@ -119,13 +117,13 @@ Old:
 * 한 프로젝트에서 다른 프로젝트로 작업을 복사할 때 작업 날짜가 다시 계산될 수 있습니다. 재계산에는 새 프로젝트가 사용하는 일정 및 프로젝트의 일정 시작 정보가 고려됩니다.
 * 사용자 정의 양식이 작업과 함께 복사됩니다. 사용자 정의 필드의 정보는 작업을 복사할 때 사용자 정의 데이터를 복사하도록 선택한 경우에만 복사된 작업으로 전송됩니다.
 * 복사 프로세스 중에 작업과 연관된 일부 항목을 복사된 작업에 복사하도록 선택할 수 있습니다. 그러나 기본적으로 다음 객체는 복사된 작업으로 전송되지 않습니다.
-   * 문제
-   * 기록된 시간
-   * 사용자 댓글 <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * 문제
+  * 기록된 시간
+  * 사용자 댓글 <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * 다음 항목은 기본적으로 복사된 작업으로 이동합니다.
 
-   * 마일스톤은 복사된 작업으로 전송되고 원래 작업에서 제거됩니다.
-   * 하위 작업이 새 작업으로 전송됩니다.
+  * 마일스톤은 복사된 작업으로 전송되고 원래 작업에서 제거됩니다.
+  * 하위 작업이 새 작업으로 전송됩니다.
 
 * 한 번에 하나의 작업을 복사할 수도 있고 목록에서 작업을 편집할 때 한 번에 여러 작업을 복사할 수도 있습니다.
 
@@ -286,7 +284,7 @@ Old:
    또는
 
    목록에서 작업을 여러 개 선택하면 **작업 복사**&#x200B;를 클릭합니다.
-복사된 작업이 이제 지정된 프로젝트에 있으며 선택한 상위 작업의 하위 작업 또는 프로젝트의 마지막 작업입니다.
+   복사된 작업이 이제 지정된 프로젝트에 있으며 선택한 상위 작업의 하위 작업 또는 프로젝트의 마지막 작업입니다.
 
 ## 작업 복제
 
@@ -302,14 +300,14 @@ Old:
 * 새 작업에 복제되는 정보는 선택할 수 없습니다. 원래 작업의 거의 모든 정보는 기본적으로 상위 관계를 포함하여 중복 작업으로 전송됩니다.
 * 다음 항목은 새 작업으로 전송되지 않습니다.
 
-   * 기록된 시간
-   * 참고
-   * 문제
-   * 복사된 작업 그룹과 동일한 그룹에 있는 전임 작업만 후속 작업과 함께 복사됩니다.
+  * 기록된 시간
+  * 참고
+  * 문제
+  * 복사된 작업 그룹과 동일한 그룹에 있는 전임 작업만 후속 작업과 함께 복사됩니다.
 
-     **예**
+    **예**
 
-     예를 들어 작업 2와 전임 작업 1을 동시에 복사하면 작업 2의 사본과 작업 1의 사본이 있습니다. 작업 1의 복사본이 작업 2의 전신이 됩니다. 그러나 전임 작업을 복사하지 않고 작업 2만 복사하면 해당 복사에는 전임 작업이 없습니다.
+    예를 들어 작업 2와 전임 작업 1을 동시에 복사하면 작업 2의 사본과 작업 1의 사본이 있습니다. 작업 1의 복사본이 작업 2의 전신이 됩니다. 그러나 전임 작업을 복사하지 않고 작업 2만 복사하면 해당 복사에는 전임 작업이 없습니다.
 
 * 상위 작업을 복제하면 하위 작업이 선택되지 않은 경우에도 모든 하위 작업이 복제됩니다.
 * 하나 이상의 작업을 동시에 복제할 수 있습니다.
@@ -330,10 +328,10 @@ Old:
 
    * (조건부) **계획 모드** 아이콘 ![목록 모드 또는 저장 모드 작은 아이콘](assets/qs-list-mode-or-save-mode-icon-small.png) > **수동 저장** > **표준** 또는 **타임라인 계획 수립**&#x200B;을 클릭한 후 다음을 수행합니다.
 
-      1. 복제할 작업을 선택하고 **복제**&#x200B;를 클릭합니다.
-      1. (선택 사항) 변경 내용을 취소하고 작업을 복제하지 않으려면 **실행 취소**&#x200B;를 클릭하십시오.
-      1. (선택 사항 및 조건부) 이전에 **실행 취소**&#x200B;를 클릭한 경우 **다시 실행**&#x200B;을 클릭하여 변경 내용을 유지하고 작업을 복제합니다.
+     1. 복제할 작업을 선택하고 **복제**&#x200B;를 클릭합니다.
+     1. (선택 사항) 변경 내용을 취소하고 작업을 복제하지 않으려면 **실행 취소**&#x200B;를 클릭하십시오.
+     1. (선택 사항 및 조건부) 이전에 **실행 취소**&#x200B;를 클릭한 경우 **다시 실행**&#x200B;을 클릭하여 변경 내용을 유지하고 작업을 복제합니다.
 
-      1. 변경 내용을 저장하려면 **저장**&#x200B;을 클릭하세요.
+     1. 변경 내용을 저장하려면 **저장**&#x200B;을 클릭하세요.
 
-         작업이 복제되고 원래 작업과 동일한 프로젝트에 추가됩니다.
+        작업이 복제되고 원래 작업과 동일한 프로젝트에 추가됩니다.
