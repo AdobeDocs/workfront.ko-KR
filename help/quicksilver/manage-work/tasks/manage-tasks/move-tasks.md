@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # 작업 이동
@@ -143,9 +143,20 @@ Old:
 
   * 마일스톤
 
-* 조직에서 기존 Workfront 및 Adobe 클라우드 스토리지를 모두 사용하는 경우 서로 다른 스토리지 유형을 사용하는 프로젝트 간에 작업을 이동할 수 없습니다.
+* 조직에서 기존 Workfront 스토리지와 Adobe 클라우드 스토리지를 모두 사용하는 경우 동일한 스토리지 모델을 사용하는 프로젝트 간에 작업을 이동할 수 있습니다. 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 이동할 수도 있습니다. Adobe 클라우드 스토리지 프로젝트에서 레거시 Workfront 스토리지 프로젝트로 작업을 이동할 수 없습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+* 작업을 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 이동할 때:
+
+  * 하위 작업 및 문제가 작업과 함께 이동합니다.
+  * 문서, 파일 폴더, 증명 및 승인 워크플로는 원래 프로젝트에 유지됩니다.
+  * 작업 승인 및 해결 중 오브젝트 링크가 제거됩니다.
+  * 댓글에 대한 문서 첨부 파일은 제거됩니다.
+
+  작업 및 하위 작업의 이름이 Adobe 클라우드 스토리지 이름 지정 규칙을 따르지 않는 경우 Workfront에서 해당 작업의 이름을 자동으로 변경합니다.
+
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이름 지정 규칙](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)을 참조하십시오.
 
 ## 목록에서 작업 이동
 
@@ -246,7 +257,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">승인 진행</td> 
-      <td>모든 승인 프로세스가 작업에서 제거됩니다.</td> 
+      <td><p>모든 승인 프로세스가 작업에서 제거됩니다.</p>
+      <p>작업을 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 이동할 때 이 옵션이 선택 취소되고 사용할 수 없습니다.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">진행</td> 
@@ -266,6 +278,8 @@ Old:
       <p>참고: 작업과 함께 문서를 이동하지 않도록 선택하면 문서가 삭제되고 30일 동안 휴지통에 보관됩니다. 관리자는 이를 복원할 수 있으며 이동된 작업에 복원됩니다. </p>
 
    <p>작업을 이동한 후 삭제하면 복원된 문서가 복원한 관리자의 사용자 페이지에 있는 문서 영역에 배치됩니다.</p>
+
+   <p>작업을 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 이동할 때 이 옵션이 선택 취소되고 사용할 수 없습니다. 문서는 원래 프로젝트에 유지됩니다.</p>
 
    </td> 
      </tr> 
@@ -299,7 +313,7 @@ Old:
 
    작업이 목록에 표시됩니다.
 
-   ![검색 기능이 있는 작업을 이동할 때 상위 작업 선택 &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![검색 기능이 있는 작업을 이동할 때 상위 작업 선택 ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >

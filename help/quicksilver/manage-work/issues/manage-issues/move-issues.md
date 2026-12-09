@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 3%
-
+source-wordcount: '1054'
+ht-degree: 2%
 ---
-
 # 문제 이동
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Old:
 * **문제가 요청 대기열과 연결되어 있는 경우:** 문제를 다른 개체로 이동했을 때 문제가 요청 대기열과 연결되어 있으면 이동된 문제는 첫 번째 문제가 발생한 원래 대기열과 더 이상 연결되지 않습니다.
 * **문서가 문제에 첨부되어 있을 때:** 문제를 다른 개체로 옮기면 문제에 문서가 첨부되어 있을 때 문서, 해당 버전 및 증명도 새 문제로 이동합니다. 문서와 연결된 모든 승인이 이동되지 않습니다.
 * **문제가 문서 또는 폴더에 연결되어 있는 경우:** 문서 또는 폴더가 Google Drive와 같은 서드파티 서비스에 연결되어 있는 문제를 이동하면 문서에 대한 링크가 문제와 함께 이동합니다.
-* **저장소 형식이 다른 프로젝트 간 문제를 이동할 때**: 기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 문제를 복사할 수 없습니다. 그 반대도 마찬가지다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
+* **저장소 형식이 다른 프로젝트 간 문제를 이동할 때**: 기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 문제를 이동할 수 있습니다. Adobe 클라우드 스토리지 프로젝트에서 레거시 Workfront 스토리지 프로젝트로 문제를 이동할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+* **문제를 기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 이동할 때**:
+
+  * 주석, 사용자 정의 필드 및 할당은 문제와 함께 이동합니다.
+  * 문서, 파일 폴더, 증명 및 승인 워크플로는 원래 프로젝트에 유지됩니다.
+  * 작업 승인 및 해결 중 오브젝트 링크가 제거됩니다.
+  * 댓글에 대한 문서 첨부 파일은 제거됩니다.
+
+  Workfront은 해당 이름이 Adobe 클라우드 스토리지 이름 지정 규칙을 따르지 않는 경우 문제의 이름을 자동으로 바꿉니다.
+
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이름 지정 규칙](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)을 참조하십시오.
 
 ## 목록에서 문제 이동
 
@@ -215,8 +224,9 @@ Old:
    문제와 함께 문서를 이동하지 않도록 선택하면 문서가 삭제되고 30일 동안 휴지통에 보관됩니다. 관리자는 이를 복원할 수 있으며 이동된 문제에 대해 복원됩니다.
 
    문제를 이동한 후 삭제하면 복원된 문서가 복원한 관리자의 사용자 페이지에 있는 문서 영역에 배치됩니다.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 문제를 이동하면 이 옵션의 선택을 해제하고 사용할 수 없습니다. 문서는 원래 프로젝트에 유지됩니다.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">권한</td> 
       <td>문제가 공유되는 엔티티를 제거합니다. </td> 

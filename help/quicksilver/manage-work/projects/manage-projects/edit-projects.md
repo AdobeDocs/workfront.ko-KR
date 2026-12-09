@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 1%
 ---
 # 프로젝트 편집
@@ -312,7 +312,7 @@ Old:
       <p><b>참고</b></p>
       <ul>
       <li>프로젝트에 포트폴리오를 추가하거나 제거하려면 관리 권한이 있어야 합니다.</li>
-      <li>조직에서 기존 Workfront 및 Adobe 클라우드 스토리지를 모두 사용하는 경우 서로 다른 스토리지 유형을 사용하는 프로젝트 간에 작업을 복사할 수 없습니다. </li>
+      <li>조직에서 기존 Workfront 스토리지와 Adobe 클라우드 스토리지를 모두 사용하는 경우 동일한 스토리지 모델을 사용하는 프로젝트 간에 작업을 이동하거나 복사할 수 있습니다. 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 이동하거나 복사할 수도 있습니다. Adobe 클라우드 스토리지 프로젝트의 작업을 이전 Workfront 스토리지 프로젝트로 이동하거나 복사할 수 없습니다. 자세한 내용은 <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">Adobe 클라우드 스토리지의 차이점</a>에서 <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">개체 이식성</a>을 참조하십시오.</li>
       <li>레거시 스토리지 프로젝트를 Adobe 클라우드 스토리지 포트폴리오 또는 프로그램으로 이동하거나 Adobe 클라우드 스토리지 프로젝트를 레거시 포트폴리오 또는 프로그램으로 이동할 수 없습니다.</li>
       </ul> <p>Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.</p>
       자세한 내용은 <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">프로젝트 및 관련 개체에 대한 문서 관리 개요</a>를 참조하십시오. 
@@ -887,15 +887,15 @@ Workfront 관리자 또는 그룹 관리자가 레이아웃 템플릿을 수정�
 
    사용자 정의 양식 편집에 대한 자세한 내용은 이 문서의 [사용자 정의 Forms](#custom-forms) 섹션을 참조하십시오.
 
-1. 선택한 모든 프로젝트에 대한 재무 정보를 편집하려면 **재무**&#x200B;을(를) 클릭하십시오.
+1. 선택한 모든 프로젝트에 대한 재무 정보를 편집하려면 **재무**을(를) 클릭하십시오.
 재무 영역 편집에 대한 자세한 내용은 이 문서의 [재무](#finance) 섹션을 참조하십시오.
-1. 선택한 모든 프로젝트에 대한 설정을 편집하려면 **프로젝트 설정**&#x200B;을 클릭하세요.
+1. 선택한 모든 프로젝트에 대한 설정을 편집하려면 **프로젝트 설정**을 클릭하세요.
 프로젝트 설정 영역 편집에 대한 자세한 내용은 이 문서의 [프로젝트 설정](#project-settings) 섹션을 참조하십시오.
-1. 선택한 모든 프로젝트에 대한 작업 설정을 편집하려면 **작업 설정**&#x200B;을 클릭하세요.
+1. 선택한 모든 프로젝트에 대한 작업 설정을 편집하려면 **작업 설정**을 클릭하세요.
 작업 설정 영역 편집에 대한 자세한 내용은 이 문서의 [작업 설정](#task-settings) 섹션을 참조하십시오.
-1. 선택한 모든 프로젝트에 대한 문제 설정을 편집하려면 **문제 설정**&#x200B;을 클릭하세요.
+1. 선택한 모든 프로젝트에 대한 문제 설정을 편집하려면 **문제 설정**을 클릭하세요.
 문제 설정 영역 편집에 대한 자세한 내용은 이 문서의 [문제 설정](#issue-settings) 섹션을 참조하십시오.
-1. 선택한 모든 프로젝트에 대한 액세스 설정을 편집하려면 **액세스**&#x200B;를 클릭하십시오.
+1. 선택한 모든 프로젝트에 대한 액세스 설정을 편집하려면 **액세스**를 클릭하십시오.
 액세스 영역 편집에 대한 자세한 내용은 이 문서의 [액세스](#access) 섹션을 참조하십시오.
 1. **댓글**&#x200B;을 클릭한 다음 제공된 공간에 댓글을 추가합니다. Workfront은 각 프로젝트의 **업데이트** 영역에 설명을 추가합니다. 작업 업데이트에 대한 자세한 내용은 [작업 업데이트](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md)를 참조하세요.
 1. (선택 사항) [프로젝트 편집] 상자에 추가한 정보를 제거하려면 편집된 필드를 마우스로 가리킨 다음 필드의 오른쪽 상단에 있는 **x** 무시 아이콘을 클릭합니다.

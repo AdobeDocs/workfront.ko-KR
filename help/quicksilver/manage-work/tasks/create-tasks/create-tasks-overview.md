@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # 작업 만들기 개요
 
 프로젝트를 만든 후에만 프로젝트에서 작업을 만들 수 있습니다.
@@ -95,9 +93,9 @@ Workfront에서 작업을 생성할 때 작업에 대해 자동으로 업데이�
 * 작업 편집 상자를 사용하여 작업을 추가할 때는 이러한 기본 설정을 수정할 수 있지만 인라인 편집에서 작업을 추가할 때는 수정할 수 없습니다.
 * 템플릿의 작업에 대한 승인 프로세스 및 사용자 정의 양식을 정의할 수 있습니다.
 
-   * 이 템플릿에서 프로젝트를 만들면 승인 프로세스 및 사용자 정의 양식이 프로젝트에 자동으로 적용됩니다.
-   * 템플릿이 기존 프로젝트에 첨부된 경우 프로젝트는 원래 작업 승인 프로세스 및 사용자 정의 양식 설정이 정의된 경우 이를 유지합니다. 정의되지 않은 경우 템플릿의 설정이 프로젝트의 설정이 됩니다.
-   * 템플릿이 기존 프로젝트에 첨부된 경우 템플릿에서 프로젝트에 추가된 작업은 프로젝트의 작업 설정에 관계없이 승인 프로세스 및 템플릿에 있었던 사용자 정의 양식 설정을 유지합니다.
+  * 이 템플릿에서 프로젝트를 만들면 승인 프로세스 및 사용자 정의 양식이 프로젝트에 자동으로 적용됩니다.
+  * 템플릿이 기존 프로젝트에 첨부된 경우 프로젝트는 원래 작업 승인 프로세스 및 사용자 정의 양식 설정이 정의된 경우 이를 유지합니다. 정의되지 않은 경우 템플릿의 설정이 프로젝트의 설정이 됩니다.
+  * 템플릿이 기존 프로젝트에 첨부된 경우 템플릿에서 프로젝트에 추가된 작업은 프로젝트의 작업 설정에 관계없이 승인 프로세스 및 템플릿에 있었던 사용자 정의 양식 설정을 유지합니다.
 
   프로젝트에 템플릿을 첨부하는 방법에 대한 자세한 내용은 [프로젝트에 템플릿 첨부](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md)를 참조하십시오.
 
@@ -114,6 +112,6 @@ Workfront에서 작업을 생성할 때 작업에 대해 자동으로 업데이�
 
   작업 이동에 대한 자세한 내용은 [작업 이동](../../../manage-work/tasks/manage-tasks/move-tasks.md)을 참조하십시오.
 
-* 조직에서 기존 Workfront 및 Adobe 클라우드 스토리지를 모두 사용하는 경우 서로 다른 스토리지 유형을 사용하는 프로젝트 간에 작업을 이동하거나 복사할 수 없습니다.
+* 조직에서 레거시 Workfront 스토리지 및 Adobe 클라우드 스토리지를 모두 사용하는 경우 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 이동하거나 복사할 수 있습니다. Adobe 클라우드 스토리지 프로젝트의 작업을 이전 Workfront 스토리지 프로젝트로 이동하거나 복사할 수 없습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
