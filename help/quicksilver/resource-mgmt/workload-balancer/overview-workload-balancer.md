@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 2%
@@ -139,7 +139,7 @@ ht-degree: 2%
 
 * 사용자에게 작업을 할당하는 모든 방법과 동일한 방법으로 작업 에이전트에 작업을 할당할 수 있습니다. 작업 에이전트를 작업에 할당하려면 먼저 Workfront에 작업 에이전트가 있어야 합니다.
 
-  작업 에이전트 만들기에 대한 자세한 내용은 문서 [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)에서 [작업 에이전트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
+  작업 에이전트 만들기에 대한 자세한 내용은 문서 [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)에서 [작업 에이전트 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
 
 ### 작업 및 문제 설정에 대한 우수 사례 {#best-practices-for-setting-up-tasks-and-issues}
 

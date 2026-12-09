@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8a97de33f637a5367cfdfbe5eb1cbd5512021856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Beta에서 사용할 수 있는 기능은 일부 고객에게는 제공되지 �
 
 * 프로젝트 상태
 
-  자세한 내용은 [프로젝트 상태 개요](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)를 참조하십시오.
+  자세한 내용은 [프로젝트 상태 개요](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)를 참조하십시오.
 
 * Workfront 콘텐츠 검토자
 

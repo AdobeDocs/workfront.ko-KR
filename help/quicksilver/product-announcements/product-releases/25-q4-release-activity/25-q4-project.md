@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
 AI Assistant는 프로젝트, 프로그램 및 여러 프로젝트에 대한 프로젝트 상태 평가를 생성할 수 있습니다.
 
-자세한 내용은 [프로젝트 상태 개요](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)를 참조하세요.
+자세한 내용은 [프로젝트 상태 개요](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)를 참조하세요.
 
 이 기능은 현재 베타 버전입니다.
 

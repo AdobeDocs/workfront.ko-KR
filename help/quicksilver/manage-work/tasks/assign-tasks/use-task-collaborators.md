@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 1%
@@ -27,7 +27,7 @@ ht-degree: 1%
 
 작업 에이전트는 Workfront 작업, 문제 및 요청에 직접 할당할 수 있는 AI 공동 작업자입니다. 다른 AI 공동 작업자와 마찬가지로 작업 에이전트도 설정 영역에서 구성되어 사용자와 마찬가지로 작업 항목에 할당됩니다.
 
-Adobe Collaborator 또는 Intake 코디네이터와 같은 사전 설치된 AI Collaborator(자세한 내용은 [사전 설치된 AI Collaborator 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md) 참조) 또는 외부 플랫폼에 연결된 작업 에이전트와 같이 바로 사용할 수 있는 CX Enterprise Coworker 기본 작업 에이전트를 사용할 수 있습니다. 사용 가능한 기능 및 설정 요구 사항은 에이전트의 출처에 따라 다릅니다.
+Adobe Collaborator 또는 Intake 코디네이터와 같은 사전 설치된 AI Collaborator(자세한 내용은 [사전 설치된 AI Collaborator 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md) 참조) 또는 외부 플랫폼에 연결된 작업 에이전트와 같이 바로 사용할 수 있는 CX Enterprise Coworker 기본 작업 에이전트를 사용할 수 있습니다. 사용 가능한 기능 및 설정 요구 사항은 에이전트의 출처에 따라 다릅니다.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -37,7 +37,7 @@ Adobe Collaborator 또는 Intake 코디네이터와 같은 사전 설치된 AI C
 >
 >사용 중단에 대한 자세한 내용은 작성기 설명서에서 [에이전트 라이브러리 마이그레이션 및 사용 중단](https://support.writer.com/articles/8335689949-migrating-no-code-agents)을 참조하십시오.
 
-Workfront에서 작업 에이전트를 만드는 방법에 대한 정보와 지침은 AI 공동 작업자 구성 문서의 [작업 에이전트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
+Workfront에서 작업 에이전트를 만드는 방법에 대한 정보와 지침은 AI 공동 작업자 구성 문서의 [작업 에이전트 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
 
 ## 액세스 요구 사항
 
@@ -88,7 +88,7 @@ Workfront에서 작업 에이전트를 만드는 방법에 대한 정보와 지�
 >* Workfront MCP 서버는 작업 에이전트로 사용되는 에이전트에 추가할 필요가 없으며 작업 에이전트가 작동하도록 연결될 필요가 없습니다.
 >* 작업 에이전트는 현재 Copilot Studio, Claude, OpenAI 및 IBM에서 생성된 에이전트를 지원합니다.
 >* Copilot Studio에서 에이전트를 구성할 때 보안을 **인증 안 함**(으)로 설정해야 합니다.
->* Workfront에서 작업 에이전트를 만드는 방법에 대한 정보와 지침은 AI 공동 작업자 구성 문서의 [작업 에이전트 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
+>* Workfront에서 작업 에이전트를 만드는 방법에 대한 정보와 지침은 AI 공동 작업자 구성 문서의 [작업 에이전트 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)을 참조하십시오.
 
 ## 작업 에이전트가 읽는 정보
 

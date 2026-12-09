@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 3%
@@ -168,7 +168,7 @@ Depending on what objects you access the commenting experience for, you might fi
   >
   >**댓글 요약** 탭을 사용하려면 AI 지원 계약에 서명하거나 설정 영역에서 동료 및 MCP 환경 설정을 활성화해야 합니다. 조직에 AI Assistant 또는 Workfront용 CX Enterprise Coworker이 있을 수 있습니다.
   >
-  >자세한 내용은 [Workfront의 AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) 및 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)를 참조하십시오.
+  >자세한 내용은 [Workfront의 AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) 및 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)를 참조하십시오.
 
 
 ### 다른 오브젝트의 업데이트 영역 간의 유사점과 차이점

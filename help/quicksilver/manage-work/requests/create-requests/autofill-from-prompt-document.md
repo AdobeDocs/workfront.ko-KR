@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1758'
 ht-degree: 2%
@@ -35,7 +35,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->이 기능을 사용하려면 조직이 Workfront AI Assistant를 사용하기 위한 요구 사항을 충족해야 합니다. 자세한 내용은 [AI Assistant의 필수 구성 요소](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
+>이 기능을 사용하려면 조직이 Workfront AI Assistant를 사용하기 위한 요구 사항을 충족해야 합니다. 자세한 내용은 [AI Assistant의 필수 구성 요소](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
 
 AI 양식 채우기는 입력한 프롬프트에 따라 요청 필드를 자동 채우는 데 도움이 됩니다. 또한 프롬프트에 추가하는 다음 정보를 기반으로 필드를 채울 수도 있습니다.
 
@@ -87,10 +87,10 @@ AI에서 제공하는 양식 채우기를 사용하여 프롬프트 또는 문�
 * 조직에는 Select, Prime 또는 Ultimate Workfront 또는 Workflow 패키지가 있어야 합니다.
 * Adobe은 파일에 서명된 Adobe Gen AI 계약이 있어야 합니다.
 
-  계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
+  계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
 * 조직의 시스템 설정에서 AI Assistant를 활성화해야 합니다. Workfront 관리자가 관리합니다.
 
-  시스템 설정에서 AI Assistant를 활성화하는 방법에 대한 자세한 내용은 [AI Assistant 활성화 또는 비활성화](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)를 참조하십시오.
+  시스템 설정에서 AI Assistant를 활성화하는 방법에 대한 자세한 내용은 [AI Assistant 활성화 또는 비활성화](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)를 참조하십시오.
 
 ## AI에서 제공하는 양식 채우기 사용 시 고려 사항
 

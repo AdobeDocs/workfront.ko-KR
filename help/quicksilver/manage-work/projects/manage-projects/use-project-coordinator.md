@@ -4,7 +4,7 @@ content-type: reference
 description: 프로젝트 상태를 모니터링하고 지연 작업을 후속 처리하는 즉시 사용 가능한 AI 공동 작업자인 프로젝트 코디네이터를 사용하는 방법에 대해 알아봅니다.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 4%
@@ -16,9 +16,9 @@ ht-degree: 4%
 
 프로젝트 코디네이터를 사용하면 Workfront 외부에서 에이전트를 구성할 필요가 없습니다.
 
-프로젝트 코디네이터 구성에 대한 지침은 AI 공동 작업자 구성 문서의 [프로젝트 코디네이터 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)을 참조하십시오.
+프로젝트 코디네이터 구성에 대한 지침은 AI 공동 작업자 구성 문서의 [프로젝트 코디네이터 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)을 참조하십시오.
 
-일반적으로 AI 공동 작업자에 대한 정보는 [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)을 참조하십시오.
+일반적으로 AI 공동 작업자에 대한 정보는 [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)을 참조하십시오.
 
 ## 액세스 요구 사항
 
@@ -100,4 +100,4 @@ ht-degree: 4%
 
 ## 프로젝트 코디네이터 구성
 
-프로젝트 코디네이터 구성에 대한 지침은 AI 공동 작업자 구성 문서의 [프로젝트 코디네이터 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)을 참조하십시오.
+프로젝트 코디네이터 구성에 대한 지침은 AI 공동 작업자 구성 문서의 [프로젝트 코디네이터 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)을 참조하십시오.

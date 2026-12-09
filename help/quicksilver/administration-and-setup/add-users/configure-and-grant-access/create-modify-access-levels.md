@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 8%
@@ -240,7 +240,7 @@ Adobe Workfront 관리자는 사용자 정의 액세스 수준을 만들고 사�
       <td>
       <p>사용자가 Coworker 패널에 액세스할 수 있도록 하려면 이 설정을 선택합니다.</p> 
       <p>이 옵션은 기본적으로 선택되어 있습니다.</p>
-      <p>자세한 내용은 <a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Workfront에서 CX Enterprise Coworker 사용</a>을 참조하세요.</p>
+      <p>자세한 내용은 <a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Workfront에서 CX Enterprise Coworker 사용</a>을 참조하세요.</p>
       <p><b>참고:</b></p>
       <p>모든 고객이 Coworker에 액세스할 수 있는 것은 아닙니다.</p>
       </td> 

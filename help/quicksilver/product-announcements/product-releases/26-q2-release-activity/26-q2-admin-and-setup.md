@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 0%
@@ -50,7 +50,7 @@ ht-degree: 0%
 
 현재 콘텐츠 검토는 AI 공동 작업자만 사용할 수 있습니다. 향후 더 많은 AI Collaborator 기능을 사용할 수 있습니다.
 
-자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)을 참조하십시오.
+자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)을 참조하십시오.
 
 ## 업데이트된 시간대 이름
 

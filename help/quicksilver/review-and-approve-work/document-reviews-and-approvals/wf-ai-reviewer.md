@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 3%
 ---
 # Workfront AI 검토자 시작
@@ -53,7 +53,7 @@ Workfront에서 AI 검토자를 설정하려면 시스템 관리자여야 합니
 * 조직에 GenStudio Foundation이 있어야 합니다.
   * Workfront의 AI 검토자는 GenStudio Foundation에서 에셋 검토 및 승인 워크플로에 사용할 수 있는 기능을 제공합니다. 작업을 완료하기 위해 GenStudio Foundation에 직접 액세스할 필요는 없습니다. AI 검토자를 통해 GenStudio Foundation 기능에 대한 액세스는 Workfront 계약 조건에 해당됩니다.
 * Adobe은 파일에 서명된 Adobe Gen AI 계약이 있어야 합니다.
-계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
+계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
 * 샌드박스 환경에서는 AI 검토자를 사용할 수 없습니다.
 
 
@@ -96,7 +96,7 @@ Workfront AI 검토자는 콘텐츠를 검토할 때 브랜드 지침을 사용�
 
 그런 다음 AI 검토자를 승인 템플릿과 개별 검토 및 승인 요청에 할당할 수 있습니다.
 
-자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)을 참조하십시오.
+자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)을 참조하십시오.
 
 ## AI 검토자의 평가 {#what-ai-reviewer-evaluates}
 
