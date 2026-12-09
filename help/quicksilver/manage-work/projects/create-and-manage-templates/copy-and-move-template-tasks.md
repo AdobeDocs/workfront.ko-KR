@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 4%
-
+source-wordcount: '2554'
+ht-degree: 3%
 ---
-
 # 템플릿 작업 복사 및 이동
 
 <!--Audited: 05/2026-->
@@ -110,33 +108,48 @@ Old:
 
 * 다음 정보는 복사된 작업으로 전송되지 않습니다.
 
-   * 마일스톤
+  * 마일스톤
 
 * 복사 프로세스 중에 템플릿 작업과 연관된 일부 항목을 복사된 작업에 복사하도록 선택할 수 있습니다. 그러나 기본적으로 다음 객체는 복사된 작업으로 전송되지 않습니다.
 
-   * 사용자 댓글
+  * 사용자 댓글
 
 * 템플릿 작업을 복사할 때 사용자 정의 양식이 템플릿 작업과 함께 복사됩니다. 사용자 지정 데이터를 복사하도록 선택한 경우에만 사용자 지정 필드의 정보가 새 템플릿 작업으로 전송됩니다.
 
 * 다음 항목은 기본적으로 복사된 템플릿 작업으로 전송됩니다.
 
-   * 하위 작업
+  * 하위 작업
 
 템플릿 작업을 이동할 때 다음 사항을 고려하십시오.
 
 * 다음 정보는 기본적으로 이동된 작업으로 전송됩니다.
 
-   * 사용자 정의 양식 및 사용자 정의 필드 정보
-   * 하위 작업
-   * 사용자 댓글
+  * 사용자 정의 양식 및 사용자 정의 필드 정보
+  * 하위 작업
+  * 사용자 댓글
 
 * 다음 정보는 이동된 작업으로 전송되지 않습니다.
 
-   * 이정표.
+  * 이정표.
 
-* 템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하거나 이동할 수 없습니다. 그 반대도 마찬가지다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
+* 동일한 스토리지 모델을 사용하는 템플릿 간에 템플릿 작업을 복사하거나 이동할 수 있습니다. 템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하거나 이동할 수도 있습니다. Adobe 클라우드 스토리지 템플릿에서 레거시 Workfront 스토리지 템플릿으로 템플릿 작업을 복사하거나 이동할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+* 템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하는 경우:
+
+  * 하위 작업이 복사본에 포함됩니다.
+  * 문서, 파일 폴더, 증명 및 작업 승인은 복사되지 않습니다.
+  * 댓글에 대한 문서 첨부 파일은 복사되지 않습니다.
+
+* 템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 이동할 때:
+
+  * 하위 작업은 템플릿 작업과 함께 이동합니다.
+  * 문서, 파일 폴더, 증명 및 승인 워크플로는 원래 템플릿에 유지됩니다.
+  * 작업 승인 및 해결 중 오브젝트 링크가 제거됩니다.
+  * 댓글에 대한 문서 첨부 파일은 제거됩니다.
+
+* 템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하거나 이동할 때 Workfront의 이름이 Adobe 클라우드 스토리지 이름 지정 규칙을 따르지 않으면 템플릿 작업과 하위 작업의 이름이 자동으로 변경됩니다. 자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이름 지정 규칙](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)을 참조하십시오.
 
 ## 템플릿 작업 복사
 
@@ -166,9 +179,9 @@ Old:
 
    >[!TIP]
    >
-   >문서 저장 유형이 유사한 템플릿을 선택해야 합니다. 원래 템플릿과 다른 저장소 유형의 템플릿에는 템플릿 작업을 복사할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
+   >템플릿 작업을 동일한 스토리지 모델을 사용하는 템플릿에 복사하거나 이전 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿에 복사할 수 있습니다. Adobe 클라우드 스토리지 템플릿에서 레거시 Workfront 스토리지 템플릿으로 템플릿 작업을 복사할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
    >
-   >자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+   >자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
 
 
 1. (조건부) 선택한 템플릿에 대한 액세스 권한이 없는 경우 대상 템플릿에 대한 액세스 권한을 요청하려면 **액세스 권한 요청**&#x200B;을 클릭합니다.
@@ -212,7 +225,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">승인 진행</td> 
-      <td>모든 승인 프로세스가 템플릿 작업에서 제거됩니다.</td> 
+      <td><p>모든 승인 프로세스가 템플릿 작업에서 제거됩니다.</p>
+      <p>템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하는 경우 이 옵션은 선택 취소되고 사용할 수 없습니다.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ Old:
       <td role="rowheader">문서</td> 
       <td> <p>템플릿 작업에 첨부된 문서는 복사된 템플릿 작업으로 전송되지 않습니다. 여기에는 버전, 증명 및 연결된 문서가 포함됩니다.</p> <p><b>메모</b></p>
 
-   <p>여기에는 문서 승인이 포함되지 않습니다. 템플릿 작업이 복사되면 문서 승인을 복사할 수 없습니다.</p> </td> 
+   <p>여기에는 문서 승인이 포함되지 않습니다. 템플릿 작업이 복사되면 문서 승인을 복사할 수 없습니다.</p>
+      <p>템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 복사하는 경우 이 옵션은 선택 취소되고 사용할 수 없습니다.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">미리 알림</td> 
@@ -293,9 +308,9 @@ Old:
    >
    >* 참조 번호 입력을 시작하거나 템플릿의 ID를 입력할 수도 있습니다. 이 경우 이름이 동일한 템플릿을 구별하는 데 도움이 될 수 있습니다.
    >
-   >* 문서 저장 유형이 유사한 템플릿을 선택해야 합니다. 원래 템플릿과 다른 저장소 유형의 템플릿에는 템플릿 작업을 복사할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
+   >* 템플릿 작업을 동일한 스토리지 모델을 사용하는 템플릿으로 이동하거나 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 이동할 수 있습니다. 템플릿 작업을 Adobe 클라우드 스토리지 템플릿에서 레거시 Workfront 스토리지 템플릿으로 이동할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
    >
-   >자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+   >자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
 
 1. (조건부) 대상 템플릿에 대한 액세스 권한이 없는 경우 템플릿에 대한 액세스 권한을 요청하려면 **액세스 권한 요청**&#x200B;을 클릭합니다.
 1. (조건부) 템플릿 작업을 대상 템플릿의 템플릿 작업 중 하나에 추가할 수 있는 액세스 권한이 있는 경우 액세스 권한 요청 없이 템플릿 작업을 선택한 대상 템플릿으로 계속 이동합니다.
@@ -341,7 +356,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">승인 진행</td> 
-      <td>모든 승인 프로세스가 템플릿 작업에서 제거됩니다.</td> 
+      <td><p>모든 승인 프로세스가 템플릿 작업에서 제거됩니다.</p>
+      <p>템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 이동할 때 이 옵션은 선택 취소되며 사용할 수 없습니다.</p></td> 
      </tr>
 
    <tr> 
@@ -367,6 +383,8 @@ Old:
       <li>템플릿 작업으로 문서를 이동하지 않도록 선택하면 문서가 삭제되고 30일 동안 휴지통에 보관됩니다. 관리자는 이를 복원할 수 있으며 이동된 템플릿 작업에 복원됩니다.
 
    템플릿 작업을 이동한 후 삭제하면 복원된 문서가 복원한 관리자의 사용자 페이지에 있는 문서 영역에 배치됩니다. </li> </ul>
+
+   <p>템플릿 작업을 기존 Workfront 스토리지 템플릿에서 Adobe 클라우드 스토리지 템플릿으로 이동할 때 이 옵션은 선택 취소되며 사용할 수 없습니다. 문서는 원본 템플릿에 유지됩니다.</p>
 
    </td> 
      </tr> 

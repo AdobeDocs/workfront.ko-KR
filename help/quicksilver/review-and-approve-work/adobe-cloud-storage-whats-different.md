@@ -6,10 +6,10 @@ description: 새 문서 영역, Frame.io 뷰어, 문서 권한, 개체 이름 �
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Adobe 클라우드 스토리지의 차이점
 
@@ -40,7 +40,7 @@ Adobe 클라우드 스토리지의 가장 큰 일상적인 변경 사항은 새�
 | [개체 권한 매핑](#object-permissions-mapping) | 관리 및 기여 권한은 모두 Frame.io의 편집 및 공유에 매핑됩니다. 맵을 주석으로만 봅니다. | Workfront에서 권한을 관리합니다. Manage 및 Contribute 사용자는 모두 Frame.io에서 외부 공유 기능을 사용할 수 있습니다. |
 | [검토 및 승인 뷰어](#review-and-approval-viewer) | Frame.io 뷰어는 Workfront Proofing 뷰어를 대체합니다. | 검토 또는 승인에 할당된 외부 사용자를 포함하여 모든 Workfront 사용자에 대해 포함됩니다. 마크업, 타임스탬프가 지정된 주석, 버전 기록, 모바일, 40개 이상의 형식 및 최대 500GB의 파일을 지원합니다. |
 | [개체 명명 규칙](#object-naming-rules) | 엄격한 이름 지정 규칙이 적용됩니다. 포트폴리오 또는 프로젝트 내의 고유한 이름, 특수 문자 없음, 후행 기간 또는 공백 없음, 255자 제한 등이 있습니다. | Workfront은 포트폴리오 및 프로젝트 이름에서 잘못된 문자의 이름을 자동으로 바꿉니다. 프로그램, 작업, 문제 및 요청에 대한 오류가 표시됩니다. 새 프로젝트 이름 및 구조를 생성하는 템플릿을 감사합니다. |
-| [개체 이동성](#object-portability) | 대부분의 시나리오에서는 같은 저장 장치 모델 사이에서만 개체를 이동, 복사 및 변환할 수 있습니다. | 세 가지 특정 경우에 레거시 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다. 문서 및 문서 폴더는 변환 중에 기존 스토리지에서 이동하지 않습니다. |
+| [개체 이동성](#object-portability) | 동일한 저장소 모델을 사용하는 프로젝트 간에 개체를 이동하거나 복사할 수 있습니다. 일부 개체를 기존 Workfront 스토리지에서 Adobe 클라우드 스토리지로 이동하거나 복사할 수도 있습니다. | 기존 Workfront 스토리지에서 Adobe 클라우드 스토리지로 개체를 이동하거나 복사하면 문서, 파일 폴더, 증명 및 승인 워크플로가 원래 프로젝트 또는 템플릿에 유지됩니다. 세 가지 특정 경우에 레거시 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다. |
 | [기능을 사용할 수 없음](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, Workfront 문서 뷰어, 즐겨 찾는 문서 및 요청 문서는 경험의 일부가 아닙니다. | 기존 객체에는 이러한 기능이 유지됩니다. Workfront Proof은 새로운 투자를 받지 않으며 향후 릴리스에서 중단될 예정입니다. |
 | [저장소 할당량](#storage-quota) | 스토리지는 하드 캡 없이 라이선스가 부여된 사용자당 60GB로 레거시 Workfront 프로젝트 및 Adobe 클라우드 스토리지 프로젝트용으로 풀링됩니다. | 시스템 관리자는 설정 의 고객 정보 페이지에서 스토리지 사용량을 볼 수 있습니다. |
 | [연간 비디오 리뷰 상한](#annual-video-review-cap) | 유료 Workfront 사용자 라이선스(표준 및 라이트)의 10%에 비디오 증명 요청에 대한 조직 수준의 상한이 있습니다. | 상한선에 도달하면 다음 연간 기간까지 새 비디오 리뷰를 만들 수 없습니다. 80% 및 100%의 인앱 알림을 받습니다. Frame.io Enterprise 고객에게는 캡이 적용되지 않습니다. |
@@ -113,13 +113,45 @@ Adobe 클라우드 스토리지 프로젝트에는 다음 규칙이 적용됩니
 
 포트폴리오 또는 프로젝트 이름에 잘못된 문자를 입력하면 Workfront에서 자동으로 이름을 바꿉니다. 프로그램, 작업, 문제 또는 요청 이름에 잘못된 문자를 입력하면 Workfront에 오류가 표시됩니다.
 
+작업, 문제 또는 템플릿 작업을 이전 Workfront 스토리지에서 Adobe 클라우드 스토리지로 이동하거나 복사할 때 개체 및 하위 작업의 이름이 이러한 규칙을 따르지 않으면 Workfront에서 자동으로 이름을 바꿉니다. 예를 들어 Workfront은 금지된 각 문자를 하이픈(-)으로 바꿉니다.
+
 >[!TIP]
 >
 >템플릿에서 Adobe 클라우드 스토리지 프로젝트를 만드는 경우 기존 템플릿을 검토하여 위에서 규정한 규칙에 맞게 프로젝트 이름과 구조를 생성하십시오.
 
 ## 객체 이동성
 
-대부분의 시나리오에서는 와 같은 스토리지 모델 사이에서만 Workfront 개체를 이동, 복사 및 변환할 수 있습니다. 예를 들어 작업을 한 Adobe 클라우드 스토리지 프로젝트에서 다른 Adobe 클라우드 스토리지 프로젝트로 이동할 수 있습니다. 세 가지 특정 경우에 기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다.
+다음 표는 저장소 모델에 따라 Workfront 개체를 이동하거나 복사할 수 있는 위치를 보여 줍니다.
+
+| From | 까지 | 작업, 하위 작업, 문제 및 템플릿 작업 | 프로젝트 및 프로그램 |
+|---|---|---|---|
+| 이전 Workfront 스토리지 | 이전 Workfront 스토리지 | 예 | 예 |
+| Adobe 클라우드 스토리지 | Adobe 클라우드 스토리지 | 예 | 예 |
+| 이전 Workfront 스토리지 | Adobe 클라우드 스토리지 | 예 | 아니요 |
+| Adobe 클라우드 스토리지 | 이전 Workfront 스토리지 | 아니요 | 아니요 |
+
+### 기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 이동 및 복사
+
+작업, 문제 또는 템플릿 작업을 기존 Workfront 스토리지에서 Adobe 클라우드 스토리지로 이동할 때:
+
+* 하위 작업과 주석, 사용자 정의 필드, 할당 등의 기타 하위 객체는 객체와 함께 이동합니다.
+* 문서, 파일 폴더, 증명 및 승인 워크플로는 원래 프로젝트 또는 템플릿에 유지됩니다.
+* 작업 승인, 해결 중 오브젝트 링크 및 댓글에 대한 문서 첨부 파일이 제거됩니다.
+
+작업, 문제 또는 템플릿 작업을 기존 Workfront 스토리지에서 Adobe 클라우드 스토리지로 복사하는 경우:
+
+* 하위 작업이 복사본에 포함됩니다.
+* 문서, 파일 폴더, 증명, 작업 승인 및 댓글에 대한 문서 첨부 파일은 복사되지 않습니다.
+
+### 기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 변환
+
+다음과 같은 세 가지 특정 경우에 기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다.
+
+* 레거시 Workfront 스토리지 작업을 Adobe 클라우드 스토리지 프로젝트로 전환합니다.
+* 기존 Workfront 스토리지 포트폴리오를 Adobe 클라우드 스토리지 포트폴리오로 변환합니다.
+* 기존 Adobe 스토리지 템플릿에서 Workfront 클라우드 스토리지 프로젝트를 만듭니다.
+
+자세한 내용은 [레거시 개체를 Adobe 클라우드 저장소로 변환](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)을 참조하십시오.
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-자세한 내용은 [레거시 개체를 Adobe 클라우드 저장소로 변환](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)을 참조하십시오.
 
 ## Adobe 클라우드 스토리지 개체에서 사용할 수 없는 기능
 

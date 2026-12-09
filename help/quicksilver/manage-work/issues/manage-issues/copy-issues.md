@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 3%
-
+source-wordcount: '1175'
+ht-degree: 2%
 ---
-
 # 문제 복사
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Old:
 * **문제가 요청 대기열과 연결되어 있는 경우:** 문제를 다른 개체로 복사하고 이 문제가 요청 대기열과 연결되어 있으면 복사된 문제가 첫 번째 문제가 발생한 원래 대기열과 더 이상 연결되지 않습니다.
 * **문서가 문제에 첨부되어 있을 때:** 문제를 다른 개체에 복사하고 문제에 문서가 첨부되어 있을 때 문서와 해당 버전이 새 문제로 이동합니다. 문서와 연결된 모든 증명 또는 승인은 이동하지 않습니다.
 * **문제가 문서 또는 폴더에 연결되어 있는 경우:** Google Drive와 같은 서드파티 서비스에 연결된 문서 또는 폴더가 있는 문제를 복사하면 문서에 연결된 링크가 복사된 문제로 이동합니다.
-* **저장소 형식이 다른 프로젝트 간 문제를 복사하는 경우**: 기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 문제를 복사할 수 없습니다. 그 반대도 마찬가지다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
+* **저장소 형식이 다른 프로젝트 간 문제를 복사하는 경우**: 기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 문제를 복사할 수 있습니다. Adobe 클라우드 스토리지 프로젝트의 문제를 레거시 Workfront 스토리지 프로젝트로 복사할 수 없습니다. Workfront 인스턴스에 두 가지 유형의 문서 저장소가 모두 없을 수 있습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+* **기존 Workfront 저장소 프로젝트에서 Adobe 클라우드 저장소 프로젝트로 문제를 복사하는 경우**:
+
+  * 사용자 정의 필드 및 할당이 복사됩니다.
+  * 업데이트 옵션을 선택하면 주석이 복사됩니다. 댓글에 대한 문서 첨부 파일은 복사되지 않습니다.
+  * 문서, 파일 폴더, 증명 및 작업 승인은 복사되지 않습니다.
+
+  Workfront은 해당 이름이 Adobe 클라우드 스토리지 이름 지정 규칙을 따르지 않는 경우 복사된 문제의 이름을 자동으로 바꿉니다. 자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이름 지정 규칙](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)을 참조하십시오.
 
 ## 목록의 문제 복사
 
@@ -215,7 +221,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">문서</td> 
-      <td><span style="line-height: 1.5;">문서 탭에서 문서 버전, 연결된 문서 및 폴더를 포함하여 모든 항목을 제거합니다.</span> <br>기본적으로 문서 증명 및 승인은 다른 문제로 복사할 수 없습니다.</td> 
+      <td><span style="line-height: 1.5;">문서 탭에서 문서 버전, 연결된 문서 및 폴더를 포함하여 모든 항목을 제거합니다.</span> <br>기본적으로 문서 증명 및 승인은 다른 문제로 복사할 수 없습니다.
+      <p>기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 문제를 복사하면 이 옵션이 선택 취소되고 사용할 수 없습니다.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">권한</td> 

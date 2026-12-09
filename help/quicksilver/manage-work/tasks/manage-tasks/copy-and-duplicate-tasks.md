@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
+source-wordcount: '1937'
 ht-degree: 2%
 ---
 # 작업 복사 및 복제
@@ -127,9 +127,19 @@ Old:
 
 * 한 번에 하나의 작업을 복사할 수도 있고 목록에서 작업을 편집할 때 한 번에 여러 작업을 복사할 수도 있습니다.
 
-* 조직에서 기존 Workfront 및 Adobe 클라우드 스토리지를 모두 사용하는 경우 서로 다른 스토리지 유형을 사용하는 프로젝트 간에 작업을 복사할 수 없습니다.
+* 조직에서 기존 Workfront 스토리지와 Adobe 클라우드 스토리지를 모두 사용하는 경우 동일한 스토리지 모델을 사용하는 프로젝트 간에 작업을 복사할 수 있습니다. 기존 Workfront 스토리지 프로젝트의 작업을 Adobe 클라우드 스토리지 프로젝트로 복사할 수도 있습니다. Adobe 클라우드 스토리지 프로젝트의 작업을 이전 Workfront 스토리지 프로젝트로 복사할 수 없습니다.
 
-  자세한 내용은 [프로젝트 및 관련 개체에 대한 문서 관리 개요](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)를 참조하십시오.
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+* 기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 복사하는 경우:
+
+  * 하위 작업이 복사본에 포함됩니다.
+  * 문서, 파일 폴더, 증명 및 작업 승인은 복사되지 않습니다.
+  * 댓글과 댓글에 대한 문서 첨부 파일은 복사되지 않습니다.
+
+  Workfront은 복사된 작업 및 하위 작업의 이름이 Adobe 클라우드 스토리지 이름 지정 규칙을 따르지 않을 경우 해당 작업의 이름을 자동으로 변경합니다.
+
+  자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이름 지정 규칙](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)을 참조하십시오.
 
 ## 목록의 작업 복사 {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">승인 진행</td> 
-      <td>모든 승인 프로세스가 작업에서 제거됩니다.</td> 
+      <td><p>모든 승인 프로세스가 작업에서 제거됩니다.</p>
+      <p>기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 복사하는 경우 이 옵션은 선택 취소되며 사용할 수 없습니다.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">진행</td> 
@@ -239,7 +250,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">문서</td> 
-      <td> <p>작업에 첨부된 문서는 복사된 작업으로 전송되지 않습니다. 여기에는 버전, 증명 및 연결된 문서가 포함됩니다.</p> <p>여기에는 문서 승인이 포함되지 않습니다. 작업을 복사할 때 문서 승인은 복사할 수 없습니다.</p> </td> 
+      <td> <p>작업에 첨부된 문서는 복사된 작업으로 전송되지 않습니다. 여기에는 버전, 증명 및 연결된 문서가 포함됩니다.</p> <p>여기에는 문서 승인이 포함되지 않습니다. 작업을 복사할 때 문서 승인은 복사할 수 없습니다.</p>
+      <p>기존 Workfront 스토리지 프로젝트에서 Adobe 클라우드 스토리지 프로젝트로 작업을 복사하는 경우 이 옵션은 선택 취소되며 사용할 수 없습니다.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">미리 알림</td> 

@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 0%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Adobe 클라우드 스토리지 개요
 
@@ -111,7 +111,24 @@ Workfront 개체에는 포트폴리오, 프로그램, 프로젝트, 템플릿, �
 
 ### 개체 이동, 복사 및 변환
 
-대부분의 시나리오에서는 스토리지 모델과 같은 간에 Workfront 개체를 이동, 복사 및 변환할 수 있습니다. 예를 들어 작업을 한 Adobe 클라우드 스토리지 프로젝트에서 다른 Adobe 클라우드 스토리지 프로젝트로 이동할 수 있습니다.
+몇 가지 제한 사항이 있지만 Adobe 클라우드 스토리지와 레거시 Workfront 스토리지 간에 개체를 이동, 복사 및 변환할 수 있습니다.
+
+### 개체 이동 및 복사
+
+다음 표는 저장소 모델을 기반으로 Workfront 개체를 이동하거나 복사할 수 있는 위치를 보여 줍니다.
+
+| From | 까지 | 작업, 하위 작업, 문제 및 템플릿 작업 | 프로젝트 및 프로그램 |
+|---|---|---|---|
+| 이전 Workfront 스토리지 | 이전 Workfront 스토리지 | 예 | 예 |
+| Adobe 클라우드 스토리지 | Adobe 클라우드 스토리지 | 예 | 예 |
+| 이전 Workfront 스토리지 | Adobe 클라우드 스토리지 | 예 | 아니요 |
+| Adobe 클라우드 스토리지 | 이전 Workfront 스토리지 | 아니요 | 아니요 |
+
+>[!NOTE]
+>
+>기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 이동하거나 복사하면 해당 문서, 파일 폴더, 증명 및 승인 워크플로가 원래 프로젝트 또는 템플릿에 유지됩니다. 자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이식성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
+
+### 개체 변환
 
 다음과 같은 세 가지 특정 경우에 기존 Workfront 스토리지 개체를 Adobe 클라우드 스토리지로 변환할 수 있습니다.
 
@@ -121,7 +138,8 @@ Workfront 개체에는 포트폴리오, 프로그램, 프로젝트, 템플릿, �
 
 문서 및 문서 폴더는 이러한 전환 중에 기존 Workfront 스토리지에서 Adobe 클라우드 스토리지로 이동하지 않습니다.
 
-자세한 내용은 [Adobe 클라우드 저장소에서 Workfront으로 이동](/help/quicksilver/review-and-approve-work/workfront-storage.md)의 [개체 이동성](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)을 참조하십시오.
+자세한 내용은 [레거시 개체를 Adobe 클라우드 저장소로 변환](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)을 참조하십시오.
+
 
 ## Adobe 클라우드 스토리지 활성화
 

@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 5%
 ---
 # 레거시 포트폴리오를 Adobe 클라우드 스토리지로 변환
 
 Workfront 관리자는 시스템 환경 설정의 스토리지 환경 설정 영역에서 기존 기존 Workfront 스토리지 포트폴리오를 Adobe 클라우드 스토리지로 변환할 수 있습니다. 포트폴리오가 전환되면 다른 Adobe 클라우드 스토리지 포트폴리오와 동일하게 작동합니다.
 
-변환된 포트폴리오의 동작 방식과 자식 개체가 영향을 받는 방법에 대한 자세한 내용은 [Adobe 클라우드 저장소의 Workfront으로 이동](/help/quicksilver/review-and-approve-work/workfront-storage.md)에서 [개체 이동성](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)을(를) 참조하십시오.
+변환된 포트폴리오의 동작 방식과 자식 개체가 영향을 받는 방식에 대한 자세한 내용은 [Adobe 클라우드 스토리지의 차이점](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)에서 [개체 이동성](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)을 참조하십시오.
 
 ## 액세스 요구 사항
 
