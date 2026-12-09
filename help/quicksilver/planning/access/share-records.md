@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '2139'
+source-wordcount: '2144'
 ht-degree: 1%
 ---
 <!--update metadata with real information at release-->
@@ -330,13 +330,15 @@ Lilit is checking on this, it is not working correctly
 
 상속된 권한에서는 사용자를 제거할 수 없습니다.
 
+### 하나의 레코드에서 사용자의 권한 제거
+
 {{step1-to-planning}}
 
 1. 공유를 중지할 레코드가 있는 작업 영역을 연 다음 레코드 유형 카드를 클릭합니다. 그러면 레코드 유형 페이지가 열립니다.
 1. 다음 중 하나를 수행하십시오.
 
    * 테이블 보기에서 레코드 이름 위로 마우스를 가져간 후 **자세히** 메뉴 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **공유**&#x200B;를 클릭합니다.
-   * 표 보기에서 레코드를 하나 또는 여러 개 선택한 다음 목록 하단의 파란색 도구 모음에서 **공유**&#x200B;를 클릭합니다.
+   * 표 보기에서 레코드를 하나 선택한 다음 목록 하단의 파란색 도구 모음에서 **공유**&#x200B;를 클릭합니다.
 
      동일한 작업 영역에서 생성된 레코드를 선택해야 합니다.
    * 보기에서 레코드 이름을 클릭한 다음 레코드 세부 정보 페이지의 오른쪽 상단에 있는 **공유**&#x200B;를 클릭합니다.
@@ -351,3 +353,31 @@ Lilit is checking on this, it is not working correctly
    직원들에게 더 이상 레코드에 대한 표시된 권한이 없습니다. 그러나 레코드 유형 및 작업 영역도 해당 권한에서 제거하지 않는 한 해당 권한에 대한 권한이 남아 있습니다.
 
    더 이상 이러한 권한이 없다는 알림이 레코드에 액세스할 수 없도록 제거된 사용자에게 없습니다.
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

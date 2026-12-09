@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 4%
+source-wordcount: '558'
+ht-degree: 5%
 ---
 # 위험 유형 편집 및 만들기
 
@@ -40,9 +40,11 @@ ht-degree: 4%
 
 <!--remove preview and production references-->
 
-<span class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront에는 작업의 승인 전에 잠재적인 장애 요소를 식별하기 위해 계획 단계에서 프로젝트와 연결할 수 있는 여러 가지 기본 위험 유형이 있습니다.
 
@@ -106,7 +108,7 @@ Workfront 인스턴스의 위험 유형 수를 개선하기 위해 다음을 수
 
 1. **[!UICONTROL 위험 유형]**&#x200B;을 클릭하세요.
 1. 편집할 위험 유형을 선택합니다.
-1. **[!UICONTROL 편집]** 아이콘을 클릭합니다.
+1. 목록 하단의 파란색 막대에 있는 **[!UICONTROL 편집]** 아이콘을 클릭합니다.
 
    [!UICONTROL **위험 유형 편집**] 상자가 열립니다.
 
@@ -124,32 +126,37 @@ Workfront 인스턴스의 위험 유형 수를 개선하기 위해 다음을 수
 
 1. (선택 사항) 위험 유형을 삭제하려면 목록에서 위험 유형을 선택한 다음 [!UICONTROL **삭제**] 아이콘을 클릭한 다음 [!UICONTROL **예, 삭제**]&#x200B;를 클릭합니다. 위험 유형이 삭제되며 복구할 수 없습니다.
 
-1. (선택 사항) 위험 유형 목록을 내보내려면 [!UICONTROL **내보내기**] 아이콘을 클릭합니다. 다음 파일 유형으로 내보낼 수 있습니다.
+1. (선택 사항) 위험 유형 목록을 내보내려면 [!UICONTROL **내보내기**]&#x200B;를 클릭합니다. 다음 파일 유형으로 내보낼 수 있습니다.
 
-   <!--* In the Production environment:-->
+* Excel(xlsx)
+* CSV로 내보내기
 
-   * PDF
-   * Excel
-   * Excel(xlsx)
-   * 탭으로 구분됨
-   * CSV로 내보내기
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   프로덕션 환경에서는 먼저 제한된 수의 위험 유형을 선택한 다음 더 작은 목록으로 내보낼 수 있습니다.
-   >
-   > <span class="preview">이 기능은 미리 보기 환경에서 제거되었습니다.</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### 위험 유형 만들기 {#create-risk-types}
 
@@ -163,13 +170,11 @@ Workfront 인스턴스의 위험 유형 수를 개선하기 위해 다음을 수
 
    또는
 
-   위험 유형 목록의 왼쪽 아래에서 [!UICONTROL **위험 유형 추가**]&#x200B;를 클릭하여 위험 유형을 인라인으로 추가합니다.
-
-   **새 위험 유형** 상자가 열립니다.
+   위험 유형 목록의 맨 아래에 있는 [!UICONTROL **새 행**]&#x200B;을 클릭하여 위험 유형을 인라인으로 추가합니다.
 
    ![새 위험 유형 상자](assets/new-risk-type-box.png)
 
-1. 위험 유형에 **[!UICONTROL 이름]**(필수)과 **[!UICONTROL 설명]**(선택 사항)을 추가하십시오.
+1. (조건부) **새 위험 유형** 상자를 연 경우 위험 유형에 **[!UICONTROL 이름]**(필수)과 **[!UICONTROL 설명]**(선택 사항)을 추가하십시오.
 
    **[!UICONTROL 이름]** 및 **[!UICONTROL 설명]** 필드에는 50자로 제한되어 있습니다.
 

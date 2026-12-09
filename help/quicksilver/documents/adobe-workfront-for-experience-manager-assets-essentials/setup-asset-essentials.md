@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
+source-wordcount: '689'
 ht-degree: 3%
 ---
 # Experience Manager Assets Essentials 통합 구성하기
@@ -98,7 +98,10 @@ Experience Manager Assets Essentials의 콘텐츠와 작업 연결&#x200B;:
 {{step-1-to-setup}}
 
 1. 왼쪽 패널에서 **문서** ![문서 아이콘](assets/document-icon.png)을 선택한 다음 **Experience Manager Assets**&#x200B;을 선택합니다.
-1. **Experience Manager 통합 추가**&#x200B;를 선택합니다.
+1. **Experience Manager 통합 추가**&#x200B;를 클릭합니다.
+
+**Experience Manager Assets** 상자가 열립니다.
+
 1. 다음을 지정합니다.
 
    <table>
