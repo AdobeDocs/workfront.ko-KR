@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning 무료 평가판 시작
@@ -289,7 +289,7 @@ Workfront Planning 사용 경험에 대한 피드백을 제출하려면 다음�
    >
    >표준 라이선스 사용자는 **작업 영역** 영역에 표시할 작업 영역을 만들 수 있습니다.
 
-1. **AI로 만들기**&#x200B;를 클릭하면 AI 관리자가 사용자의 사양에 따라 작업 영역을 빌드할 수 있습니다. <!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. **AI로 만들기**&#x200B;를 클릭하여 Planning Designer에서 사용자의 사양을 기반으로 작업 영역을 빌드하도록 합니다. 이 기능은 현재 Beta에 있습니다.
 
    자세한 내용은 [Adobe Workfront Planning Designer 시작](/help/quicksilver/planning/general/planning-ai-designer.md)을 참조하십시오.
 

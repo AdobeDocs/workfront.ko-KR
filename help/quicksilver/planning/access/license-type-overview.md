@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 0%
@@ -83,9 +83,9 @@ This list also exists here: \help\quicksilver\planning\planning-sta\planning-sta
 아래 표는 워크플로우와 Planning 라이선스 유형 간의 관계 및 이러한 라이선스를 기반으로 하는 사용자 기능에 대해 설명합니다.
 
 | Workfront 패키지 | Planning 라이선스 유형 | 워크플로 라이선스 유형 | 라이선스 기능 |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 계획 및 워크플로 - 라이센스 수 동일 | 표준, 기여자, 액세스 권한 없음 | 표준, 라이트, 기여자 | - Planning 및 Workflow 라이선스 유형은 액세스 수준에 대한 별도의 설정입니다.<br>- Planning 라이선스 유형에서는 표준, 기여자 및 빈 옵션을 사용할 수 있습니다.<br>- Planning 라이선스 유형은 모든 액세스 수준에서 비워 둘 수 있습니다. - 이 액세스 수준의 사용자는 Planning에 액세스할 수 없습니다.<br>- Workflow 라이선스 유형을 비워둘 수 없습니다.<br>- Workflow Contributor 라이선스 조합이 있는 Planning Standard는 허용되지 않습니다.<br>- Planning Standard는 Workflow Light 및 Standard 라이선스로만 선택할 수 있습니다. |
-| 계획 및 워크플로 - 라이선스 수가 불일치 | 표준, 액세스 권한 없음 | 표준, 라이트, 기여자 | - Planning 및 Workflow 라이선스 유형은 액세스 수준에 대한 별도의 설정입니다.<br>- Planning 라이선스 유형에서는 표준 또는 액세스 안 함 옵션만 허용합니다.<br> - Planning Standard는 모든 워크플로 라이선스 유형과 함께 선택할 수 있습니다.<br> - Planning 라이선스 유형은 없음일 수 있습니다. - 이 액세스 수준을 가진 사용자는 Planning 데이터에 액세스할 수 없습니다.<br>- Workflow 라이선스 유형은 모든 액세스 수준에서 비워 둘 수 없습니다.<br>- Planning Contributor 라이선스를 가진 사용자는 Planning에서 연결된 워크플로 개체를 볼 수 있지만 연결하거나 연결을 끊을 수 없습니다. |
+| 계획 및 워크플로 - 라이선스 수가 불일치 | 표준, 액세스 권한 없음 | 표준, 라이트, 기여자 | - Planning 및 Workflow 라이선스 유형은 액세스 수준에 대한 별도의 설정입니다.<br>- Planning 라이선스 유형에서는 표준 또는 액세스 안 함 옵션만 허용합니다.<br> - Planning Standard는 모든 워크플로 라이선스 유형과 함께 선택할 수 있습니다.<br> - Planning 라이선스 유형은 없음일 수 있습니다. - 이 액세스 수준을 가진 사용자는 Planning 데이터에 전혀 액세스할 수 없습니다.<br>- Workflow 라이선스 유형은 모든 액세스 수준에서 비워 둘 수 없습니다.<br>- Planning Standard 라이선스를 가진 사용자는 Planning에서 연결된 워크플로 개체를 볼 수 있지만 연결하거나 연결을 끊을 수 없습니다. |
 
 Workfront Planning의 라이선스에 대한 자세한 내용은 [Adobe Workfront Planning 액세스 개요](/help/quicksilver/planning/access/access-overview.md)를 참조하십시오.
 

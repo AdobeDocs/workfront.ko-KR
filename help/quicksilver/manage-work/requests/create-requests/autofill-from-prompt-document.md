@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
+source-wordcount: '1875'
 ht-degree: 2%
 ---
 # AI에서 제공하는 양식 채우기를 사용하여 프롬프트 또는 문서를 사용하여 요청 채우기
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >이 기능을 사용하려면 조직이 Workfront AI Assistant를 사용하기 위한 요구 사항을 충족해야 합니다. 자세한 내용은 [AI Assistant의 필수 구성 요소](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
+>
+>2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다.
+>
+>현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 동료가 제공되지 않습니다.
+>
+>이들 기관이 CX Enterprise Coworker 출범 전 AI 협약을 수락한 경우 AI 비서를 이용할 수 있다.
+>
+>AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
+>
+>Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 AI 양식 채우기는 입력한 프롬프트에 따라 요청 필드를 자동 채우는 데 도움이 됩니다. 또한 프롬프트에 추가하는 다음 정보를 기반으로 필드를 채울 수도 있습니다.
 
@@ -85,12 +95,13 @@ AI 양식 채우기는 입력한 프롬프트에 따라 요청 필드를 자동 
 AI에서 제공하는 양식 채우기를 사용하여 프롬프트 또는 문서를 사용하여 요청을 채우려면 다음 중 **모두**&#x200B;이(가) 적용되어야 합니다.
 
 * 조직에는 Select, Prime 또는 Ultimate Workfront 또는 Workflow 패키지가 있어야 합니다.
-* Adobe은 파일에 서명된 Adobe Gen AI 계약이 있어야 합니다.
+* 다음 설정은 2026년 9월 CX Coworker 출시 전에 활성화되어야 합니다. 아래 설정은 더 이상 사용할 수 없습니다. 조직에서 이러한 기능을 활성화하려면 Workfront 계정 담당자에게 문의하십시오.
+  * Workfront 관리자는 조직에 대한 Adobe Gen AI 계약에 서명해야 합니다
 
-  계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
-* 조직의 시스템 설정에서 AI Assistant를 활성화해야 합니다. Workfront 관리자가 관리합니다.
+    계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
+  * Workfront 관리자가 조직의 시스템 설정에서 AI Assistant를 활성화해야 합니다
 
-  시스템 설정에서 AI Assistant를 활성화하는 방법에 대한 자세한 내용은 [AI Assistant 활성화 또는 비활성화](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)를 참조하십시오.
+    시스템 설정에서 AI Assistant를 활성화하는 방법에 대한 자세한 내용은 [AI Assistant 활성화 또는 비활성화](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)를 참조하십시오.
 
 ## AI에서 제공하는 양식 채우기 사용 시 고려 사항
 

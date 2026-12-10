@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1464'
+source-wordcount: '1494'
 ht-degree: 3%
 ---
 # 업데이트 섹션 개요
@@ -166,7 +166,9 @@ Depending on what objects you access the commenting experience for, you might fi
 
   >[!NOTE]
   >
-  >**댓글 요약** 탭을 사용하려면 AI 지원 계약에 서명하거나 설정 영역에서 동료 및 MCP 환경 설정을 활성화해야 합니다. 조직에 AI Assistant 또는 Workfront용 CX Enterprise Coworker이 있을 수 있습니다.
+  >**댓글 요약** 탭을 사용하려면 설치 영역에서 AI 비서 계약에 서명하거나 Coworker 및 MCP 환경 설정을 활성화해야 합니다. 조직에 AI Assistant 또는 Workfront용 CX Enterprise Coworker이 있을 수 있습니다.
+  >
+  >2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다. AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
   >
   >자세한 내용은 [Workfront의 AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) 및 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)를 참조하십시오.
 
