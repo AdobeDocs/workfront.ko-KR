@@ -4,13 +4,11 @@ description: 설정 및 배포 단계를 직접 실행하는 대신 클라우드
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # 클라우드 코드 스킬로 App Builder 앱 구축
 
@@ -62,4 +60,4 @@ UI 확장성 기술을 사용하면 AI 코딩 하네스가 Workfront에서 UI �
 
   Workfront MCP 서버가 이미 연결되어 있는지 확인하려면 [!DNL Claude]에게 문의하십시오. *&quot;Workfront MCP 리소스를 볼 수 있습니까?&quot;*
 
-  자세한 내용 및 지침은 Adobe Workfront MCP 서버 구성 문서에서 [Workfront과 클라우드 연결](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)을 참조하십시오.
+  자세한 내용 및 지침은 Adobe Workfront MCP 서버 구성 문서에서 [Workfront과 클라우드 연결](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)을 참조하십시오.

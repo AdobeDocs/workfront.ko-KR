@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 0%
 ---
 # [!DNL Adobe Workfront] 용어 용어집
@@ -985,7 +985,7 @@ ht-degree: 0%
    <p> 텍스트 모드 보고서, 보기, 필터 또는 그룹화를 작성할 때 또는 계산된 필드를 만들 때 데이터베이스에 나타나는 필드를 사용하는 것이 중요합니다.</p>
    <p>자세한 내용은 <a href="../../../wf-api/general/api-explorer.md">API 탐색기</a> 및 <a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">텍스트 모드 개요</a>를 참조하십시오.</p>  
    <p>기본적으로 Workfront에는 개체와 해당 정보를 정의하는 필드 세트가 함께 제공됩니다. 사용자 정의 필드를 만들어 객체를 정의할 수도 있지만 사용자 정의 객체를 만들 수는 없습니다.</p> 
-   <p>Workfront Planning에서 모든 레코드 유형에 대한 사용자 정의 필드를 만들 수 있습니다. Workfront 레코드 유형은 매우 제한된 수의 필드를 제공합니다. 모든 필드를 처음부터 만들고 레코드 유형과 연결해야 합니다. 자세한 내용은 <a href="/help/quicksilver/planning/fields/fields-overview.md">필드 개요</a>를 참조하세요. </p> <p>Workfront Planning에는 추가 라이센스가 필요합니다. </p>   
+   <p>Workfront Planning에서 모든 레코드 유형에 대한 사용자 정의 필드를 만들 수 있습니다. Workfront 레코드 유형은 매우 제한된 수의 필드를 제공합니다. 모든 필드를 처음부터 만들고 레코드 유형과 연결해야 합니다. 자세한 내용은 <a href="/help/quicksilver/planning/fields/fields-overview.md">Workfront 계획 필드 개요</a>를 참조하십시오. </p> <p>Workfront Planning에는 추가 라이센스가 필요합니다. </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL 필터]</td> 

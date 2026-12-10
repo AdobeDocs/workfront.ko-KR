@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
 Workfront 관리자는 조직에 대해 AI Assistant를 활성화하거나 비활성화할 수 있습니다. AI Assistant는 Select, Prime 및 Ultimate 플랜이 있는 인스턴스에 사용할 수 있습니다.
 
-자세한 내용은 [AI Assistant를 사용하여 요약](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)을 참조하십시오.
+자세한 내용은 [AI Assistant를 사용하여 요약](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)을 참조하십시오.
 
 ## Workfront에서 사용 가능한 Adobe AI Assistant
 
@@ -59,4 +59,4 @@ Workfront 관리자는 조직에 대해 AI Assistant를 활성화하거나 비�
 
 Workfront 관리자는 조직에 대해 AI Assistant를 활성화하거나 비활성화할 수 있습니다. AI Assistant는 Select, Prime 및 Ultimate 플랜이 있는 인스턴스에 사용할 수 있습니다.
 
-Workfront의 AI Assistant에 대한 자세한 내용은 [AI Assistant: 문서 인덱스](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)를 참조하십시오.
+Workfront의 AI Assistant에 대한 자세한 내용은 [AI Assistant: 문서 인덱스](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)를 참조하십시오.

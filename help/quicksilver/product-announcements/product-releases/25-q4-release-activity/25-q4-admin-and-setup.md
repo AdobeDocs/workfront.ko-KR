@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 0%
@@ -91,7 +91,7 @@ Workfront 사용자 프로필의 모양과 느낌을 Workfront의 다른 영역�
 
 시스템 환경 설정 지정에 대한 자세한 내용은 [시스템 환경 설정 구성](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)을 참조하십시오.
 
-AI 기능을 사용하기 위한 필수 구성 요소는 [AI Assistant에 대한 필수 구성 요소](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
+AI 기능을 사용하기 위한 필수 구성 요소는 [AI Assistant에 대한 필수 구성 요소](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
 
 
 

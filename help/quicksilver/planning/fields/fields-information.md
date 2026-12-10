@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
+source-wordcount: '109'
 ht-degree: 20%
 ---
 # 필드: 문서 색인
@@ -42,7 +42,7 @@ ht-degree: 20%
 
 다음 섹션의 문서에서는 Workfront Planning 필드를 만들고 구성하는 방법에 대해 설명합니다.
 
-* [필드 개요](/help/quicksilver/planning/fields/fields-overview.md)
+* [Workfront Planning 필드 개요](/help/quicksilver/planning/fields/fields-overview.md)
 * [필드 만들기](/help/quicksilver/planning/fields/create-fields.md)
 * [Adobe Workfront에서 필드 가져오기](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [필드 설정 편집](/help/quicksilver/planning/fields/edit-fields.md)

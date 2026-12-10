@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '389'
 ht-degree: 4%
@@ -98,10 +98,10 @@ Old:
 
 * Workfront 관리자는 조직에 대해 AI Assistant를 활성화해야 합니다.
 
-  자세한 내용은 AI Assistant 개요 문서의 [AI Assistant에 대한 필수 구성 요소](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
+  자세한 내용은 AI Assistant 개요 문서의 [AI Assistant에 대한 필수 구성 요소](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)를 참조하십시오.
 * Workfront 관리자는 귀하의 액세스 수준에 대해 AI Assistant를 활성화해야 합니다.
 
-  자세한 내용은 [AI Assistant 사용 또는 사용 안 함](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)을 참조하십시오.
+  자세한 내용은 [AI Assistant 사용 또는 사용 안 함](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)을 참조하십시오.
 
 ## 설명 요약 버튼을 사용하여 요약
 

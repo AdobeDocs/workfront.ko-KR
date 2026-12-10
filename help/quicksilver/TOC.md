@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14823'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -503,9 +503,6 @@ ht-degree: 2%
       * [레거시 포트폴리오를 Adobe 클라우드 스토리지로 변환](administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
       * [비즈니스 규칙 만들기 및 편집](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)
       * [사용자 정의 현지화 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
-      * [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
-      * [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)
-      * [AI 공동 작업자](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/ai-collaborators-overview.md)
     * 일정 및 타임시트 환경 설정 구성 {#configure-timesheets-schedules}
       * [일정 및 타임시트 환경 설정 구성](administration-and-setup/set-up-workfront/configure-timesheets-schedules/configure-timesheets-and-schedules.md)
       * [일정 개요](administration-and-setup/set-up-workfront/configure-timesheets-schedules/schedules-overview.md)
@@ -967,30 +964,6 @@ ht-degree: 2%
       * [홈 영역에서 항목을 완료로 표시](workfront-basics/using-home/using-the-home-area/mark-item-done-in-home.md)
       * [내 업데이트 영역 사용](workfront-basics/using-home/using-the-home-area/my-updates-area.md)
       * [내 요청 위젯 사용](workfront-basics/using-home/using-the-home-area/my-requests-widget.md)
-  * AI 어시스턴트 {#ai-assistant}
-    * [AI 어시스턴트](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-    * [AI 어시스턴트 개요](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)
-    * [AI Assistant를 사용하여 요약](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)
-    * [AI Assistant에서 도움말 받기](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)
-    * [AI Assistant 프롬프트 우수 사례](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
-    * [AI Assistant를 사용하여 계산된 필드 공식 개정](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
-    * [AI Assistant를 사용하여 프로젝트, 작업 및 문제 작업](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
-    * [AI Assistant 활성화 또는 비활성화](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
-    * [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
-    * [AI를 사용하여 요청 자동 채우기](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
-    * [프로젝트 상태 개요](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
-  * Workfront 서버 {#workfront-mcp-server}
-    * [Workfront MCP 서버: 기사 색인](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-    * [Adobe Workfront MCP 서버 개요](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-overview.md)
-    * [Adobe Workfront MCP 서버 구성](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
-    * [Adobe Workfront MCP 서버 사용](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)
-    * [Adobe Workfront MCP 서버 도구](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)
-    * [직접 설치에 사용할 수 있는 기술](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)
-  * Workfront의 CX Enterprise Coworker {#coworker-in-workfront}
-    * [Workfront의 CX Enterprise Coworker: 문서 색인](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
-    * [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)
-    * [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)
-    * [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)
   * 작업 항목 업데이트 및 업데이트 보기 {#update-work-items-view-updates}
     * [작업 항목 업데이트 및 업데이트 보기: 문서 색인](workfront-basics/updating-work-items-and-viewing-updates/update-work-items-and-view-updates.md)
     * [업데이트 섹션 개요](workfront-basics/updating-work-items-and-viewing-updates/updates-tab-overview.md)
@@ -1107,6 +1080,37 @@ ht-degree: 2%
     * [여러 브라우저 탭으로 인해 Workfront이 로그아웃됨](workfront-basics/tips-tricks-and-troubleshooting/multiple-browser-tabs-cause-logout.md)
     * [알림을 생성하지 않고 오브젝트를 공유하는 방법](workfront-basics/tips-tricks-and-troubleshooting/how-to-share-objects-without-sending-out-notifications.md)
     * [업데이트된 시간대 이름](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/deprecated-time-zone-names.md)
+* Workfront의 AI {#ai-in-workfront}
+  * [Workfront의 AI: 기사 색인](ai-in-workfront/ai-in-workfront.md)
+  * AI 어시스턴트 {#ai-assistant}
+    * [AI 어시스턴트](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)
+    * [AI 어시스턴트 개요](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)
+    * [AI Assistant를 사용하여 요약](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)
+    * [AI Assistant에서 도움말 받기](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)
+    * [AI Assistant 프롬프트 우수 사례](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)
+    * [AI Assistant를 사용하여 계산된 필드 공식 개정](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)
+    * [AI Assistant를 사용하여 프로젝트, 작업 및 문제 작업](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)
+    * [AI Assistant 활성화 또는 비활성화](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)
+    * [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)
+    * [AI를 사용하여 요청 자동 채우기](/help/quicksilver/ai-in-workfront/ai-assistant/autofill-request-with-ai.md)
+    * [프로젝트 상태 개요](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)
+  * Workfront 서버 {#workfront-mcp-server}
+    * [Workfront MCP 서버: 기사 색인](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server.md)
+    * [Adobe Workfront MCP 서버 개요](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-overview.md)
+    * [Adobe Workfront MCP 서버 구성](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
+    * [Adobe Workfront MCP 서버 사용](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)
+    * [Adobe Workfront MCP 서버 도구](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)
+    * [직접 설치에 사용할 수 있는 기술](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)
+  * Workfront의 CX Enterprise Coworker {#coworker-in-workfront}
+    * [Workfront의 CX Enterprise Coworker: 문서 색인](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)
+    * [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+    * [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+    * [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
+  * AI 공동 작업자 {#ai-collaborators}
+    * [AI 공동 작업자: 문서 색인](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators.md)
+    * [AI 공동 작업자](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
+    * [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
+    * [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
 * 애자일 {#agile}
   * [애자일](agile/agile.md)
   * [보드 개요](agile/boards-overview.md)
@@ -2270,7 +2274,7 @@ ht-degree: 2%
     * [작업 공간 템플릿 목록](planning/architecture/workspace-templates.md)
   * Adobe Workfront Planning 필드 {#adobe-workfront-planning-fields}
     * [필드: 문서 색인](planning/fields/fields-information.md)
-    * [필드 개요](planning/fields/fields-overview.md)
+    * [Workfront Planning 필드 개요](planning/fields/fields-overview.md)
     * [필드 만들기](planning/fields/create-fields.md)
     * [필드 설정 편집](planning/fields/edit-fields.md)
     * [필드 삭제](planning/fields/delete-fields.md)

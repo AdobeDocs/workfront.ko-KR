@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: 'Adobe Workfront 기본 사항: 문서 색인'
-description: Adobe Workfront의 기본적인 내용을 파악하고 홈이나 우선순위 영역 사용, 계정 프로필 관리, AI 어시스턴트 사용, 브라우저 요구 사항과 지원 언어 파악 등의 기본 기능 사용방법을 알아보려면 이러한 영역을 살펴보시기 바랍니다. Workfront에서 일반적으로 쓰이는 용어에 대해 알아보려면 Workfront 용어집을 참조해 주십시오.
+description: 이러한 영역을 검토하여 Adobe Workfront의 기본 사항에 대해 이해하고 홈 또는 우선 순위 영역 사용, 계정 프로필 관리, 브라우저 요구 사항 및 지원되는 언어와 같은 기본 기능을 수행하는 방법을 알아보십시오. Workfront에서 일반적으로 쓰이는 용어에 대해 알아보려면 Workfront 용어집을 참조해 주십시오.
 short-description: Adobe Workfront의 기본 사항을 이해하고 기본 기능을 수행하는 방법을 알아보십시오.
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 58%
+source-wordcount: '197'
+ht-degree: 18%
 ---
 # Adobe Workfront 기본 사항: 문서 색인
 
 <!--Audited: 01/2025-->
 
-Adobe Workfront의 기본적인 내용을 파악하고 홈이나 우선순위 영역 사용, 계정 프로필 관리, AI 어시스턴트 사용, 브라우저 요구 사항과 지원 언어 파악 등의 기본 기능 사용방법을 알아보려면 이러한 영역을 살펴보시기 바랍니다. Workfront에서 일반적으로 쓰이는 용어에 대해 알아보려면 Workfront 용어집을 참조해 주십시오.
+이러한 영역을 검토하여 Adobe Workfront의 기본 사항에 대해 이해하고 홈 또는 우선 순위 영역 사용, 계정 프로필 관리, 브라우저 요구 사항 및 지원되는 언어와 같은 기본 기능을 수행하는 방법을 알아보십시오. Workfront에서 일반적으로 쓰이는 용어에 대해 알아보려면 Workfront 용어집을 참조해 주십시오.
 
 이 섹션에는 다음 하위 섹션이 포함됩니다.
 
@@ -56,7 +56,4 @@ Adobe Workfront의 기본적인 내용을 파악하고 홈이나 우선순위 �
 * [개체에 대한 권한 부여 및 요청](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [계정 및 프로필 관리](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [모바일 앱](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Workfront의 AI 지원](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront 서버](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [Workfront의 CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Adobe Workfront 기본 사항에 대한 팁, 요령 및 문제 해결](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

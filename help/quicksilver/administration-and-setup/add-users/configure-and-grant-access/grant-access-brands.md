@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 4%
 ---
 # 브랜드 권한에 대한 액세스 권한 부여
@@ -64,7 +64,7 @@ ht-degree: 4%
 * 조직에 GenStudio Foundation이 있어야 합니다.
   * Workfront의 AI 검토자는 GenStudio Foundation에서 에셋 검토 및 승인 워크플로에 사용할 수 있는 기능을 제공합니다. 작업을 완료하기 위해 GenStudio Foundation에 직접 액세스할 필요는 없습니다. AI 검토자를 통해 GenStudio Foundation 기능에 대한 액세스는 Workfront 계약 조건에 해당됩니다.
 * Adobe은 파일에 서명된 Adobe Gen AI 계약이 있어야 합니다.
-계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
+계약 서명에 대한 자세한 내용은 [Adobe Gen AI 계약 서명](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)을 참조하십시오.
 
 ## &#x200B;1. Admin Console에서 브랜드 권한 구성
 
@@ -154,4 +154,4 @@ Workfront 액세스 수준의 브랜드에 대한 액세스 권한을 부여하�
    ![브랜드 액세스 허용 설정](assets/access-for-brands.png)
 1. **저장**&#x200B;을 클릭합니다.
 
-브랜드를 구성했으면 AI 검토자를 만들어 검토 및 승인 워크플로의 브랜드 지침에 따라 에셋을 검토할 수 있습니다. 자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)을 참조하십시오.
+브랜드를 구성했으면 AI 검토자를 만들어 검토 및 승인 워크플로의 브랜드 지침에 따라 에셋을 검토할 수 있습니다. 자세한 내용은 [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)을 참조하십시오.

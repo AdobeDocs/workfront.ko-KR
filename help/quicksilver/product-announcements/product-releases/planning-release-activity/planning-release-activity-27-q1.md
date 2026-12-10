@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '4010'
+source-wordcount: '3998'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning의 2027년 1분기 릴리스 활동
@@ -91,7 +91,7 @@ Adobe Workfront Planning에 대해 릴리스된 모든 기능 목록을 보려�
 
 이제 Workfront MCP 서버의 Planning 달력 도구를 사용하여 Workfront Planning 달력, 휴일 및 사용자 정의 이벤트를 만들고 관리할 수 있습니다. 이러한 도구는 Claude, Copilot 및 기타 AI 장비를 포함한 모든 MCP 호환 AI 클라이언트에서 작동합니다.
 
-자세한 내용은 [Adobe Workfront MCP 서버 도구](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)를 참조하십시오.
+자세한 내용은 [Adobe Workfront MCP 서버 도구](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)를 참조하십시오.
 
 ## 사용자 지정 이벤트 및 휴일 구성
 

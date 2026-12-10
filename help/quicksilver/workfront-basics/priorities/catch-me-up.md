@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 13%
@@ -32,7 +32,7 @@ Workfront의 AI Assistant를 통해 제공되는 Catch me up에는 업데이트,
 
 >[!NOTE]
 >
->이 기능은 AI Assistant를 사용하여 통합 Adobe 환경을 사용하는 고객만 사용할 수 있습니다. AI Assistant에 대한 자세한 내용은 [AI Assistant 개요](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
+>이 기능은 AI Assistant를 사용하여 통합 Adobe 환경을 사용하는 고객만 사용할 수 있습니다. AI Assistant에 대한 자세한 내용은 [AI Assistant 개요](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
 
 ## 액세스 요구 사항
 

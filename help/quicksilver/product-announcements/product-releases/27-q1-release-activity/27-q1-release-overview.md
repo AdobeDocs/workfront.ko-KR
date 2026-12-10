@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 1%
@@ -716,7 +716,7 @@ becky check me: Draft announcement for the AI Assistant end of availability, bas
 
 현재 AI Assistant를 사용하여 작업을 요약하거나, 정보를 찾거나, 도움을 받는 경우 해당 날짜 이전에 대신 Coworker를 사용할 수 있도록 계획하십시오.
 
-Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 ### 이제 Open Beta에서 Workfront Planning의 관념화 공간을 사용할 수 있습니다.
 

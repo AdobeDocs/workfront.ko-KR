@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 1%
@@ -43,13 +43,13 @@ Coworker는 새로운 전체 화면 환경과 Workfront 오른쪽 레일 모두�
 
 조직의 기존 제품 수준 액세스 제어 내에서 작동하므로 사용자는 기본적으로 읽기 전용 액세스 권한과 Workfront 관리자가 제어하는 쓰기 액세스 권한으로 Workfront에서 이미 허용된 작업만 수행할 수 있습니다.
 
-동료는 Workfront MCP 서버 기능을 사용하여 귀하를 대신하여 작업을 수행합니다. 자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)을 참조하세요.
+동료는 Workfront MCP 서버 기능을 사용하여 귀하를 대신하여 작업을 수행합니다. 자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)을 참조하세요.
 
 >[!IMPORTANT]
 >
 >현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 동료가 제공되지 않습니다. 이러한 조직에서는 AI Assistant를 사용할 수 있습니다.
 >
->자세한 내용은 [AI Assistant 개요](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
+>자세한 내용은 [AI Assistant 개요](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
 
 
 ## 액세스 요구 사항
@@ -110,7 +110,7 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
 * 회사의 사용자가 동료가 사용 가능하려면 먼저 조직에 대해 동료가 사용 가능해야 합니다.
 
-  자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+  자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 * Workfront이 Workfront 인스턴스에 대해 에이전트를 활성화하면 기본 Workfront 관리자가 이를 사용할 수 있으며 조직에서 활성화할 수 있습니다. 자세한 내용은 [시스템 환경 설정 구성](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)을 참조하십시오.
 
@@ -131,7 +131,7 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
 ## Workfront Planning의 Coworker에서 현재 사용할 수 있는 기능
 
-현재 Coworker는 Workfront의 계획 영역에서 사용할 수 있으며 일련의 기술을 사용하여 Planning 객체의 정보에 액세스하고 이를 조작합니다. 자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)을 참조하세요.
+현재 Coworker는 Workfront의 계획 영역에서 사용할 수 있으며 일련의 기술을 사용하여 Planning 객체의 정보에 액세스하고 이를 조작합니다. 자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)을 참조하세요.
 
 Coworker를 사용하여 다음 작업을 수행할 수 있습니다.
 

@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3414'
 ht-degree: 0%
@@ -41,7 +41,7 @@ Adobe Workfront Planning에 대해 릴리스된 모든 기능 목록을 보려�
 
 Coworker의 파일을 첨부하는 기존 기능을 사용하여 동일한 구조화된 출력을 사용하여 레코드를 미리 보고 가져올 수 있으므로, 모든 크기의 파일에 대해 일관된 결과가 유지됩니다.
 
-자세한 내용은 [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
+자세한 내용은 [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
 
 <!--
 
@@ -101,7 +101,7 @@ Planning 비즈니스 규칙을 관리하기 위해 Coworker 및 Workfront MCP �
 
 이제 Coworker 또는 Workfront MCP를 사용하여 레코드 유형에 대한 비즈니스 규칙을 만들고, 나열하고, 보고, 업데이트하고, 삭제할 수 있습니다. 새 스킬을 사용하면 공식 엔진에서 허용하는 비즈니스 규칙 공식을 생성하는 데 도움이 되므로 잘못된 공식을 더 적게 얻을 수 있습니다.
 
-자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md) 또는 [Adobe Workfront MCP 서버 사용](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
+자세한 내용은 [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md) 또는 [Adobe Workfront MCP 서버 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
 
 <!--
 
@@ -284,7 +284,7 @@ CX Enterprise Coworker 채팅은 작업을 완료하기 위한 대화 인터페�
 >
 >현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이러한 조직에서는 AI Assistant를 계속 사용할 수 있습니다.
 
-자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 ## CX Enterprise Coworker 출시를 준비하기 위해 레코드 세부 정보 미리 보기 상자에서 AI Assistant 아이콘이 제거됨
 
@@ -303,7 +303,7 @@ Workfront에서 Adobe CX Enterprise Coworker이 출시될 준비를 위해 세�
 >
 >현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이러한 조직에서는 AI Assistant를 계속 사용할 수 있습니다.
 
-자세한 내용은 Workfront의 [CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)를 참조하십시오.
+자세한 내용은 Workfront의 [CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)를 참조하십시오.
 
 ## 일대일 또는 일대다 연결 유형이 있는 연결된 필드가 있는 레코드를 복제할 때 경험이 개선되었습니다
 
@@ -487,7 +487,7 @@ Workfront Planning에 대한 간결한 모범 사례 지침을 Claude에 직접 
 
 초기 설정 외에도 이 기술은 마찰을 일으키기 전에 구성 변화를 포착하고, 차단기가 되기 전에 접근 제한에 도달하며, 구성 주체에 관계없이 모든 작업 영역에서 일관된 표준을 적용하고, 전문가를 기다리지 않고 팀원의 누구에게나 정확한 답변을 제공함으로써 지속적인 거버넌스를 지원합니다. 이를 통해 작업 영역을 올바로 설정하고 사용량이 증가할 때 그러한 방식으로 유지하는 전체 라이프사이클을 다룹니다.
 
-자세한 내용은 직접 설치에 사용할 수 있는 [기술](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)을 참조하세요.
+자세한 내용은 직접 설치에 사용할 수 있는 [기술](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)을 참조하세요.
 
 ## 테이블 보기에서 행 끌어서 놓기
 
