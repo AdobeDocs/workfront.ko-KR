@@ -6,10 +6,10 @@ description: 사전 빌드된 AI 공동 작업자인 프로덕션 전문가가 �
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
-ht-degree: 5%
+source-wordcount: '461'
+ht-degree: 4%
 ---
 # 프로덕션 전문가
 
@@ -48,8 +48,14 @@ ht-degree: 5%
 
 ## 전제 조건
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * 프로덕션 전문가를 사용하려면 Workfront 관리자가 프로덕션 전문가를 활성화해야 합니다.
 * 조직은 새로운 문서 환경을 사용해야 합니다. 자세한 내용은 [Adobe 클라우드 저장소 개요](/help/quicksilver/review-and-approve-work/esm-overview.md)를 참조하십시오.
+* 조직에 Adobe Firefly 권한 및 Adobe Firefly 크레딧이 있어야 합니다.
+* 조직에 Adobe CX Coworker이 활성화되어 있어야 합니다. 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 * 프로덕션 전문가가 사용하는 작업을 수행하려면 CX Enterprise Coworker 크레딧이 충분해야 합니다.
 
 ## 프로덕션 전문가 구성

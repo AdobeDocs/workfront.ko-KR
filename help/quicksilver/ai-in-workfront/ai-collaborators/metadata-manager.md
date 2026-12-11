@@ -6,9 +6,9 @@ description: 사전 구축된 AI 공동 작업자인 메타데이터 관리자�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '447'
 ht-degree: 4%
 ---
 # 메타데이터 관리자
@@ -50,6 +50,7 @@ ht-degree: 4%
 
 * 메타데이터 관리자를 사용하려면 먼저 Workfront 관리자가 메타데이터 관리자를 활성화해야 합니다.
 * 조직은 새로운 문서 환경을 사용해야 합니다. 자세한 내용은 [Adobe 클라우드 저장소 개요](/help/quicksilver/review-and-approve-work/esm-overview.md)를 참조하십시오.
+* 조직에 Adobe CX Coworker이 활성화되어 있어야 합니다. 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 * 메타데이터 관리자에서 사용하는 작업을 수행하려면 CX Enterprise Coworker 크레딧이 충분해야 합니다.
 
 ## 메타데이터 관리자 구성
