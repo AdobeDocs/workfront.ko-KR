@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 사전 빌드된 AI 공동 작업자 구성
-description: Adobe Workfront 관리자는 Intake 코디네이터와 같은 Adobe에서 사전 빌드된 AI 공동 작업자를 사용자가 작업 및 문제에 할당할 수 있는 작업 에이전트로 구성할 수 있습니다.
+description: Adobe Workfront 관리자는 요청 검토자와 같은 Adobe에서 사전 빌드된 AI 공동 작업자를 사용자가 작업 및 문제에 할당할 수 있는 작업 에이전트로 구성할 수 있습니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '716'
 ht-degree: 3%
 ---
 # 사전 빌드된 AI 공동 작업자 구성
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
@@ -74,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-**Collaborator 추가** 페이지에서 미리 빌드된 AI Collaborator를 설정합니다. **Adobe 기본 공동 작업자**&#x200B;에서 구성할 공동 작업자(예: **Intake 코디네이터** 또는 **CX Coworker**)를 클릭합니다. 일부 사전 빌드된 공동 작업자는 **사용할 준비가 됨** 아래에 나열되며, 여기서 토글을 사용하여 이를 켭니다.
+**Collaborator 추가** 페이지에서 미리 빌드된 AI Collaborator를 설정합니다. **Adobe 기본 공동 작업자**&#x200B;에서 구성할 공동 작업자(예: **검토자 요청** 또는 **CX Coworker**)를 클릭합니다. 일부 사전 빌드된 공동 작업자는 **사용할 준비가 됨** 아래에 나열되며, 여기서 토글을 사용하여 이를 켭니다.
 
 세부 정보 및 트리거 영역의 단계는 [미리 보기 환경에서 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)을 참조하십시오.
 
@@ -90,13 +86,13 @@ Adobe Agent Orchestrator에서 제공하는 CX Enterprise Coworker 에이전트�
 
 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
-### Intake 코디네이터 {#intake-coordinator}
+### 요청 검토자 {#request-reviewer}
 
-Intake 코디네이터는 요청의 세부 사항, 사용자 정의 양식 및 첨부 파일에서 누락되거나 명확하지 않거나 일관되지 않은 정보를 확인합니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
+요청 검토자는 요청의 세부 정보, 사용자 정의 양식 및 첨부 파일에서 누락되거나 명확하지 않거나 일관되지 않은 정보를 확인합니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
 
 >[!NOTE]
 >
->규칙이 만들어질 때 Intake 조정자를 라우팅 규칙에 할당할 수 있지만 나중에 할당할 수는 없습니다.
+>규칙이 만들어질 때 요청 검토자를 라우팅 규칙에 지정할 수 있지만 나중에 지정할 수는 없습니다.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -121,7 +117,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 프로덕션 전문가 {#production-specialist}
 
-프로덕션 전문가는 필요한 모든 크기의 이미지를 생성하므로 디자이너는 수동으로 크기를 조정할 필요가 없습니다. 작업 목록 크기에 맞게 크기가 조정된 버전을 만들고 업로드하기 전에 질문합니다.
+프로덕션 전문가는 필요한 모든 크기의 이미지를 생성하므로 디자이너는 수동으로 크기를 조정할 필요가 없습니다. 작업 목록 크기에 맞게 크기가 조정된 버전을 만듭니다.
 
 요구 사항: 사용자는 작업 또는 문제에 프로덕션 전문가를 할당해야 합니다.
 
