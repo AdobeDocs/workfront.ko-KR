@@ -191,7 +191,7 @@ Old:
 * Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
 -->
 
-* <!--In the Production environment,--> 작업 영역의 사용자에 대한 레코드 종류에 대한 액세스 권한을 제거할 수 없습니다. 작업 영역에 대해 적어도 보기 권한이 있는 경우 모든 사용자는 항상 모든 레코드 유형에 대해 적어도 보기 권한을 갖습니다.
+* &#x200B;<!--In the Production environment,--> 작업 영역의 사용자에 대한 레코드 종류에 대한 액세스 권한을 제거할 수 없습니다. 작업 영역에 대해 적어도 보기 권한이 있는 경우 모든 사용자는 항상 모든 레코드 유형에 대해 적어도 보기 권한을 갖습니다.
 
 <!--
 
@@ -228,7 +228,7 @@ Old:
 
    **공유** 상자가 열립니다.
 
-   ](assets/permissions-for-record-types-with-inherited-permissions-on.png)에서 상속된 사용 권한을 가진 레코드 형식에 대한 ![사용 권한
+   ![&#128279;](assets/permissions-for-record-types-with-inherited-permissions-on.png)에서 상속된 사용 권한을 가진 레코드 형식에 대한 사용 권한
 
    <!--new screen shot above-->
 
