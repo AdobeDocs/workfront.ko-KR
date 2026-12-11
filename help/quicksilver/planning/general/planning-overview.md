@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
+source-wordcount: '1347'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 시작
@@ -195,7 +195,8 @@ Workfront Planning을 찾으려면 다음을 수행합니다.
 
 * [Adobe Workfront Planning 및 Adobe GenStudio for Performance Marketing 통합 시작](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md): Workfront Planning의 GenStudio for Performance Marketing 작업 영역에서 레코드를 관리할 수 있습니다. GenStudio for Performance Marketing 라이선스를 구입해야 합니다.
 
-* [캔버스 대시보드 개요](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md): Workfront 캔버스 대시보드를 사용하여 Workfront의 보고서에서 Workfront Planning 정보를 볼 수 있습니다. 캔버스 대시보드에 액세스하려면 Workfront Workflow 라이선스를 구매해야 합니다.
+* [캔버스 대시보드 개요](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)(Beta): Workfront 캔버스 대시보드를 사용하여 Workfront의 보고서에서 Workfront Planning 정보를 볼 수 있습니다. 캔버스 대시보드에 액세스하려면 Workfront Workflow 라이선스를 구매해야 합니다.
+* [Workfront Planning용 관념화 공간](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md)(Beta): Workfront Planning에 직접 내장된 Adobe의 AI 기반 전략적 관념화 기능입니다. 이는 마케팅 팀에게 캠페인 전략을 위한 구조화된 데이터 기반의 시작 지점을 제공하며, 수동 연구 및 추측 작업을 조직의 실제 성과 기록에서 기반으로 하는 AI 생성 브리핑으로 대체합니다.
 
 
 <!--

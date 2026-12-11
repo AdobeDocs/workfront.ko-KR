@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 0%
 ---
 # 레코드 만들기
@@ -605,7 +605,7 @@ CX Enterprise Coworker을 사용하여 AI에 레코드를 생성하라는 메시
 
 Workfront CX Enterprise Coworker의 **파일 첨부** 기능을 사용하여 한 번에 많은 레코드를 업로드할 수도 있습니다. 이 방법을 사용하여 10,000개 이상의 레코드를 가져올 수 있습니다.
 
-현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이러한 조직에서는 AI Assistant를 사용할 수 있습니다.
+현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이들 조직은 2026년 9월 CX Coworker 출시 전에 기능을 켰을 경우 AI 비서가 이용 가능하다.
 
 자세한 내용은 [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
 

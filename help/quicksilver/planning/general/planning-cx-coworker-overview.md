@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1097'
+source-wordcount: '1165'
 ht-degree: 1%
 ---
 
@@ -39,7 +39,7 @@ ht-degree: 1%
 
 CX Enterprise Coworker은 목표를 일반 언어로 설명한 다음 Workfront Planning 및 기타 연결된 Adobe 시스템에서 작업을 계획, 실행 및 검증한 후 승인을 위해 다시 가져오는 대화 인터페이스입니다.
 
-Coworker는 새로운 전체 화면 환경과 Workfront 오른쪽 레일 모두에서 강력한 엔드 투 엔드 기능을 추가하면서 현재 AI Assistant가 수행하는 모든 작업을 유지합니다.
+Coworker는 새로운 전체 화면 환경과 Workfront 오른쪽 레일 모두에서 강력한 엔드 투 엔드 기능을 추가하면서 AI Assistant의 모든 기능을 유지합니다.
 
 조직의 기존 제품 수준 액세스 제어 내에서 작동하므로 사용자는 기본적으로 읽기 전용 액세스 권한과 Workfront 관리자가 제어하는 쓰기 액세스 권한으로 Workfront에서 이미 허용된 작업만 수행할 수 있습니다.
 
@@ -47,9 +47,14 @@ Coworker는 새로운 전체 화면 환경과 Workfront 오른쪽 레일 모두�
 
 >[!IMPORTANT]
 >
->현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 동료가 제공되지 않습니다. 이러한 조직에서는 AI Assistant를 사용할 수 있습니다.
+>현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 동료가 제공되지 않습니다. 이들 기관이 CX Enterprise Coworker 출범 전 AI 협약을 수락한 경우 AI 비서를 이용할 수 있다.
+> 
+>2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다.
 >
->자세한 내용은 [AI Assistant 개요](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
+>AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
+>Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+>
+>AI Assistant에 대한 자세한 내용은 [AI Assistant 개요](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)를 참조하십시오.
 
 
 ## 액세스 요구 사항

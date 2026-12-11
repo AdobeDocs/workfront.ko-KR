@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '928'
+source-wordcount: '1006'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning AI Assistant 개요
@@ -53,7 +53,19 @@ AI Assistant를 사용하여 현재 페이지 컨텍스트를 기반으로 Adobe
 
 >[!IMPORTANT]
 >
->일부 조직에서는 AI 비서가 CX Enterprise Coworker으로 대체되었습니다. 자세한 내용은 [Adobe Workfront Planning CX Enterprise Coworker 개요](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)를 참조하십시오.
+>2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다.
+>
+>AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
+>
+>현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 동료가 제공되지 않습니다.
+>
+>이들 기관이 CX Enterprise Coworker 출범 전 AI 협약을 수락한 경우 AI 비서를 이용할 수 있다.
+>
+>다음 문서를 참조하십시오.
+>
+>* Workfront용 Coworker에 대한 자세한 내용: [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+>
+>* Workfront Planning용 Coworker에 대한 자세한 내용: [Adobe Workfront Planning CX Enterprise Coworker 개요](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
 
 ## 액세스 요구 사항
 

@@ -1,6 +1,6 @@
 ---
 title: Adobe Workfront Planning Designer 시작
-description: AI에서 제공하는 Adobe Planning Designer을 사용하여 작업 공간 및 데이터 구조를 쉽게 구성할 수 있습니다. Planning Designer은 작업 공간 생성 및 구성에서 필드 및 공식 정의, 레코드 관리, 변경 내용 검토 및 사용자 정의 보기 작성에 이르기까지 모든 작업을 지원합니다. 직접 사용하든, AI Assistant 또는 CX Enterprise Coworker을 통해 사용하든 상관없이 Planning Designer은 체계적이고 연결된 정보를 구축하고 유지할 수 있는 유연하고 강력한 환경을 제공합니다.
+description: AI에서 제공하는 Adobe Planning Designer을 사용하여 작업 공간 및 데이터 구조를 쉽게 구성할 수 있습니다. Planning Designer에서는 작업 공간 생성 및 구성, 필드 및 공식 정의, 레코드 관리, 변경 내역 검토 및 사용자 정의 뷰 작성을 지원합니다. 직접 사용하든, AI Assistant 또는 CX Enterprise Coworker을 통해 사용하든 상관없이 Planning Designer은 체계적이고 연결된 정보를 구축하고 유지할 수 있는 유연하고 강력한 환경을 제공합니다.
 recommendations: noDisplay, noCatalog
 author: Alina, Becky
 feature: Workfront Planning
@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1631'
+source-wordcount: '1690'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning Designer 시작
@@ -45,11 +45,9 @@ ht-degree: 1%
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 -->
 
-
-
 >[!IMPORTANT]
 >
->Planning Designer은 현재 Beta 상태의 모든 고객이 사용할 수 있습니다.
+>Planning Designer은 현재 Beta의 모든 고객이 사용할 수 있습니다.
 >
 >이 문서의 정보는 Adobe Workfront의 추가 기능인 Adobe Workfront Planning을 참조합니다.
 >
@@ -57,7 +55,9 @@ ht-degree: 1%
 > 
 >Workfront Planning에 대한 일반적인 정보는 [Adobe Workfront Planning 시작](/help/quicksilver/planning/general/planning-overview.md)을 참조하십시오.
 
-AI에서 제공하는 Adobe Planning Designer을 사용하여 작업 공간 및 데이터 구조를 쉽게 구성할 수 있습니다. Planning Designer은 작업 공간 생성 및 구성에서 필드 및 공식 정의, 레코드 관리, 변경 내용 검토 및 사용자 정의 보기 작성에 이르기까지 모든 작업을 지원합니다.
+AI에서 제공하는 Adobe Planning Designer을 사용하여 작업 공간 및 데이터 구조를 쉽게 구성할 수 있습니다.
+
+Planning Designer을 사용하여 작업 공간 생성 및 구성, 필드 및 공식 정의, 레코드 관리, 변경 내용 검토 및 사용자 정의 보기 작성 등을 수행할 수 있습니다.
 
 직접 사용하든, AI Assistant 또는 CX Enterprise Coworker을 통해 해당 기능에 액세스하든 상관없이 Workfront Planning의 Planning Designer은 체계적이고 연결된 정보를 구축하고 유지 관리할 수 있는 유연하고 강력한 환경을 제공합니다.
 
@@ -71,6 +71,14 @@ Planning의 AI Assistant 및 Coworker에 대한 자세한 내용은 다음 문�
 
 * [Adobe Workfront Planning AI Assistant 개요](/help/quicksilver/planning/general/planning-ai-assistant-overview.md)
 * [Adobe Workfront Planning CX Enterprise Coworker 개요](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
+
+>[!IMPORTANT]
+>
+>2026년 9월부터 AI Assistant는 작업 완료를 위한 대화 인터페이스인 CX Enterprise Coworker으로 전환됩니다.
+>
+>AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
+>Coworker에 대한 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
+
 
 ## 액세스 요구 사항
 
@@ -111,7 +119,17 @@ Planning의 AI Assistant 및 Coworker에 대한 자세한 내용은 다음 문�
    <td>   <p>작업 영역</a>에 대한 권한 관리 </p>  
    <p>시스템 관리자는 만들지 않은 작업 영역을 포함하여 모든 작업 영역에 대한 권한을 가집니다</p>  
    </td> 
-  </tr>  
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>추가 요구 사항</p></td> 
+   <td>   <p>Planning Designer에 대해 서명된 Beta 계약 </p>
+
+<!--
+take this line out when this is removed from beta
+-->
+</td> 
+  </tr> 
 </tbody> 
 </table>
 
@@ -125,21 +143,18 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
 1. Workfront 관리자로 로그인합니다.
 1. **주 메뉴** ![주 메뉴 아이콘](assets/main-menu-shell.png)을 클릭한 다음 **설정**&#x200B;을 클릭합니다.
-1. **시스템** > **환경 설정** > **AI 환경 설정**(으)로 이동합니다.
-1. **AI 활성화**&#x200B;를 켭니다.
+1. (선택 사항) **시스템** > **환경 설정** > **AI 환경 설정**(으)로 이동합니다.
+1. (선택 사항) **AI 활성화**&#x200B;를 켭니다.
+1. (필수) 활성화되지 않은 경우 **AI 베타 옵트인** 설정을 켭니다.
+1. (필수) 활성화되지 않은 경우 **계획 Designer** 설정을 켭니다.
 
    >[!NOTE]
    >
    >Beta에서 Planning Designer을 사용하는 경우에는 AI 계약 동의가 필요하지 않습니다.
-
-1. 활성화되지 않은 경우 **AI 베타 옵트인** 설정을 켭니다.
-1. 활성화되지 않은 경우 **계획 Designer** 설정을 켭니다.
-
-   ![시스템 환경 설정에서 Planning Designer 설정](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
-
-   >[!TIP]
    >
    >**AI 베타 옵트인** 및 **Planning Designer** 옵션이 기본적으로 켜져 있지만 Planning Designer을 사용하려면 Beta 계약에 동의해야 합니다.
+
+   ![시스템 환경 설정에서 Planning Designer 설정](assets/ai-preferences-with-planning-designer-accepted-agreement.png).
 
 1. (조건부 및 필수) Beta 계약에 동의하지 않은 경우 **Beta 계약 검토**&#x200B;를 클릭하고 계약을 읽은 다음 **동의**&#x200B;를 클릭합니다.
 

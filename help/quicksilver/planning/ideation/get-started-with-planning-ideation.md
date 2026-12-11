@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1588'
 ht-degree: 0%
@@ -108,7 +108,9 @@ Workfront Planning 또는 Workfront 메인 메뉴에서만 액세스할 수 있�
 
     >[!IMPORTANT]
     >
-    >현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다. 이러한 조직에서는 AI Assistant를 사용할 수 있지만 Coworker가 없는 Workfront 고객은 Ideation 공간을 사용할 수 없습니다.
+    >현재 의료 서비스, 금융 또는 민감한 데이터가 있는 기타 산업의 조직에서는 CX Enterprise Coworker을 사용할 수 없습니다.
+    >
+    >이러한 조직에서는 AI Assistant를 사용할 수 있지만 Coworker가 없는 Workfront 고객은 Ideation 공간을 사용할 수 없습니다.
 
 * Adobe 패키지: <!--Et wanted the Coworker added to these-->
 
