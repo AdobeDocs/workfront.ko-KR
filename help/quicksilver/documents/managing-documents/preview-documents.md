@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 5%
+source-wordcount: '453'
+ht-degree: 4%
 ---
 # 문서 미리보기
 
@@ -81,6 +81,8 @@ ht-degree: 5%
    * 검토를 위해 문서를 준비하지 않은 경우 새 브라우저 탭에 표시됩니다.
    * 검토를 위해 문서를 준비한 경우 증명 뷰어가 열리고 문서가 표시됩니다.
 
+   새 브라우저 탭에서 검토용으로 준비되지 않은 .pdf 파일을 미리 볼 수 있습니다. 브라우저의 PDF 설정에서 파일을 대신 다운로드할 수 있습니다.
+
    다음 파일 형식은 미리보기 창에 표시할 수 없습니다.
 
    * .mp4
@@ -89,13 +91,15 @@ ht-degree: 5%
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## 새 문서 영역에서 문서 미리보기
 
 조직에서 Adobe 클라우드 스토리지를 사용하는 경우 Workfront의 문서에 액세스할 때 새 문서 영역이 표시됩니다. Adobe 클라우드 저장소에 대한 자세한 내용은 [Adobe 클라우드 저장소 개요](/help/quicksilver/review-and-approve-work/esm-overview.md)를 참조하십시오.
 
-일부 파일 형식은 미리 볼 수 없습니다.
+&lt;!—!—일부 파일 형식은 미리 볼 수 없습니다. — 이 Hub 요청에서 제거를 요청했습니다. 29778450 — 이 을(를) 아래 문으로 대체—> 요청했습니다.
+
+일부 파일 형식은 새 문서 영역의 미리보기 창에 표시할 수 없습니다. 이러한 제한 사항은 [미리 보기]를 사용하여 브라우저 탭에서 문서를 여는 것과 별개입니다.
 
 +++를 확장하여 문서 미리 보기에 지원되지 않는 파일 형식을 봅니다.
 

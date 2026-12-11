@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 1%
@@ -51,9 +51,17 @@ ht-degree: 1%
 
 두 레코드 유형 간의 연결이 아직 없는 경우 계층 구조를 설정할 때 만들 수 있습니다. 계층이 정의되면 작업 공간 내에서 관련 레코드 유형 간에 구조화된 경로를 설정합니다.
 
-계층은 헤더에 표시되는 각 레코드에 대한 이동 경로를 생성합니다. 이렇게 하면 사용자는 워크플로의 모든 단계에서 계층 구조에서 자신의 위치를 알 수 있습니다.
+계층은 헤더에 표시되는 각 레코드에 대해 이동 경로 <!--<span class="preview"> and hierarchy maps </span>-->을(를) 생성합니다. 이렇게 하면 사용자는 워크플로의 모든 단계에서 계층 구조에서 자신의 위치를 알 수 있습니다.
 
 계층 및 이동 경로에 대한 일반적인 정보는 [계층 및 이동 경로 개요](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)를 참조하십시오.
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## 액세스 요구 사항
 
@@ -108,7 +116,7 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 {#step1-to-planning}
 
 1. 작업 영역 카드를 클릭합니다.
-1. 작업 영역 이름 오른쪽에 있는 **기타** 메뉴 ![기타 메뉴](assets/more-menu.png)를 클릭한 다음 **설정**&#x200B;을 클릭합니다.
+1. 작업 영역 이름 오른쪽에 있는 **기타** 메뉴 ![기타 메뉴](assets/more-menu.png)를 클릭한 다음 **설정**을 클릭합니다.
 기본적으로 **계층** 섹션이 열립니다.
 1. **계층** 페이지의 오른쪽 상단 모서리에서 **새 계층**&#x200B;을 클릭합니다.
 1. **개체 추가**&#x200B;를 클릭하고 드롭다운 메뉴에서 개체 유형을 선택합니다. 이 유형이 계층의 첫 번째 객체 유형이 됩니다. <!--logged bug to correct to "Add object type"-->
@@ -117,7 +125,7 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
    Workfront 프로젝트는 계층 구조에서 다른 오브젝트 유형의 상위로 선택할 수 없습니다.
 
-1. **개체 추가**&#x200B;를 클릭하여 계층 구조의 첫 번째 자식 항목인 두 번째 개체 형식을 추가한 다음 드롭다운 메뉴에서 다른 개체 형식을 선택합니다.
+1. **개체 추가**를 클릭하여 계층 구조의 첫 번째 자식 항목인 두 번째 개체 형식을 추가한 다음 드롭다운 메뉴에서 다른 개체 형식을 선택합니다.
 각 추가 객체 유형은 이전 객체 유형의 하위가 됩니다.
 
    ![필드를 선택하지 않은 새 계층 상자](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
@@ -175,6 +183,14 @@ Workfront 액세스 요구 사항에 대한 자세한 내용은 Workfront 설명
 
    * 작업 영역의 **계층** 섹션에 계층 구조가 추가되었습니다.
    * 연결 필드를 채우는 레코드는 레코드의 페이지로 이동할 때 이동 경로에 있는 모든 연결을 표시합니다.
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

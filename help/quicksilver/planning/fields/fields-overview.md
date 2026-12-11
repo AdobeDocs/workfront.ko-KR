@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
+source-wordcount: '542'
 ht-degree: 2%
 ---
 # Workfront Planning 필드 개요
@@ -53,9 +53,30 @@ ht-degree: 2%
   * [필드 설정 편집](/help/quicksilver/planning/fields/edit-fields.md)
   * [필드 삭제](/help/quicksilver/planning/fields/delete-fields.md)
 
+* 필드 이름은 레코드 유형에 대해 고유합니다.
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * 레코드 형식과 연결된 필드는 해당 형식의 모든 레코드와 연결할 수 있습니다. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * 레코드 형식과 연결된 필드는 다른 레코드 형식에 추가할 수 없습니다. <!-- this will change when they open the Field library tab when creating a field-->
+
+* 글로벌 레코드 유형에 추가된 필드는 해당 레코드 유형을 이전에 가져온 보조 작업 영역에 자동으로 추가됩니다.
+
+<div class="preview">
+
+* 레코드 유형의 보조 작업 영역에 추가된 필드는 보조 작업 영역에만 있습니다. 글로벌 레코드 유형의 기본 작업 공간에는 추가되지 않습니다.
+
+</div>
 
 * 다음 방법으로 필드를 수동 또는 자동으로 만들 수 있습니다.
 
@@ -101,7 +122,7 @@ ht-degree: 2%
 
 * Workfront Planning 필드는 Workfront에서 액세스할 수 없습니다.
 
-* Workfront 필드는 레코드 유형을 Workfront 개체 유형과 연결하고 Workfront 개체에서 연결 또는 조회 필드를 추가하는 경우에만 Workfront Planning에서 액세스할 수 있습니다. 자세한 내용은 [레코드 종류 연결](/help/quicksilver/planning/architecture/connect-record-types.md)을 참조하세요.
+* Workfront 개체의 필드는 레코드 형식을 Workfront 개체 형식과 연결하고 Workfront 개체에서 연결 또는 조회 필드를 추가하는 경우에만 Workfront Planning에서 액세스할 수 있습니다. 자세한 내용은 [레코드 종류 연결](/help/quicksilver/planning/architecture/connect-record-types.md)을 참조하세요.
 
 * 작업 공간에 대한 관리 권한이 있고 필드가 속한 레코드 유형이 있는 경우 사용자 또는 다른 사용자가 만든 필드의 설정을 보고 업데이트할 수 있습니다.
 

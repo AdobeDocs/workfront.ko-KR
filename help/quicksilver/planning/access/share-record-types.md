@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 1%
 ---
 
@@ -187,7 +187,20 @@ Old:
 
     예를 들어 작업 영역에 대한 기여 권한이 있는 사용자가 자신의 권한을 특정 레코드 유형으로 [보기]로 변경할 수 있습니다. 그러나 작업 영역에 대한 보기 권한이 있는 경우 레코드 유형에 Contribute 권한을 부여할 수 없습니다.
 
-* 작업 영역의 사용자에 대한 레코드 종류에 대한 액세스 권한을 제거할 수 없습니다. 작업 영역에 대해 적어도 보기 권한이 있는 경우 모든 사용자는 항상 모든 레코드 유형에 대해 적어도 보기 권한을 갖습니다.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* <!--In the Production environment,--> 작업 영역의 사용자에 대한 레코드 종류에 대한 액세스 권한을 제거할 수 없습니다. 작업 영역에 대해 적어도 보기 권한이 있는 경우 모든 사용자는 항상 모든 레코드 유형에 대해 적어도 보기 권한을 갖습니다.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * 다음 엔티티와 내부적으로 레코드 유형을 공유할 수 있습니다.
 
@@ -215,9 +228,13 @@ Old:
 
    **공유** 상자가 열립니다.
 
-   ![&#128279;](assets/permissions-for-record-types-with-inherited-permissions-on.png)에서 상속된 사용 권한을 가진 레코드 형식에 대한 사용 권한
+   ](assets/permissions-for-record-types-with-inherited-permissions-on.png)에서 상속된 사용 권한을 가진 레코드 형식에 대한 ![사용 권한
 
-1. (선택 사항) **액세스 권한이 있는 사용자** 영역에서 **작업 영역의 모든 사용자가 볼 수 있음** 옵션이 기본적으로 선택됩니다.  작업 영역에 대한 보기 이상의 권한이 있는 모든 사용자는 레코드 유형을 볼 수 있습니다.
+   <!--new screen shot above-->
+
+   **작업 영역의 모든 사용자가 볼 수 있음** 옵션이 기본적으로 선택됩니다.  작업 영역에 대한 보기 이상의 권한이 있는 모든 사용자는 레코드 유형을 볼 수 있습니다.
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. (선택 사항) 작업 영역에서 권한을 상속하는 사용자, 팀, 그룹, 회사 또는 작업 역할을 보려면 **상속된 권한** 옵션 아래의 사용자 수를 클릭합니다.
 
@@ -225,7 +242,7 @@ Old:
    >
    >상속된 권한 목록에서 개별 엔티티를 제거할 수 없습니다.
 
-1. (선택 사항 및 조건부) 특정 엔티티와 레코드 유형을 공유하고 작업 공간에 이미 있는 것과 다른 레코드 유형에 대한 액세스 권한을 부여하려면 다음을 수행합니다.
+1. (선택 사항 및 조건부) <!--reword this when "Only invited people..." is added--> 특정 엔터티와 레코드 형식을 공유하고 해당 엔터티가 작업 영역에 이미 가지고 있는 것과 다른 레코드 형식에 액세스할 수 있도록 하려면 다음을 수행하십시오.
 
    1. **상속된 권한** 드롭다운 메뉴에서 **사용 안 함**&#x200B;을(를) 선택합니다.
 
@@ -237,6 +254,8 @@ Old:
    1. (선택 사항) 그룹, 팀, 역할 또는 회사와 공유할 때 엔티티 이름 위로 마우스를 이동하고 오른쪽 화살표를 클릭하여 권한을 받는 사용자 목록을 확장합니다.
 
       ![그룹과 레코드 유형 공유](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. 권한 수준을 선택합니다.
 

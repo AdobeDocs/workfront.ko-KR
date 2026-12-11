@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 0%
 ---
 
@@ -260,7 +260,7 @@ Old:
 
      또는
 
-     섹션을 한 위치 아래로 이동하려면 **아래로 이동**&#x200B;을 클릭합니다.
+     섹션을 한 위치 아래로 이동하려면 **아래로 이동**을 클릭합니다.
      섹션의 모든 필드가 섹션과 함께 이동합니다.
 
    * 섹션을 삭제하려면 **삭제**&#x200B;를 클릭하십시오. 섹션이 삭제되어 복구할 수 없습니다. 이 유형의 레코드에 액세스하는 모든 사용자가 더 이상 삭제된 섹션을 볼 수 없습니다.
@@ -342,7 +342,7 @@ Old:
 
 
 1. 모든 필드를 표시하려면 페이지 보기 드롭다운 메뉴를 확장한 다음 **모든 필드**&#x200B;를 선택합니다.
-1. (선택 사항) **새 세부 정보**&#x200B;를 클릭하여 새 페이지를 추가하고 사용자 지정한 후 다음을 수행합니다.
+1. (선택 사항) **새 세부 정보**&#x200B;를 클릭하여 새 세부 정보 페이지를 추가하고 사용자 지정한 후 다음을 수행합니다.
 
    1. **보기 만들기** 상자에서 새 세부 정보 페이지 보기의 이름을 추가한 다음 **만들기**&#x200B;를 클릭합니다.
    1. 필드의 왼쪽에 있는 **필드 숨기기** 아이콘 ![필드 숨기기 아이콘](assets/hide-field-in-details-page-icon.png)을 클릭하여 필드를 숨깁니다.
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

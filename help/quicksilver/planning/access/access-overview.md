@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning 액세스 개요
@@ -176,13 +176,13 @@ Workfront Planning에 액세스하려면 사용자에게 액세스 수준에 할
 
   >[!IMPORTANT]
   >
-  >계획 라이선스 및 워크플로 라이선스는 함께 작동하여 사용자에게 Workfront에 대한 액세스 권한을 부여합니다.
+  >* 계획 라이선스 및 워크플로 라이선스는 함께 작동하여 사용자에게 Workfront에 대한 액세스 권한을 부여합니다.
   >
-  >사용자에게 워크플로우와 계획 간에 서로 다른 수준의 액세스 권한을 부여할 수 있지만, 워크플로우 라이선스는 계획 라이선스보다 낮을 수 없습니다.
+  >* 사용자에게 Workflow와 Planning 간에 서로 다른 수준의 액세스 권한을 부여할 수 있지만, 귀사에서 Workflow 및 Planning 라이선스를 구입한 경우 Workflow 라이선스는 Planning 라이선스보다 낮을 수 없습니다.
   >
-  >예를 들어 조직에서 Planning 및 Workflow 라이선스를 일치하지 않는 수량으로 구입한 경우 사용자에게 Workflow Standard 라이선스 및 Planning Contributor 라이선스를 제공할 수 있지만 Workflow Contributor 라이선스 및 Planning Standard 라이선스를 제공할 수는 없습니다.
+  >* 예를 들어 조직에서 Planning 및 Workflow 라이선스와 일치하는 수량을 구입한 경우 사용자에게 Workflow Standard 라이선스 및 Planning Contributor 라이선스를 제공할 수 있지만 Workflow Contributor 라이선스 및 Planning Standard 라이선스는 제공할 수 없습니다.
   >
-  >사용자가 Workflow 또는 Planning에 액세스해야 하는 경우 Workflow 라이선스 유형을 비워 둘 수 없습니다.
+  >* 사용자가 Workflow 또는 Planning에 액세스해야 하는 경우 Workflow 라이선스 유형을 비워 둘 수 없습니다.
 
 자세한 내용은 [Adobe Workfront Planning 사용 시 라이선스 유형 개요](/help/quicksilver/planning/access/license-type-overview.md)를 참조하십시오.
 
