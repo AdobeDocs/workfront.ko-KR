@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '14823'
+source-wordcount: '14833'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -1111,6 +1111,11 @@ ht-degree: 2%
     * [AI 공동 작업자](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
     * [AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
     * [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+    * [요청 검토자](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+    * [컨텍스트 요약기](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+    * [프로덕션 전문가](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+    * [버전 비교자](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [메타데이터 관리자](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * 애자일 {#agile}
   * [애자일](agile/agile.md)
   * [보드 개요](agile/boards-overview.md)
