@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
+source-wordcount: '1587'
 ht-degree: 4%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -78,28 +78,15 @@ Workfront Planning에서 다음 객체를 수동으로 공유할 수 있습니�
 
   자세한 내용은 [레코드 공유](/help/quicksilver/planning/access/share-records.md)를 참조하세요.
 
-<!--
-* Fields
+* 필드
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * 사용자, 그룹, 팀, 회사 및 작업 역할과 조직 내의 필드를 공유할 수 있습니다.
+  * 필드에 대한 액세스는 다음 설정을 결합하여 가져옵니다.
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **상속된 사용 권한**: 기본적으로 필드는 다른 사람이 레코드 형식에 대해 가지고 있는 동일한 액세스 권한을 상속합니다. 상속된 권한을 끄고 사용자에게 레코드 유형에 대한 액세스 권한보다 낮은 수준의 필드 액세스 권한을 부여할 수 있습니다.
+    * **레코드 종류에 대한 액세스 권한이 있는 모든 사용자가 볼 수 있음** 또는 **초대된 사용자만 액세스**&#x200B;할 수 있습니다. 작업 영역에 대한 권한이 있는 모든 사람이 필드를 보도록 허용하거나 개별 엔터티에만 권한을 부여할 수 있습니다.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  자세한 내용은 [필드 공유](/help/quicksilver/planning/access/share-fields.md)를 참조하십시오.
 
 * 보기 횟수
 
@@ -204,9 +191,10 @@ The following are the levels of permissions for record types:
 
 * 작업 영역에서 사용자가 가지고 있는 권한보다 레코드 유형에 더 높은 권한을 부여합니다.
 * 작업 영역 관리자에게 레코드 유형에 대한 낮은 권한을 부여합니다.
-* 레코드 유형 권한에서 사용자를 제거하여 레코드 유형 또는 작업 영역에 대한 보기 권한을 제거합니다.
+* 레코드 유형 권한에서 사용자를 제거하여 레코드 유형 또는 작업 영역에 대한 보기 권한을 제거합니다.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-다음과 같은 시나리오가 있습니다.
+다음 시나리오가 있습니다. <!--will this table change with manual permissions to "only invited users"??-->
 
 | Workspace 권한 | 레코드 유형에 대해 자동으로 상속된 권한 | 상속된 권한이 꺼져 있을 때(수동으로 부여됨) 가능한 레코드 유형 권한 |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ The following are the levels of permissions for record types:
 
 >[!NOTE]
 >
->레코드 유형에서 권한을 제거하면 작업 영역에서 해당 권한을 제거하지 않는 한 작업 영역과 모든 레코드 유형에 대한 보기 권한이 계속 유지됩니다.
+>*레코드 유형에서 권한을 제거하면 작업 영역에서 해당 권한을 제거하지 않는 한 작업 영역과 모든 레코드 유형에 대한 보기 권한이 계속 유지됩니다.
 
 ### 레코드에 대한 권한
 

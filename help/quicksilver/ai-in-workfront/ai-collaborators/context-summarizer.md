@@ -6,9 +6,9 @@ description: 사전 빌드된 AI 공동 작업자인 컨텍스트 요약 작성�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 4%
 ---
 # 컨텍스트 요약기
@@ -52,6 +52,7 @@ ht-degree: 4%
 
   지침은 [레코드 연결](/help/quicksilver/planning/records/connect-records.md)을 참조하세요.
 * 컨텍스트 요약 작성기에서 레코드에 대한 변경 사항으로 해당 오브젝트를 업데이트하려면 먼저 Workfront 오브젝트가 Workfront Planning 레코드에 연결되어 있어야 합니다.
+* 조직에 Adobe CX Coworker이 활성화되어 있어야 합니다. 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 * 컨텍스트 요약 작성기에서 사용하는 작업을 수행하려면 CX Enterprise Coworker 크레딧이 충분해야 합니다.
 
 ## 컨텍스트 요약 작성기 활성화

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * 프로덕션 환경에서는 새로 추가된 필드가 추가되고 모든 테이블 보기에서 볼 수 있습니다.
 
   <span class="preview">미리 보기 환경에서 새로 추가된 필드가 포함된 모든 테이블 보기에서 숨겨진 필드로 추가됩니다. 새 필드를 추가하는 데 사용하는 보기에 새 필드가 표시됩니다. </span>
+* 레코드 필드에 대한 전체 고려 사항 목록을 보려면 [Workfront Planning 필드 개요](/help/quicksilver/planning/fields/fields-overview.md)를 참조하십시오.
 
 ## 레코드 유형을 연결하여 필드 만들기
 
@@ -310,6 +311,10 @@ Workfront에서 필드를 가져오면 Workfront Planning 레코드 유형에 �
     -->
 
    >[!IMPORTANT]
+   >
+   >* 필드 이름은 레코드 유형별로 고유해야 합니다.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* 필드를 저장한 후에는 필드의 필드 유형을 변경할 수 없습니다.
    >

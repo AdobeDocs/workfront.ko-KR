@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # 계층 구조 및 이동 경로 개요
@@ -55,6 +55,7 @@ ht-degree: 0%
 
 * 하나의 작업 영역에 대해 최대 5개의 계층을 생성할 수 있습니다.
 * 하나의 계층에서 최대 4개의 레코드 및 개체 유형을 연결할 수 있습니다.
+* 레코드 유형 간의 연결은 해당 유형의 레코드 간의 연결로 더 많이 전달됩니다. 이동 경로 <!--<span class="preview">or the hierarchy map tab</span>-->에서 레코드 연결을 볼 수 있습니다.
 * 작업 영역 계층 구조에서 다음 객체 유형만 연결할 수 있습니다.
   * 계층을 작성하는 작업 영역에 속하는 레코드 유형입니다.
   * Workfront 프로젝트. Workfront 프로젝트는 다른 레코드 유형의 상위 항목으로 추가할 수 없습니다. 항상 계층의 마지막 객체 유형입니다.
@@ -106,6 +107,15 @@ ht-degree: 0%
 예를 들어 계층을 만들고 전술, 활동 순으로 캠페인을 연결하는 경우 계층에 연결된 유형의 레코드로 이동하면 레코드가 배치된 위치를 계층 구조에서 볼 수 있습니다. 레코드가 여러 작업 공간에 표시되는 경우 이동 경로의 작업 공간 이름부터 시작하여 각 작업 공간의 경로를 볼 수 있습니다.
 
 ![이동 경로](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 다음 사항을 고려하십시오.
 
