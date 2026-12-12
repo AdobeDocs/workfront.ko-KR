@@ -70,7 +70,7 @@ Priority를 사용하면 다음과 같은 이점을 누릴 수 있습니다
 
 자세한 내용은 [우선 순위 시작](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)을 참조하세요.
 
-[이 기능에 대한 비디오 데모 보기](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[이 기능에 대한 비디오 데모 보기](https://video.tv.adobe.com/v/3510320?captions=kor){target=_blank}
 
 ## 24.10으로 기존 홈 환경 사용 중단
 
