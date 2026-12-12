@@ -39,12 +39,12 @@ ht-degree: 0%
 [!DNL Adobe Workfront]은(는) 프로덕션 환경에 대한 주요 업데이트를 정기적으로 릴리스합니다. [!DNL Workfront] 관리자는 조직에서 [!DNL Workfront] 제품의 각 새 버전으로 원활하게 전환할 수 있도록 할 수 있습니다.
 
 <!--
-[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3413544){target=_blank}
+[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3451255?captions=kor){target=_blank}
 -->
 
 [!DNL Adobe Workfront] 릴리스를 준비하는 방법에 대해 알아보려면 아래 비디오를 시청하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3413544/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451255/?captions=kor&quality=12)
 
 ## [!DNL Workfront] 릴리스 프로세스 이해
 
