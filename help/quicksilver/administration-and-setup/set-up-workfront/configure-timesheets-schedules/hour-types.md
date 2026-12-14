@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 3%
 ---
 # 시간 유형 관리
@@ -175,7 +175,7 @@ Workfront에는 기본 제공 시간 유형이 포함되어 있습니다. 이러
 
 1. 왼쪽 패널에서 **타임시트 및 시간**&#x200B;을 클릭한 다음 **시간 유형**&#x200B;을 클릭합니다.
 
-1. 시간 유형 이름을 클릭하거나 시간 유형을 선택한 다음 목록 맨 위에 있는 **편집** 아이콘 ![편집 아이콘](assets/edit-icon.png)을 클릭합니다.
+1. 시간 유형 이름을 클릭하거나 시간 유형을 선택한 다음 **편집**&#x200B;을 클릭합니다.
 1. **시간 유형 편집** 대화 상자에서 다음 정보를 지정하십시오.
 
    <table style="table-layout:auto"> 
@@ -231,11 +231,11 @@ Workfront에는 기본 제공 시간 유형이 포함되어 있습니다. 이러
 
 1. 비활성화할 시간 유형을 선택합니다. 여러 시간 유형을 선택할 수 있습니다.
 
-1. **자세히**&#x200B;를 클릭한 다음 **비활성화**&#x200B;를 클릭합니다.
+1. **비활성화**&#x200B;를 클릭합니다.
 
-   ![시간 유형 링크 활성화 및 비활성화](assets/activate-and-deactivate-hour-type-links.png)
+   ![시간 유형 비활성화](assets/activate-and-deactivate-hour-type-links.png)
 
    시간 유형이 비활성화되어 사용자가 시간을 기록할 때 더 이상 시간 유형을 찾을 수 없습니다.
 
-1. (선택 사항) 시간 유형을 다시 활성화하려면 **시간 유형** 목록에서 선택한 다음 **자세히** > **활성화**&#x200B;를 클릭합니다.
+1. (선택 사항) 시간 유형을 다시 활성화하려면 **시간 유형** 목록에서 선택한 다음 **활성화**&#x200B;를 클릭합니다.
 
