@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # 향상된 목록 사용
@@ -99,6 +99,7 @@ ht-degree: 1%
 | 게시판 관리자 보기 | 게시판 > 관리자 보기 |
 | Adobe 클라우드 스토리지에 대한 문서 | 프로젝트, 작업, 문제, 포트폴리오, 프로그램, 템플릿, 템플릿 작업 > 문서 |
 | 시나리오 계획 목록 <!--and initiatives--> | 메인 메뉴 > 시나리오 |
+| 타임시트 프로필 및 시간 유형 목록 | <ul><li>설정 > 타임시트 및 시간 > 타임시트 프로필</li><li>설정 > 타임시트 및 시간 > 시간 유형</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
