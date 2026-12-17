@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 0%
 ---
 
@@ -80,10 +80,27 @@ Workfront Planning에서 사용자를 할당할 수 있는 액세스 수준에�
 
 독립 실행형 제품으로 Workfront Planning에서 액세스 수준을 사용할 때 다음 사항을 고려하십시오.
 
+<!--* In the Production environment: modify indent here*******-->
+
 * Workfront Planning에서는 액세스 수준을 생성하거나 수정할 수 없습니다. 사전 구성되어 있습니다.
 
-* Adobe Admin Console에 사용자를 Workfront 제품의 관리자로 추가하면 해당 사용자는 Workfront Planning의 이 액세스 수준에 자동으로 할당되고 Planning에서 해당 액세스 수준을 편집할 수 없습니다.
-* Admin Console에 사용자를 추가한 후 Planning의 사용자만 Planning Standard 액세스 레벨을 할당할 수 있습니다. 이 액세스 수준은 사용자에게 수동으로 할당할 수 있는 유일한 액세스 수준입니다.
+* Adobe Admin Console에 사용자를 추가하면 해당 사용자는 Workfront Planning에서 이 액세스 수준에 자동으로 할당되고 해당 액세스 수준은 Planning에서 편집할 수 없습니다. Adobe Admin Console에 사용자를 관리자로 추가하면 해당 사용자는 Planning에서 시스템 관리자로 자동으로 할당됩니다.
+* Planning의 사용자에게 Planning Standard 액세스 수준을 할당하려면 Admin Console에 추가한 후에만 해당 액세스 수준을 할당할 수 있습니다. 이 액세스 수준은 사용자에게 수동으로 할당할 수 있는 유일한 액세스 수준입니다.
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## Workfront Planning에서 사용자를 독립 실행형 제품으로 관리
 

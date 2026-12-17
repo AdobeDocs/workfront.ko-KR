@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '1037'
+source-wordcount: '1049'
 ht-degree: 2%
 ---
 <!--
@@ -35,6 +35,13 @@ recommendations: noDisplay, noCatalog
 >
 >Adobe Workfront Workflow 패키지와 함께 구입한 경우 Workfront Planning에 대한 자세한 내용은 [Adobe Workfront Planning 시작](/help/quicksilver/planning/general/planning-overview.md)을 참조하십시오.
 
+<!--
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
+
+
 이 문서에서는 Adobe Workfront Planning을 독립형 제품으로 사용하기 위한 라이센스, 액세스 수준 및 사용자 기능에 대해 설명합니다.
 
 ## Workfront Planning 패키지
@@ -48,7 +55,7 @@ recommendations: noDisplay, noCatalog
 다음 표에서는 각 패키지에 포함된 내용을 설명합니다.
 
 | 계획 기능 | 선택 | Prime | Ultimate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 계획, 오케스트레이션, 캠페인 관리 | ✓ | ✓ | ✓ |
 | 무제한 작업 영역 | ✓ | ✓ | ✓ |
 | 작업 영역별 레코드 | 25,000 | 500,000 | 1,000,000 |
@@ -99,22 +106,22 @@ this is not available for Planning STA:
 다음 표는 독립형 제품으로 구입할 경우 Workfront Planning의 각 Planning 라이선스 유형과 그 기능을 보여 줍니다.
 
 | 기능/라이선스 유형 | 계획 수립 관리자 | 계획 수립 표준 |
-|---|---|---|
+| --- | --- | --- |
 | 액세스 수준 설명 | 전체 시스템 액세스 | 작업 공간 및 컨텐츠 관리 가능 |
 | 메인 메뉴의 계획 영역 | ✔ | ✔ |
 | 메인 메뉴의 사용자 영역 | ✔ | 보기 전용 |
 | 메인 메뉴의 요청 영역 | ✔ | ✔ |
-| 메인 메뉴의 설정 영역 | ✔ |   |
+| 메인 메뉴의 설정 영역 | ✔ | |
 | 작업 공간 및 해당 콘텐츠 관리 | ✔ | ✔ |
 | 팀과 계획 데이터 공유 | ✔ | ✔ |
 | 요청 제출 | ✔ | ✔ |
-| 사용자 만들기 또는 편집 | ✔ |   |
+| 사용자 만들기 또는 편집 | ✔ | |
 | 사용자 목록 보기 | ✔ | 보기 전용 |
-| 설정 > 팀 | ✔ |   |
-| 설정 > 다음으로 로그인 | ✔ |   |
-| 설정 > 사용자 정의 영역 | ✔ |   |
-| 설정 > 시스템 > 고객 정보 | ✔ |   |
-| 설정 > 시스템 > 환경 설정 | ✔ |   |
+| 설정 > 팀 | ✔ | |
+| 설정 > 다음으로 로그인 | ✔ | |
+| 설정 > 사용자 정의 영역 | ✔ | |
+| 설정 > 시스템 > 고객 정보 | ✔ | |
+| 설정 > 시스템 > 환경 설정 | ✔ | |
 
 사용자 액세스 수준 할당에 대한 자세한 내용은 [독립 실행형 제품으로 Adobe Workfront Planning에서 사용자 관리](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)를 참조하십시오.
 
@@ -182,7 +189,11 @@ Planning Standard 액세스 수준이 있는 사용자는 다음 기능을 사�
 
 ## Planning에 대한 액세스 레벨을 독립형 제품으로 구성
 
-액세스 수준은 Planning을 독립 실행형 제품으로 구입할 때 기본적으로 제공되며 Planning 사용자를 위해 구성할 수 없습니다.
+<!--In the Production environment,--> 액세스 수준은 Planning을 독립 실행형 제품으로 구입할 때 기본적으로 제공되며 Planning 사용자를 위해 구성할 수 없습니다.
+
+<!--
+<span class="preview">In the Preview environment, you can configure custom access levels for users which you can assign.</span>
+-->
 
 Planning 관리자로서 사용자에게 액세스 레벨을 지정하려면 다음을 수행합니다.
 
@@ -191,9 +202,9 @@ Planning 관리자로서 사용자에게 액세스 레벨을 지정하려면 다
   다음과 같은 시나리오가 있습니다.
 
   * 관리자로 Adobe 콘솔에 추가된 사용자에게는 Workfront Planning에서 Planning 관리자 액세스 수준이 부여됩니다.
-  * 사용자로 Adobe 콘솔에 추가된 사용자에게는 Workfront Planning에서 Planning Standard 액세스 수준을 할당할 수 있습니다. 이는 Workfront Planning에서 독립형 제품으로 새 사용자에게 할당하는 데 사용할 수 있는 유일한 액세스 권한입니다.
+  * 사용자로 Adobe 콘솔에 추가된 사용자는 Workfront Planning의 액세스 수준에 할당된 Planning Standard 라이선스를 가질 수 있습니다. 이 라이선스는 Workfront Planning에서 독립 실행형 제품으로 새 사용자에게 할당할 수 있는 유일한 라이선스입니다.
 
-자세한 내용은 [사용자 관리](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)를 참조하십시오.
+자세한 내용은 [독립 실행형 제품으로 Adobe Workfront Planning에서 사용자 관리](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)를 참조하십시오.
 
 ## 독립 실행형 제품으로 Workfront Planning에 권한 부여
 
