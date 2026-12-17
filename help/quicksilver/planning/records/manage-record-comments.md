@@ -28,18 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
+source-wordcount: '1080'
 ht-degree: 0%
 ---
 # 레코드 주석 관리
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다. 미리보기에 릴리스된 후 빠른 릴리스를 활성화한 고객을 위해 프로덕션 환경에서도 매월 동일한 기능을 사용할 수 있습니다. </span>
+
+<span class="preview">빠른 릴리스에 대한 자세한 내용은 [조직의 빠른 릴리스 사용 또는 사용 안 함](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)을 참조하세요. </span>
+
 
 {{planning-important-intro}}
 
@@ -238,15 +238,18 @@ Old:
 
    ![테이블 보기의 새 주석 아이콘](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview">(선택 사항) 댓글을 정리하려면 댓글 오른쪽에 있는 **자세히** 아이콘 ![추가 메뉴 아이콘](assets/more-menu.png)을 클릭한 후 다음 중 하나를 클릭합니다.</span>
+
+   * <span class="preview">**고정**: 고정된 스레드가 댓글 영역의 맨 위에 표시됩니다. 스레드의 원래 주석만 고정할 수 있습니다.</span>
+   * <span class="preview">**해결**: 해결된 댓글은 댓글 영역에서 숨겨집니다. 해결됨으로 표시된 댓글을 편집, 삭제, 좋아요, 고정할 수 없습니다.</span>
+   * <span class="preview">**확인 안 함**: 이전에 댓글을 해결한 경우에만 사용할 수 있습니다.</span>
+   * <span class="preview">**스레드 고정 해제**: 이전에 스레드를 고정한 경우에만 사용할 수 있습니다.</span>
+
+1. <span class="preview">(선택 사항 및 조건부) 댓글을 해결됨으로 표시했지만 더 많은 상호 작용이 필요하다고 판단되는 경우 **댓글** 영역의 오른쪽 상단에 있는 **필터** 아이콘을 클릭하고 **해결된 댓글 숨기기** 설정을 선택 취소합니다.</span>
+
+   <span class="preview">자세한 내용은 [작업 업데이트](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>를 참조하세요.
+
 
 1. (선택 사항) 댓글의 오른쪽 상단에 있는 **자세히** 아이콘 ![추가 메뉴](assets/more-menu.png)를 클릭한 다음 **삭제**&#x200B;를 클릭하여 댓글을 삭제합니다.
 1. (선택 사항) **댓글 숨기기** 아이콘 ![댓글 숨기기 아이콘](assets/hide-comments-icon.png)을 클릭하여 오른쪽 패널을 닫습니다.
