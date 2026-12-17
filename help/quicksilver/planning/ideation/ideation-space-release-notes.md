@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 이 문서에서는 **관념화 공간 Beta** 기간 동안 Workfront Planning의 관념화 공간에 대해 릴리스되는 기능에 대해 설명합니다. Beta for Ideation 열기 공간은 2026년 11월 12일부터 2027년 2월 1일 사이에 실행될 예정입니다.
 
 Adobe Workfront Planning 릴리스의 경우 [Adobe Workfront Planning 릴리스 활동: 문서 색인](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)을 참조하십시오.
+
+## 재설계된 관념화 공간 홈 페이지
+
+>[!NOTE]
+>
+>Ideation space 베타 고객을 위한 미리보기 및 프로덕션 환경에서 사용 가능: 2026년 12월 16일
+
+관념화 공간 홈 페이지에 새 레이아웃이 있습니다. 다음 업데이트가 포함됩니다.
+
+* 캔버스를 만들 때 관념화 공간 사용 방법에 대한 짧은 시범이 있는 비디오가 재생됩니다.
+* 이제 &quot;새 캔버스 만들기&quot; 타일이 최근 캔버스 왼쪽에 표시되고 가운데 맞춤인 &quot;새 캔버스 시작&quot; 단추가 바뀝니다.
+* 이제 페이지 제목과 설명이 왼쪽 정렬됩니다.
+* 또한 모든 캔버스 목록에는 항목 수가 표시되며 필터 옵션이 추가됩니다. 새로운 연결 및 공유 열이 있으므로 어떤 캔버스가 레코드에 연결되어 있고 누구와 공유되는지 확인할 수 있습니다.
+* 크기 열이 모든 캔버스 목록에서 제거되었습니다.
+
+자세한 내용은 [Ideation 공간에 브리프 만들기](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)를 참조하십시오.
+
 
 ## Adobe Workfront Planning의 관념화 공간에 대한 새 홈 영역
 
