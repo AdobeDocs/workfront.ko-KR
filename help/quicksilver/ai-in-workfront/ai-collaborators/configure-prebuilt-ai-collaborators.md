@@ -6,9 +6,9 @@ description: Adobe Workfront 관리자는 요청 검토자와 같은 Adobe에서
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 3%
 ---
 # 사전 빌드된 AI 공동 작업자 구성
@@ -70,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-**Collaborator 추가** 페이지에서 미리 빌드된 AI Collaborator를 설정합니다. **Adobe 기본 공동 작업자**&#x200B;에서 구성할 공동 작업자(예: **검토자 요청** 또는 **CX Coworker**)를 클릭합니다. 일부 사전 빌드된 공동 작업자는 **사용할 준비가 됨** 아래에 나열되며, 여기서 토글을 사용하여 이를 켭니다.
+**Collaborator 추가** 페이지에서 미리 빌드된 AI Collaborator를 설정합니다. **Adobe 기본 공동 작업자**&#x200B;에서 구성할 공동 작업자(예: **검토자 요청** 또는 **CX Enterprise Coworker**)를 클릭합니다. 일부 사전 빌드된 공동 작업자는 **사용할 준비가 됨** 아래에 나열되며, 여기서 토글을 사용하여 이를 켭니다.
 
 세부 정보 및 트리거 영역의 단계는 [미리 보기 환경에서 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)을 참조하십시오.
 
@@ -82,13 +82,13 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Adobe Agent Orchestrator에서 제공하는 CX Enterprise Coworker 에이전트입니다.
+Adobe CX Enterprise Coworker을 사용하여 작업 요청을 이행합니다.
 
 자세한 내용은 [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)를 참조하십시오.
 
 ### 요청 검토자 {#request-reviewer}
 
-요청 검토자는 요청의 세부 정보, 사용자 정의 양식 및 첨부 파일에서 누락되거나 명확하지 않거나 일관되지 않은 정보를 확인합니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
+요청 검토자는 요청의 세부 정보, 사용자 정의 양식 및 첨부 파일에서 누락되거나 일관되지 않은 정보를 확인합니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
 
 자세한 내용은 [검토자 요청](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)을 참조하세요.
 
@@ -113,7 +113,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 컨텍스트 요약기 {#context-summarizer}
 
-컨텍스트 요약 작성기는 캠페인을 요약하고 이 요약을 연결된 프로젝트에 대한 업데이트로 게시합니다. 간략한 정보가 계속 다운스트림으로 흘러가게 하여 컨텍스트가 분산되지 않도록 합니다. 캠페인 관리자와 프로젝트 관리자는 보고서를 작성하지 않고도 프로젝트 팀을 최신 상태로 유지할 수 있습니다.
+컨텍스트 요약 작성기는 Workfront Planning 레코드에 대한 변경 사항을 요약하고 해당 레코드의 연결된 프로젝트에 요약을 게시합니다. 간략한 정보가 계속 다운스트림으로 흘러가게 하여 컨텍스트가 분산되지 않도록 합니다. 이를 통해 기록 관리자와 프로젝트 관리자는 보고서를 작성하지 않고도 프로젝트 팀을 최신 상태로 유지할 수 있습니다.
 
 요구 사항: Workfront 프로젝트 및 Workfront Planning 프로젝트는 Planning 레코드에 연결되어 있어야 합니다. 컨텍스트 요약 작성기가 실행되도록 트리거되어야 합니다.
 
@@ -121,15 +121,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 프로덕션 전문가 {#production-specialist}
 
-프로덕션 전문가는 필요한 모든 크기의 이미지를 생성하므로 디자이너는 수동으로 크기를 조정할 필요가 없습니다. 작업 목록 크기에 맞게 크기가 조정된 버전을 만듭니다.
+프로덕션 전문가는 필요한 모든 크기의 이미지를 생성하므로 디자이너는 수동으로 크기를 조정할 필요가 없습니다. 업로드된 이미지의 크기를 작업 설명의 사양에 맞게 조정합니다.
 
 요구 사항: 사용자는 작업 또는 문제에 프로덕션 전문가를 할당해야 합니다.
 
 자세한 내용은 [프로덕션 전문가](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)를 참조하십시오.
 
-### 버전 비교자 {#version-comparer}
+### 버전 비교 도구 {#version-comparer}
 
-버전 비교자는 문서의 두 버전을 비교하여 프로젝트 팀이 손으로 차이점을 찾는 대신 콘텐츠를 더 빠르게 이동할 수 있습니다. 변경 사항에 대한 간단한 요약과 함께 표시됩니다.
+버전 비교자는 문서의 두 버전을 비교하여 프로젝트 팀이 손으로 차이점을 찾는 대신 콘텐츠를 더 빠르게 이동할 수 있습니다. 최신 문서 버전을 이전 버전과 비교하고 변경 사항에 대한 요약과 설명을 비교합니다.
 
 요구 사항: 문서에 버전이 두 개 이상 있어야 합니다.
 
@@ -137,7 +137,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 메타데이터 관리자 {#metadata-manager}
 
-메타데이터 관리자는 마케팅 팀이 작업이 진행되는 동안 나중에 프로세스가 진행되는 대신 문서를 찾고, 태그를 지정하고, 레이블을 지정할 수 있도록 지원합니다. 검색 가능한 이미지 메타데이터를 제안하고 적용하기 전에 질문합니다.
+메타데이터 관리자는 마케팅 팀이 작업이 진행되는 동안 나중에 프로세스가 진행되는 대신 문서를 찾고, 태그를 지정하고, 레이블을 지정할 수 있도록 지원합니다. 검색 가능한 이미지 메타데이터를 제안한 다음 사용자 승인 후 적용합니다.
 
 요구 사항: 메타데이터 관리자는 문서를 업로드할 때 사용할 수 있습니다. 사용자는 도구 모음에서 트리거해야 합니다.
 

@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 메타데이터 관리자
-description: 사전 구축된 AI 공동 작업자인 메타데이터 관리자가 어떻게 이미지에 대한 검색 가능한 메타데이터를 제안하고, 이를 적용하기 전에 질문하는지 알아봅니다.
+description: 사전 제작된 AI 공동 작업자인 메타데이터 관리자가 검색 가능한 이미지 메타데이터를 제안한 다음 사용자 승인 후 적용하는 방법에 대해 알아봅니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 4%
 ---
 # 메타데이터 관리자
 
 <div class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
-메타데이터 관리자는 마케팅 팀이 작업이 진행되는 동안 나중에 프로세스가 진행되는 대신 문서를 찾고, 태그를 지정하고, 레이블을 지정할 수 있도록 지원하는 미리 빌드된 AI 공동 작업자입니다. 검색 가능한 이미지 메타데이터를 제안하고 적용하기 전에 질문합니다.
+메타데이터 관리자는 마케팅 팀이 작업이 진행되는 동안 나중에 프로세스가 진행되는 대신 문서를 찾고, 태그를 지정하고, 레이블을 지정할 수 있도록 지원하는 미리 빌드된 AI 공동 작업자입니다. 검색 가능한 이미지 메타데이터를 제안한 다음 사용자 승인 후 적용합니다.
 
 사전 빌드된 AI 공동 작업자에 대한 자세한 내용은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
 

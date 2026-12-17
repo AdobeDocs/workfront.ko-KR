@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 1%
 ---
 
@@ -240,7 +240,7 @@ ht-degree: 1%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">미리 빌드된 AI Collaborator 요청 검토자 구성</a></p>
                 <p>[!BADGE 동시 릴리스]{type=Neutral}</p>
-                <p>이제 관리자는 사전 빌드된 AI 공동 작업자인 요청 검토자를 정보 누락, 불명확성 또는 불일치 여부를 확인하는 작업 에이전트로 구성할 수 있습니다.</p>
+                <p>이제 관리자는 사전 빌드된 AI 공동 작업자인 요청 검토자를 정보 누락 또는 불일치 문제를 확인하는 작업 에이전트로 구성할 수 있습니다.</p>
             </td>
             <td><p>2026년 11월 12일</p></td>
             <td><p>2026년 11월 12일</p></td>
@@ -260,7 +260,7 @@ ht-degree: 1%
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">작업 에이전트: Adobe 기본 지원</a></p>
                 <p>[!BADGE 동시 릴리스]{type=Neutral}</p>
-                <p>이제 외부 플랫폼을 구성하거나 외부 자격 증명을 입력하지 않고도 CX Enterprise Coworker 공동 작업자, Adobe Agent Orchestrator에서 제공하는 CX Enterprise Coworker 에이전트를 사용하는 작업 에이전트를 만들 수 있습니다.</p>
+                <p>이제 외부 플랫폼을 구성하거나 외부 자격 증명을 입력하지 않고도 CX Enterprise Coworker 공동 작업자를 사용하여 작업 요청을 이행하는 Adobe CX Enterprise Coworker 공동 작업자를 사용하는 작업 에이전트를 만들 수 있습니다.</p>
             </td>
             <td><p>2026년 11월 12일</p></td>
             <td><p>2026년 11월 12일</p></td>
