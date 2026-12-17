@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 5%
 ---
 # 승인 템플릿 관리
@@ -79,7 +79,7 @@ ht-degree: 5%
 
 ## 템플릿 공유
 
-기본적으로 템플릿은 작성자만 볼 수 있습니다. 특정 사용자 또는 조직의 모든 사람과 공유할 수 있으므로 승인을 요청할 때 보고 사용할 수 있습니다.
+기본적으로 템플릿은 작성자만 볼 수 있습니다. 특정 사용자 또는 조직의 모든 사용자와 공유할 수 있으므로 승인 요청 시 이를 보고 편집하고 사용할 수 있습니다.
 
 템플릿을 공유하려면 다음 작업을 수행하십시오.
 
@@ -95,7 +95,7 @@ ht-degree: 5%
    </tr>
    <tr>
    <td><strong>초대된 사용자만 액세스 가능</strong></td>
-   <td>귀하와 귀하가 추가한 사용자만 템플릿을 보고 사용할 수 있습니다. 새 템플릿의 기본값입니다.</td>
+   <td>귀하와 귀하가 추가한 사용자만 템플릿을 보고 편집하고 사용할 수 있습니다. 새 템플릿의 기본값입니다.</td>
    </tr>
    </table>
 
