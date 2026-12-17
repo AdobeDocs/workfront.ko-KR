@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 1%
 ---
 # 프로젝트 편집
@@ -205,7 +205,7 @@ Old:
 
    또는
 
-   프로젝트 목록에서 하나 이상의 프로젝트를 선택한 다음 목록 맨 위에 있는 **편집** 아이콘 ![편집 아이콘](assets/edit-icon.png)을 클릭합니다.
+   프로젝트 목록에서 하나 이상의 프로젝트를 선택한 다음 **편집** ![편집 아이콘](assets/edit-icon.png)을 클릭합니다.
 
    일괄 프로젝트 편집에 대한 자세한 내용은 이 문서의 [일괄 프로젝트 편집](#edit-projects-in-bulk) 섹션을 참조하십시오.
 

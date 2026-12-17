@@ -4,9 +4,9 @@ description: 2027년 1분기 관리자 개선 사항
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1127'
+source-wordcount: '1179'
 ht-degree: 0%
 ---
 
@@ -129,6 +129,19 @@ For more information, see [Share a company](/help/quicksilver/workfront-basics/g
 이제 관리자는 계산된 필드에서 참조할 수 있는 전역적으로 정의된 재사용 가능한 표현식과 같은 공식 상수를 생성할 수 있습니다. **설정** > **사용자 지정 Forms** > **수식 상수**&#x200B;에서 식을 한 번 정의한 다음 계산 논리를 복제하지 않고 여러 사용자 지정 양식의 계산된 필드에서 {CONST:constantName} 구문을 사용하여 식을 참조합니다. 수식 상수는 다른 수식 상수를 참조할 수도 있습니다.
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## 타임시트 프로필 및 시간 유형 목록에 대한 인터페이스 업데이트
+
+>[!NOTE]
+>
+>미리 보기: 2026년 11월 19일
+>프로덕션 빠른 릴리스: 2026년 11월 19일
+>모두를 위한 프로덕션: 2026년 11월 19일
+>[!BADGE 일정 해제]{type=Neutral}
+
+설정 섹션에서 타임시트 프로필 및 시간 유형 목록의 모양과 느낌을 업데이트하고 고급 목록으로 전환했습니다.
+
+자세한 내용은 [향상된 목록 사용](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)을 참조하세요.
 
 ## Workfront Planning에서 사용 가능한 환경 프로모션
 

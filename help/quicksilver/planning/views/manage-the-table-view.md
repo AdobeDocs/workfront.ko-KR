@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # 표 보기 관리
@@ -362,7 +362,7 @@ Old:
      * 마지막 수정자
      * 레코드 ID
    * 공식 필드와 조회 필드에는 해당 필드 형식에 해당하는 집계자가 있습니다.
-   * <span class="preview"> 열 맨 아래에 집계를 적용하면 집계가 전체 열 값(표 맨 아래)에 적용되고, 그룹화가 적용된 경우 각 그룹화의 맨 아래에 적용됩니다. </span>
+   * <span class="preview"> 열 맨 아래에 집계를 적용하면 집계가 전체 열 값(표 맨 아래)에 적용되며 그룹화가 적용된 경우 그룹화와 같은 줄에 적용됩니다. </span>
    * 열 수준 <span class="preview"> 또는 그룹 수준 </span> 집계기는 화면에 로드된 모든 레코드를 계산할 때 결과를 표시하며 사용 가능한 모든 레코드는 계산하지 않습니다.
 
 
