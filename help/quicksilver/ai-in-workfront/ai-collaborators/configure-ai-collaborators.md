@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -55,7 +55,7 @@ AI 공동 작업자가 사용한 라이선스는 청구되지 않습니다. 조�
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request reviewer, CX Enterprise Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -65,8 +65,8 @@ becky check me: Added the next section to describe the new Add Collaborator page
 
 미리 보기 환경에서 **공동 작업자 추가** 페이지는 공동 작업자 유형(검토자, 작업 에이전트 또는 프로젝트 코디네이터)과 프로덕션 환경에서 사용되는 **계속**&#x200B;의 선택을 대체합니다. 이 페이지에서는 옵션을 다음 영역으로 구성합니다.
 
-* **사용자 지정 공동 작업자**: 다른 플랫폼에서 에이전트를 연결하거나(**타사 에이전트를 연결하거나**) Adobe 에이전트 빌더에서 빌드한 에이전트를 연결하거나(**사용자 지정 에이전트를 연결하십시오**).
-* **Adobe 기본 공동 작업자**: Adobe에서 제공하는 공동 작업자 중 하나를 선택하십시오. **검토 에이전트**, **프로젝트 코디네이터**, **검토자 요청** 또는 **CX Coworker**. 각 카드는 검토, 프로젝트 또는 작업/문제와 같이 공동 작업자가 수행하는 작업 유형을 표시합니다.
+* **사용자 지정 공동 작업자**: 일반 플랫폼에서 에이전트를 연결합니다(**타사 에이전트를 연결합니다**). 또는 Adobe 에이전트 빌더에서 에이전트를 연결합니다(**사용자 지정 에이전트를 연결합니다**).
+* **Adobe 기본 공동 작업자**: Adobe에서 제공하는 공동 작업자 중 하나를 선택하십시오. **검토 에이전트**, **프로젝트 코디네이터**, **검토자 요청** 또는 **CX Enterprise Coworker**. 각 카드는 검토, 프로젝트 또는 작업/문제와 같이 공동 작업자가 수행하는 작업 유형을 표시합니다.
 * **사용할 준비가 되었습니다**: 전환으로 메타데이터 관리자, 프로덕션 전문가, 버전 비교자 또는 컨텍스트 요약 작성기와 같은 미리 빌드된 공동 작업자를 켭니다.
 
 사전 빌드된 공동 작업자에 대한 설명은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
@@ -224,7 +224,7 @@ Workfront 브랜드 또는 Adobe Brand Intelligence을 사용하도록 AI 검토
 
    * Copilot Studio, Claude, OpenAI, IBM 또는 Writer와 같은 플랫폼에서 에이전트를 연결하려면 **사용자 지정 공동 작업자**&#x200B;에서 **타사 에이전트 연결**&#x200B;을 클릭합니다.
    * Adobe 에이전트 빌더에서 빌드한 에이전트에 연결하려면 **사용자 지정 공동 작업자**&#x200B;에서 **사용자 지정 에이전트 연결**&#x200B;을 클릭합니다.
-   * Adobe에서 제공하는 공동 작업자를 사용하려면 **Adobe 기본 공동 작업자**&#x200B;에서 **CX Coworker** 또는 **검토자 요청**&#x200B;을 클릭하십시오.
+   * Adobe에서 제공하는 공동 작업자를 사용하려면 **Adobe 기본 공동 작업자**&#x200B;에서 **CX Enterprise Coworker** 또는 **검토자 요청**&#x200B;을 클릭하십시오.
 
 1. AI 공동 작업자 이름 필드에 공동 작업자의 이름을 입력합니다. 작업에서 사용 가능한 할당자 목록에 표시되는 이름입니다.
 1. AI Collaborator 설명 필드에 Collaborator의 목적이나 수행하는 작업에 대한 설명을 입력합니다.

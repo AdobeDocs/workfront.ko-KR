@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 프로덕션 전문가
-description: 사전 빌드된 AI 공동 작업자인 프로덕션 전문가가 작업 목록 크기로 크기 조정된 이미지 버전을 만드는 방법을 알아봅니다.
+description: 사전 설치된 AI 공동 작업자인 프로덕션 전문가가 작업 설명에 있는 사양으로 업로드된 이미지의 크기를 조정하는 방법을 알아봅니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 4%
@@ -15,7 +15,7 @@ ht-degree: 4%
 
 <div class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
-프로덕션 전문가는 미리 빌드된 AI 공동 작업자로, 필요한 모든 크기로 이미지를 생성하므로 디자이너가 수동으로 크기를 조정할 필요가 없습니다. 작업 목록 크기에 맞게 크기가 조정된 버전을 만듭니다.
+프로덕션 전문가는 미리 빌드된 AI 공동 작업자로, 필요한 모든 크기로 이미지를 생성하므로 디자이너가 수동으로 크기를 조정할 필요가 없습니다. 업로드된 이미지의 크기를 작업 설명의 사양에 맞게 조정합니다.
 
 사전 빌드된 AI 공동 작업자에 대한 자세한 내용은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
 

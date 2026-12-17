@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 컨텍스트 요약기
-description: 사전 빌드된 AI 공동 작업자인 컨텍스트 요약 작성기가 Workfront Planning 레코드를 요약하고 연결된 Workfront 개체에 대한 업데이트로 요약을 게시하는 방법에 대해 알아봅니다.
+description: 사전 빌드된 AI 공동 작업자인 컨텍스트 요약 작성기가 Workfront Planning 레코드의 변경 사항을 요약하고 해당 레코드의 연결된 프로젝트에 요약을 게시하는 방법에 대해 알아봅니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 4%
 ---
 # 컨텍스트 요약기
 
 <div class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
-컨텍스트 요약 작성기는 Workfront Planning 레코드를 요약하고 연결된 Workfront 개체에 대한 업데이트로 요약을 게시하는 미리 빌드된 AI 공동 작업자입니다. Planning 레코드를 요약할 때마다 연결된 객체에 변경 사항에 대한 업데이트가 표시됩니다. 이렇게 하면 Workfront Planning과 Workfront 간에 컨텍스트가 손실되지 않도록 요약 정보가 계속 다운스트림됩니다.
+컨텍스트 요약 작성기는 Workfront Planning 레코드에 대한 변경 사항을 요약하고 해당 레코드의 연결된 프로젝트에 요약을 게시하는 미리 빌드된 AI 공동 작업자입니다. Planning 레코드를 요약할 때마다 연결된 객체에 변경 사항에 대한 업데이트가 표시됩니다. 이렇게 하면 Workfront Planning과 Workfront 간에 컨텍스트가 손실되지 않도록 요약 정보가 계속 다운스트림됩니다.
 
 사전 빌드된 AI 공동 작업자에 대한 자세한 내용은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
 

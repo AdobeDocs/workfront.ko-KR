@@ -1,21 +1,21 @@
 ---
 user-type: administrator
 product-area: system-administration;setup
-title: 버전 비교자
-description: 사전 빌드된 AI 공동 작업자인 버전 비교기가 문서 및 주석의 두 버전을 비교하여 변경된 내용에 대한 요약을 제공하는 방법에 대해 알아봅니다.
+title: 버전 비교 도구
+description: 사전 빌드된 AI 공동 작업자인 버전 비교기가 최신 버전의 문서를 이전 버전과 비교하고 변경 사항 요약과 주석을 비교하는 방법에 대해 알아봅니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 3%
+source-wordcount: '378'
+ht-degree: 4%
 ---
-# 버전 비교자
+# 버전 비교 도구
 
 <div class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
-버전 비교자는 프로젝트 팀이 손으로 차이점을 발견하지 않고 콘텐츠를 더 빠르게 이동할 수 있도록 문서의 두 버전을 비교하는 사전 빌드된 AI 공동 작업자입니다. 변경 사항에 대한 간단한 요약과 함께 표시됩니다.
+버전 비교자는 프로젝트 팀이 손으로 차이점을 발견하지 않고 콘텐츠를 더 빠르게 이동할 수 있도록 문서의 두 버전을 비교하는 사전 빌드된 AI 공동 작업자입니다. 최신 문서 버전을 이전 버전과 비교하고 변경 사항에 대한 요약과 설명을 비교합니다.
 
 사전 빌드된 AI 공동 작업자에 대한 자세한 내용은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
 

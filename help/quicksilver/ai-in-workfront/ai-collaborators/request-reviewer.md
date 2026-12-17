@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 요청 검토자
-description: 사전 빌드된 AI 공동 작업자인 요청 검토자가 누락된 정보, 명확하지 않은 정보 또는 일관되지 않은 정보에 대한 요청을 확인하는 방법에 대해 알아봅니다.
+description: 사전 빌드된 AI 공동 작업자인 요청 검토자가 정보 누락 또는 불일치 요청을 확인하는 방법에 대해 알아봅니다.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 3%
 ---
 # 요청 검토자
 
 <div class="preview">이 페이지의 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
-요청 검토자는 요청의 세부 사항, 사용자 정의 양식 및 첨부 파일에서 누락되거나 명확하지 않거나 일관되지 않은 정보를 확인하는 미리 빌드된 AI 공동 작업자입니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
+요청 검토자는 요청의 세부 사항, 사용자 정의 양식 및 첨부 파일에서 누락되거나 일관되지 않은 정보를 확인하는 미리 빌드된 AI 공동 작업자입니다. 피드백을 게시하거나 사용자의 승인으로 변경합니다.
 
 사전 빌드된 AI 공동 작업자에 대한 자세한 내용은 [사전 빌드된 AI 공동 작업자 구성](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)을 참조하십시오.
 
