@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '3998'
+source-wordcount: '4104'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning의 2027년 1분기 릴리스 활동
@@ -28,6 +28,18 @@ ht-degree: 0%
 이 문서에서는 2027년 1분기 릴리스 동안 Workfront Planning에 대해 릴리스되는 기능에 대해 설명합니다.
 
 Adobe Workfront Planning에 대해 릴리스된 모든 기능 목록을 보려면 [Adobe Workfront Planning 릴리스 활동: 문서 색인](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)을 참조하십시오.
+
+## 레코드 주석 스레드 고정 및 해결
+
+>[!NOTE]
+>
+>미리 보기: 2026년 12월 16일
+>프로덕션 빠른 릴리스: 2027년 1월 20일
+>모두를 위한 프로덕션: 2027년 1월 21일
+
+이제 Planning에서 주석 스레드를 고정하고 해결할 수 있습니다. 스레드를 고정하여 업데이트 영역의 맨 위에 유지하거나, 상단 메시지의 기타 메뉴에서 해결하여 모든 뷰어의 주석 스트림에서 스레드를 숨깁니다. 해결된 스레드는 확인을 취소할 때까지 읽기 전용이며 업데이트 탭의 필터를 사용하여 표시할 수 있습니다.
+
+자세한 내용은 [레코드 주석 관리](/help/quicksilver/planning/records/manage-record-comments.md)를 참조하십시오.
 
 ## 양식 빌더에서 요청 양식 제목 및 설명 편집 권한
 
