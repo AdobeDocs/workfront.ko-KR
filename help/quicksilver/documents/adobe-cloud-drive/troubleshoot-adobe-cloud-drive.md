@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Adobe 클라우드 드라이브 문제 해결
@@ -85,6 +85,22 @@ Adobe Cloud Drive 사용에 대한 자세한 내용은 [Adobe Cloud Drive 사용
 
 * **Mac:** Cmd를 누른 채 기존 메뉴 모음 아이콘을 끌어서 다시 정렬하거나 제거하고 Adobe Cloud Drive 아이콘에 대한 공간을 만듭니다.
 * **Windows:** 작업 표시줄에서 위쪽 화살표(**숨겨진 아이콘 표시**)를 클릭하여 Adobe Cloud Drive 아이콘을 찾은 다음 표시 영역으로 끌어서 놓습니다.
+
+### Adobe Cloud Drive는 Finder의 위치에 표시되지 않습니다(Mac만 해당).
+
+**가능한 원인:**
+
+* Adobe 클라우드 드라이브에 대해 **사이드바에서 제거**&#x200B;를 선택했습니다.
+* Finder의 사이드바 설정에서 **클라우드 저장소**&#x200B;이(가) 선택되지 않았습니다.
+
+**솔루션:**
+
+1. **Finder** 창을 연 다음, 메뉴 표시줄에서 **Finder > 설정...**(또는 이전 macOS 버전에서는 **환경 설정...**)을 선택합니다.
+1. **사이드바** 탭을 선택합니다.
+1. **위치**&#x200B;에서 **클라우드 저장소** 옆에 있는 상자를 선택합니다.
+1. **클라우드 저장소**&#x200B;가 이미 선택되어 있는 경우 선택을 취소하고 몇 초 정도 기다린 후 다시 확인하여 사이드바를 새로 고치십시오.
+1. 새 Finder 창을 열고 **Adobe Cloud Drive**&#x200B;가 **위치**&#x200B;에 표시되는지 확인합니다.
+
 
 ### 프로젝트가 표시되지 않거나 일부 프로젝트가 누락되었습니다.
 
@@ -205,7 +221,7 @@ Adobe Cloud Drive 사용에 대한 자세한 내용은 [Adobe Cloud Drive 사용
 
 라이선스 질문, 프로젝트 액세스 문제 또는 조직별 구성은 Workfront 관리자에게 문의하십시오.
 
-Adobe 지원 팀과 로그를 공유하려면 [Adobe 로그 수집기 도구 실행](https://helpx.adobe.com/kr/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)의 단계를 따르십시오.
+Adobe 지원 팀과 로그를 공유하려면 [Adobe 로그 수집기 도구 실행](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)의 단계를 따르십시오.
 
 ## 모범 사례
 
