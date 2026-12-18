@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 4%
 ---
 # Adobe Cloud Drive 설치
@@ -131,6 +131,11 @@ Adobe Cloud Drive가 종속된 서비스에 연결할 수 있도록 하려면 [A
 
 * **macOS:** **위치** 아래의 Finder 사이드바에서 **Adobe 클라우드 드라이브**(으)로.
 * **이 PC** 아래의 파일 탐색기에서 **Windows:**, **Adobe 클라우드 드라이브**.
+
+>[!NOTE]
+>
+>Mac에서 사용자는 설치 후 위치에서 Adobe Cloud Drive 를 처음 선택할 때 Finder에서 활성화 를 클릭해야 합니다.
+
 
 Adobe 클라우드 스토리지 프로젝트가 드라이브 내에 폴더로 나열되어 있습니다.
 

@@ -12,7 +12,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
 source-wordcount: '377'
 ht-degree: 0%
@@ -27,6 +27,21 @@ ht-degree: 0%
 이 문서에서는 **관념화 공간 Beta** 기간 동안 Workfront Planning의 관념화 공간에 대해 릴리스되는 기능에 대해 설명합니다. Beta for Ideation 열기 공간은 2026년 11월 12일부터 2027년 2월 1일 사이에 실행될 예정입니다.
 
 Adobe Workfront Planning 릴리스의 경우 [Adobe Workfront Planning 릴리스 활동: 문서 색인](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)을 참조하십시오.
+
+<!--
+
+## Brief on canvas 
+
+>[!NOTE]
+>
+>Preview and Production environments for Ideation space beta customers: January 7, 2027
+>
+
+An Ideation space brief now displays as a first-class artifact on the canvas with a persistent panel in the lower-left corner.  
+
+For information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).  
+
+-->
 
 ## 재설계된 관념화 공간 홈 페이지
 

@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 0%
 ---
 # [!DNL Adobe Workfront] 용어 용어집
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>문제를 작업 또는 프로젝트로 전환할 때 문제의 [!UICONTROL 기본 담당자]로 지정된 사용자가 프로젝트 또는 작업의 [!UICONTROL 전환된 문제 작성자]가 됩니다. 문제가 전환된 후 문제의 [!UICONTROL 기본 담당자]가 업데이트되면 [!UICONTROL 전환된 문제 작성자]는 전환이 발생한 순간에 문제의 [!UICONTROL 기본 담당자]로 유지됩니다. 이 문서에서 "[!UICONTROL 전환된 문제 작성자]"도 참조하십시오.</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL 기본 폴더]</p>
+</td>
+<td>
+<p>Adobe 클라우드 스토리지 문서를 저장하는 작업, 문제 프로젝트와 연결된 기본 문서 폴더.</p>
+<p>감사 로그는 기본 폴더에 대한 모든 변경 사항을 기록합니다.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL 우선 순위]</td> 
    <td>작업, 문제 또는 프로젝트에 중요한 정도를 지정할 수 있는 값입니다. </td> 
