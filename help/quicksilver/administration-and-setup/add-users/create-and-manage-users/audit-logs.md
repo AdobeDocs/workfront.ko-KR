@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1661'
 ht-degree: 3%
 ---
 # 감사 로그 개요
@@ -92,10 +92,13 @@ Adobe Workfront 관리자는 아래에 설명된 감사 로그를 사용하여 �
 * [환율](#exchange-rate)
 * [그룹](#group)
 * [작업 역할](#job-role)
+* [Portfolio 전환](#portfolio-conversion)
+* [기본 폴더](#primary-folder)
 * [우선 순위](#priority)
 * [프로젝트 환경 설정](#project-preference)
 * [심각도](#severity)
 * [상태](#status)
+* [샌드박스 새로 고침](#sandbox-refresh)
 * [작업 및 문제 환경 설정](#tasks-issues-preferences)
 * [사용자](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Workfront 관리자가 다음으로 로그인을 사용하면 결과 로그인 �
 
 작업 역할 구성에 대한 자세한 내용은 [작업 역할 만들기 및 관리](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)를 참조하십시오.
 
+### Portfolio 전환
+
+엔터프라이즈 스토리지를 사용하도록 포트폴리오를 변환할 때 기록합니다.
+
+자세한 내용은 [Adobe 클라우드 저장소 개요](/help/quicksilver/review-and-approve-work/esm-overview.md)를 참조하십시오.
+
+### 기본 폴더
+
+Adobe 클라우드 스토리지 문서를 저장하는 작업, 문제 프로젝트와 관련된 기본 문서 폴더의 생성, 이름 변경, 이동, 삭제 및 공유 변경 사항을 기록합니다.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ When a Workfront administrator uses Log In As, the resulting login audit entry d
 * 문제 심각도 삭제
 
 작업 역할 구성에 대한 자세한 내용은 [문제 심각도 만들기 또는 사용자 지정](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md)을 참조하십시오.
+
+### 샌드박스 새로 고침
+
+샌드박스 새로 고침의 예약 및 취소를 기록합니다. 새로 고침 완료는 기록되지 않습니다.
 
 ### 상태 {#status}
 
