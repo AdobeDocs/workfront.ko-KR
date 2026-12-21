@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
 workflow-type: tm+mt
-source-wordcount: '50'
+source-wordcount: '52'
 ht-degree: 0%
 ---
 # Workfront의 CX Enterprise Coworker: 문서 색인
@@ -21,4 +21,4 @@ ht-degree: 0%
 
 * [Workfront의 CX Enterprise Coworker 개요](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
 * [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
-* [CX Enterprise Coworker의 Workfront 기술](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+* [CX Enterprise Coworker의 Workfront 기술 및 기능](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)

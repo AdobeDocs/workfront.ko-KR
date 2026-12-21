@@ -1,7 +1,7 @@
 ---
-title: CX Enterprise Coworker의 Workfront 기술
+title: CX Enterprise Coworker의 Workfront 기술 및 기능
 content-type: reference
-description: Adobe Workfront에서 Coworker가 사용할 수 있는 기술에 대해 알아봅니다.
+description: Adobe Workfront에서 Coworker가 사용할 수 있는 기술과 기능에 대해 알아봅니다.
 author: Becky
 feature: Get Started with Workfront
 product_v2:
@@ -10,26 +10,54 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 67d5ab98bdddbf4ed82724c2c0138d70ee3d2793
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 4%
+source-wordcount: '672'
+ht-degree: 3%
 ---
-# CX Enterprise Coworker의 Workfront 기술
+# CX Enterprise Coworker의 Workfront 기술 및 기능
 
 >[!IMPORTANT]
 >
 >AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
 
-이 문서에는 현재 Workfront의 CX Enterprise Coworker에서 사용할 수 있는 스킬이 나열되어 있습니다.
+이 문서에서는 현재 Workfront의 CX Enterprise Coworker에서 사용할 수 있는 기능 및 기술에 대해 설명합니다.
 
-이러한 스킬이 다루는 능력은 대화 인터페이스를 통해 동료에서 사용할 수 있으며, 이러한 스킬을 직접 호출할 필요는 없습니다. 그러나 스킬을 직접 호출하려면 슬래시 `/`을(를) 입력하고 스킬의 이름을 입력하여 [동료] 패널에서 호출할 수 있습니다.
+## 기능
+
+다음은 Workfront에서 Coworker가 제공하는 일반적인 기능입니다. 동료가 단계별 플랜을 제안하고 실행하기 전에 승인을 일시 중지하려면 채팅 입력 상자에서 플랜 모드를 켜십시오.
+
+* **작업에 대해 찾고 보고합니다.** 프로젝트, 작업, 문제, 사용자 및 포트폴리오를 일반 언어로 검색하고 나열합니다.
+* **작업을 요약합니다.** &quot;이 프로젝트의 마지막 주&quot;를 포함하여 프로젝트, 작업 및 문제를 요약합니다.
+* **작업을 만들고 관리합니다.** 템플릿으로 빌드된 프로젝트를 포함하여 프로젝트, 작업 및 할당을 생성, 업데이트 및 삭제합니다.
+* **승인을 관리합니다.** 참가자 및 단계를 추가 또는 제거하고, 기한을 설정하고, 미리 알림을 보내고, 승인 템플릿을 만들거나 적용합니다.
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
+* **Make approval decisions.** Approve or reject approvals on your behalf.
+* **Manage grouped approvals.** Create and update grouped approvals.
+-->
+* **Workfront Planning을 사용하여 작업** Planning Designer을 포함하여 레코드, 레코드 유형 및 보기를 쿼리하고 관리합니다.
+* **관념화 공간 사용(베타)** 아이디어를 브레인스토밍하고, 캠페인 브리핑을 만들고, 연구를 실행하세요.
+* **제품 질문에 답변합니다.** Workfront 설명서에서 지침 및 참조 정보를 검색합니다.
+* **Adobe에서 작업** 오른쪽 패널에서 다른 Adobe 제품에 연결하거나 전체 Coworker 인터페이스로 이동합니다.
+* **사용 권한을 준수합니다.** 기본적으로 읽기 전용 권한으로 Workfront에서 이미 허용되는 작업으로 작업을 제한합니다.
+
+## 기술
+
+이러한 스킬이 다루는 능력은 대화 인터페이스를 통해 동료에서 이용할 수 있으며, 이러한 스킬을 직접 호출할 필요는 없습니다. 그러나 스킬을 직접 호출하려면 슬래시 `/`을(를) 입력하고 스킬의 이름을 입력하여 [동료] 패널에서 호출할 수 있습니다.
 
 예를 들어 프롬프트는 문서 [Adobe Workfront MCP 서버 사용](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)에서 프롬프트를 참조하십시오.
 
-## Workfront 계획 기술
+* [Workfront 계획 기술](#workfront-planning-skills)
+* [Workfront 스킬](#workfront-skills)
 
-### Workfront Planning 솔루션 설계자
+### Workfront 계획 기술
+
+* [Workfront Planning 솔루션 설계자](#workfront-planning-solution-architect)
+* [Workfront 계획 관리](#manage-workfront-planning)
+* [관념화 공간(베타) 기술](#ideation-space-beta-skills)
+
+#### Workfront Planning 솔루션 설계자
 
 이름: `wf-planning-solution-architect`
 
@@ -45,7 +73,7 @@ ht-degree: 4%
 * 통합
 * 가격 책정 계층별 제품 제한
 
-### Workfront 계획 관리
+#### Workfront 계획 관리
 
 이름: `manage-workfront-planning`
 
@@ -59,7 +87,7 @@ ht-degree: 4%
 * 레코드
 * 비즈니스 규칙
 
-### 관념화 공간(베타) 기술
+#### 관념화 공간(베타) 기술
 
 >[!NOTE]
 >
@@ -81,9 +109,12 @@ ht-degree: 4%
 * 시작 프롬프트 — 아이디어를 시작하거나 확장하는 제안 프롬프트를 가져옵니다.
 * 캔버스 열기 — Ideation Space 캔버스를 시작하거나 이동합니다(앱 외부의 일반 채팅에서 시작할 때 사용).
 
-## Workfront 스킬
+### Workfront 스킬
 
-### Workfront 개체 관리
+* [Workfront 개체 관리](#manage-workfront-objects)
+* [Workfront 데이터 쿼리](#query-workfront-data)
+
+#### Workfront 개체 관리
 
 이름: `manage-workfront-objects`
 
@@ -94,7 +125,7 @@ ht-degree: 4%
 * 계획된 일자 설정
 * 작업 할당
 
-### Workfront 데이터 쿼리
+#### Workfront 데이터 쿼리
 
 이름: `query-workfront-data`
 
@@ -105,5 +136,6 @@ ht-degree: 4%
 * 문제
 * 사용자
 * 포트폴리오
+
 
 
