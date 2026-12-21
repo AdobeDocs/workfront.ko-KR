@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
+source-wordcount: '1424'
 ht-degree: 3%
 ---
 # 자동 보고서 배달 예약
@@ -114,7 +114,7 @@ ht-degree: 3%
       <td role="rowheader"> <p>전송 대상</p> </td> 
       <td> <p>보고서를 보낼 사용자, 그룹, 팀 또는 역할의 이름을 입력한 다음 드롭다운 목록에 표시될 때 이름을 클릭합니다.</p> <p>또는</p> <p>보고서에 액세스하려는 Workfront 시스템 외부 사용자의 이메일 주소를 입력합니다.</p> <p>이 프로세스를 반복하여 여러 사용자, 그룹, 팀 또는 역할에 보고서를 전송합니다.</p> <p>메모:  <p>보고서 게재 수신자를 추가할 때 다음 사항을 고려하십시오.</p> 
         <ul> 
-         <li><p>조직에서 Workfront 알림을 특정 이메일 도메인으로 제한하는 경우 이메일 허용 목록에 추가하다에 나열된 이메일 주소로만 보고서를 보낼 수 있습니다.</p> <p>예를 들어, 사용자가 보고서 수신자로 설정되어 이전에 허가한 이메일 주소를 가지고 있고, 허용 목록에 추가하다가 해당 도메인에 더 이상 이메일을 배달하지 못하도록 업데이트하면 사용자는 더 이상 배달된 보고서를 받지 않습니다.</p><p>Workfront 관리자가 전자 메일을 업데이트하는 방법에 대한 자세한 내용은 &lbrace;전자 메일 구성</a> 섹션을 참조하십시오.<a href="../../../administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md#configur" class="MCXref xref"></p></li> 
+         <li><p>조직에서 Workfront 알림을 특정 이메일 도메인으로 제한하는 경우 이메일 허용 목록에 추가하다에 나열된 이메일 주소로만 보고서를 보낼 수 있습니다.</p> <p>예를 들어, 사용자가 보고서 수신자로 설정되어 이전에 허가한 이메일 주소를 가지고 있고, 허용 목록에 추가하다가 해당 도메인에 더 이상 이메일을 배달하지 못하도록 업데이트하면 사용자는 더 이상 배달된 보고서를 받지 않습니다.</p><p>Workfront 관리자가 전자 메일을 업데이트하는 방법에 대한 자세한 내용은 {전자 메일 구성</a> 섹션을 참조하십시오.<a href="../../../administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md#configur" class="MCXref xref"></p></li> 
          <li> <p>많은 사용자를 수신자로 추가하면 게재가 실패할 수 있습니다. 게재 오류가 발생하는 경우 더 작은 사용자 그룹과 함께 여러 보고서 게재를 예약할 수 있습니다.</p> </li> 
         </ul> </td> 
      </tr> 
@@ -191,7 +191,7 @@ ht-degree: 3%
 >
 >예약된 보고서는 배달을 위해 처리될 때 내부 시간 제한을 받습니다. 보고서를 보내는 데 제한 시간보다 오래 걸리는 경우 알림을 받게 되며 나머지 예약된 배달에 관계없이 보고서가 더 이상 배달되지 않습니다. 보고서를 계속 보내려면 먼저 필터 및 보기를 통해 보고서 크기를 줄인 다음 예약된 새 게재를 만듭니다.
 >
->예약된 보고서 배달을 사용하여 BI 도구를 통해 Workfront 데이터를 분석하는 경우 Workfront Data Connect를 대신 사용하는 것이 좋습니다. 자세한 내용은 [Workfront Data Connect 개요](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)를 참조하십시오.
+>예약된 보고서 배달을 사용하여 BI 도구를 통해 Workfront 데이터를 분석하는 경우 Workfront Data Connect을 대신 사용하는 것이 좋습니다. 자세한 내용은 [Workfront Data Connect 개요](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)를 참조하십시오.
 
 ## 예약된 보고서 게재 삭제
 
@@ -209,25 +209,10 @@ ht-degree: 3%
 
 1. 확인하려면 **삭제**&#x200B;를 클릭하세요.
 
-<!--
-## Video walk-through
+## 샌드박스 환경에서 보고서 배달 예약
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+샌드박스 환경에서 보고서 배달을 예약하는 것은 프로덕션 환경에서 보고서 일정을 예약하는 것과 동일합니다.
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>샌드박스 환경에서 예약된 보고서 게재를 구성하고 환경 프로모션을 통해 다른 환경으로 이동할 수 있습니다. 샌드박스 환경에서 직접 보고서 배달을 보낼 수 없습니다. 자세한 내용은 [Workfront 환경 간 개체 이동 개요(환경 프로모션)](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)를 참조하십시오.
