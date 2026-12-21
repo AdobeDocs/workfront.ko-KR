@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # 보고서 게재 개요
@@ -45,8 +45,8 @@ ht-degree: 0%
 
 배달할 보고서 설정에 대한 자세한 내용은 문서 [자동 보고서 배달 예약](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)을 참조하세요.
 
-미리보기 샌드박스 환경에서는 보고서의 게재를 예약하거나 보고서를 수동으로 게재할 수 없습니다. 미리 보기 샌드박스에 대한 자세한 내용은 문서 [Adobe Workfront 미리 보기 샌드박스 환경](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)을 참조하십시오.\
-미리 보기 샌드박스 환경에서 보고서를 전달하는 방법에 대한 자세한 내용은 문서 [미리 보기 샌드박스 환경에서 보고서 보내기](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)를 참조하십시오.
+미리보기 샌드박스 환경에서는 보고서의 게재를 예약하거나 보고서를 수동으로 게재할 수 없습니다. 미리 보기 샌드박스에 대한 자세한 내용은 문서 [Adobe Workfront 미리 보기 샌드박스 환경](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)을 참조하십시오.
+
 
 ## 보고서 게재 제한
 
@@ -58,7 +58,7 @@ ht-degree: 0%
 
 * 지정된 보고서에 대해 최대 10개의 반복 보고서 게재를 예약할 수 있습니다.
 * 보고서 작성자인 경우에만 보고서 배달을 예약할 수 있습니다. 만들지 않은 보고서를 보내야 하는 경우 수동으로 보낼 수 있습니다.
-* <span class="preview">미리 보기에서 예약된 모든 보고서 배달에는 정의된 종료 날짜가 있어야 합니다. 이전에 게재를 [사용 안 함]으로 설정한 경우 Workfront은 보고서를 보낸 다음 날짜로부터 종료 날짜를 13개월로 자동 설정합니다.</span>
+* 모든 예약된 보고서 배달에는 정의된 종료 날짜가 있어야 합니다. 이전에 게재가 절대 안 함으로 설정된 경우, Workfront은 보고서를 전송할 다음 날짜로부터 종료 날짜를 13개월로 자동 설정합니다.
 
 ## 내보내기 제한
 

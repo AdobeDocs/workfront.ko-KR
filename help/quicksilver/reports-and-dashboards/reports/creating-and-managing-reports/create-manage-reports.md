@@ -23,9 +23,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
+source-wordcount: '123'
 ht-degree: 3%
 ---
 # 보고서 만들기 및 관리
@@ -46,7 +46,6 @@ ht-degree: 3%
 * [자동 보고서 배달 예약](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [Adobe Workfront에서 보고서 공유](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
 * [다른 사용자의 액세스 권한으로 보고서 실행 및 전달](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [미리 보기 샌드박스 환경에서 보고서 보내기](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
 * [보고서에서 사용자 정의 양식을 참조](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [데이터 내보내기](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [환율이 고유한 재무 데이터 보고서 만들기](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
