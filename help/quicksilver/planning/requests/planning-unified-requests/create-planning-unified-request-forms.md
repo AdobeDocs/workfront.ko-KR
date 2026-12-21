@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 5%
 ---
 
@@ -122,7 +122,12 @@ ht-degree: 5%
 | 사용자 정의 양식 | |
 | 우선순위 | |
 
-> **참고:** **작업**&#x200B;을 변경하면 이미 구성한 모든 필드가 지워지고 새 선택 항목의 필드만 표시됩니다. 다른 설정을 채우려면 먼저 작업을 선택하십시오.
+> **참고:** &quot;단일 작업 만들기&quot;와 &quot;단일 문제 만들기&quot; 간에 작업을 전환하면 호환되는 공유 필드(상위 프로젝트, 할당자, 우선 순위)가 유지되며 대상 개체 형식에 대해 잘못된 필드만 지워집니다. <!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. 양식 공유
 

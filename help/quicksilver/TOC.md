@@ -3,9 +3,9 @@ user-guide-title: Workfront 안내서
 user-guide-description: 문서, 튜토리얼 및 추가 리소스를 활용하여 조직에서 Adobe Workfront를 구현하고 효과적으로 사용하는 방법에 대해 알아봅니다.
 role: User
 feature-set: Workfront
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '14833'
+source-wordcount: '14825'
 ht-degree: 2%
 ---
 # Workfront 안내서 {#using}
@@ -1114,7 +1114,7 @@ ht-degree: 2%
     * [요청 검토자](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
     * [컨텍스트 요약기](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
     * [프로덕션 전문가](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
-    * [버전 비교자](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [버전 비교 도구](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
     * [메타데이터 관리자](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * 애자일 {#agile}
   * [애자일](agile/agile.md)
@@ -1725,7 +1725,6 @@ ht-degree: 2%
       * [자동 보고서 배달 예약](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [Adobe Workfront에서 보고서 공유](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [다른 사용자의 액세스 권한으로 보고서 실행 및 전달](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [미리보기 샌드박스 환경에서 보고서 보내기](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [보고서에서 사용자 정의 양식 참조](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [데이터 내보내기](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [고유 환율로 재무 데이터 보고서 만들기](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
