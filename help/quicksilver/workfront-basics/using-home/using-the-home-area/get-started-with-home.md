@@ -18,9 +18,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1106'
 ht-degree: 6%
 ---
 # 홈 시작
@@ -37,6 +37,9 @@ ht-degree: 6%
 >
 >이 문서의 콘텐츠는 새 홈 시작하기 문서의 콘텐츠로 대체되었습니다. 이제 새 홈을 홈이라고 합니다.
 
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
+
 Adobe Workfront의 새로운 홈 경험은 현재의 홈 경험을 개선하는 동시에 올바른 작업에 집중할 수 있는 보다 유연한 방법을 제공하는 것을 목표로 합니다.
 
 새로운 홈은 작업 관리를 위한 강력한 새로운 기능입니다. 이 유연한 공간을 사용자 정의하여 자신에게 가장 중요한 작업을 강조하고 작업, 문제, 요청 및 승인 관리를 간소화할 수 있습니다.
@@ -44,6 +47,19 @@ Adobe Workfront의 새로운 홈 경험은 현재의 홈 경험을 개선하는 
 ## 새 홈 맞춤화
 
 새로운 홈은 사용자 정의 기능이 뛰어나게 설계되어 있어 가장 중요한 작업을 추적하는 위젯을 선택하고 마감일을 기준으로 해당 작업의 범위를 필터링하며 다양한 색상을 추가할 수 있습니다.
+
+
+<div class="preview">
+
+### 동료 프롬프트 상자 {#coworker-prompt-box}
+
+홈의 상단, 인사말 아래, 프롬프트 상자를 사용하여 홈에서 나가지 않고 CX Enterprise Coworker과 대화를 시작할 수 있습니다. 상자에 질문, 아이디어 또는 작업을 입력하거나 제안된 프롬프트 중 하나를 클릭하면 사이드 패널에서 동료가 열리고 프롬프트에 응답합니다.
+
+이 상자가 표시되지 않으면 조직에 대해 동료가 활성화되지 않은 것입니다.
+
+자세한 내용은 [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하세요.
+
+</div>
 
 ### 위젯
 
