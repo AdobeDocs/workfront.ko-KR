@@ -31,7 +31,7 @@ CX Enterprise Coworker Chat은 작업 수행을 위한 대화 인터페이스이
 
 동료는 Adobe 생태계의 일부이며 Workfront에만 국한되지 않습니다.
 
-동료 및 해당 기능에 대한 자세한 내용은 [Adobe CX Enterprise Coworker 채팅 개요](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview)를 참조하세요.
+동료 및 해당 기능에 대한 자세한 내용은 [Adobe CX Enterprise Coworker 채팅 개요](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/overview)를 참조하세요.
 
 <div class="preview">Workfront 페이지 상단의 Coworker 아이콘이나 홈 페이지 상단의 프롬프트 상자에서 Coworker를 시작할 수 있습니다.</div>
 
