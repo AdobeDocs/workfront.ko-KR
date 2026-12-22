@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 3%
+source-wordcount: '587'
+ht-degree: 4%
 ---
 # Workfront에서 CX Enterprise Coworker 사용
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
 Workfront 내에서 CX Enterprise Coworker에 액세스할 수 있습니다.
 
@@ -62,8 +64,12 @@ Workfront 외부의 동료 및 해당 기능에 대한 자세한 내용은 [Adob
 
 ## Workfront에서 Coworker 사용
 
-1. Workfront 페이지 맨 위에서 Coworker 아이콘 ![Coworker 아이콘](assets/coworker-icon.png)을 클릭합니다.
-1. 화면의 오른쪽에 있는 패널에 질문이나 프롬프트를 입력합니다.
+1. 다음 중 하나를 수행하십시오.
+
+   * Workfront 페이지 맨 위에서 Coworker 아이콘 ![Coworker 아이콘](assets/coworker-icon.png)을 클릭합니다.
+   * <span class="preview">홈 페이지에서 페이지 상단의 **동료에게 묻기** 상자에 질문이나 프롬프트를 입력하거나 추천 프롬프트를 클릭하십시오. 자세한 내용은 [Ask Coworker from Home](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>을 참조하십시오.
+
+1. (조건부) Coworker 아이콘을 클릭한 경우 화면 오른쪽의 패널에 질문이나 프롬프트를 입력합니다.
 
 1. Coworker에서 필요한 답변을 제공하지 않는 경우 프롬프트를 구체화하고 다시 시도하십시오.
 

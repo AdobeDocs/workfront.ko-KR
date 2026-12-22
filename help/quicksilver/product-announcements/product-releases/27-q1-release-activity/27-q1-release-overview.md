@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: cb2d725bd00e6df4a7b2dac171bae83e9a9d945c
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '2837'
+source-wordcount: '2873'
 ht-degree: 1%
 ---
 
@@ -218,6 +218,15 @@ ht-degree: 1%
             <td><strong>미리보기</strong></td>
             <td><strong>빠른 릴리스</strong></td>
             <td><strong>분기별</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#ask-coworker-from-the-top-of-home">가정에서 동료에게 묻기</a></p>
+                <p>이제 홈 에는 사이드 패널에서 Coworker를 여는 페이지 맨 위에 Coworker 프롬프트 상자가 포함되어 있습니다.</p>
+            </td>
+            <td><p>2026년 12월 3일</p></td>
+            <td><p>2026년 12월 17일</p></td>
+            <td><p>2027년 1월 21일</p></td>
         </tr>
         <tr>
             <td>
@@ -727,10 +736,6 @@ Desktop Proofing Viewer가 버전 2.3.0으로 업데이트되었습니다. 이 �
 Desktop Proofing Viewer 다운로드 및 업데이트에 대한 자세한 내용은 [Desktop Proofing Viewer 업데이트](https://experienceleague.adobe.com/ko/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)를 참조하십시오.
 
 ## 공지
-
-<!--
-becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
--->
 
 ### AI Assistant는 2027년 4월 15일 이후부터 사용할 수 없습니다
 

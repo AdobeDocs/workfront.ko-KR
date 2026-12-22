@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '291'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 # Workfront의 CX Enterprise Coworker 개요
@@ -20,6 +20,8 @@ ht-degree: 0%
 >[!IMPORTANT]
 >
 >AI 어시스턴트는 2027년 4월 15일 이후부터 사용할 수 없습니다.
+
+<div class="preview">이 페이지에서 강조 표시된 정보는 아직 일반적으로 사용할 수 없는 기능을 참조합니다. 모든 고객을 위한 미리보기 환경에서만 사용할 수 있습니다.</div>
 
 CX Enterprise Coworker Chat은 작업 수행을 위한 대화 인터페이스이며 이제 Workfront과 통합되었습니다. 목표를 일반 언어로 설명하면 동료가 작업을 계획하고 Workfront 또는 Adobe과 연결된 시스템 전반에서 실행하고, 결과를 확인한 후 완료된 작업을 다시 사용자에게 제출하여 승인을 받습니다&#x200B;.
 
@@ -30,6 +32,8 @@ CX Enterprise Coworker Chat은 작업 수행을 위한 대화 인터페이스이
 동료는 Adobe 생태계의 일부이며 Workfront에만 국한되지 않습니다.
 
 동료 및 해당 기능에 대한 자세한 내용은 [Adobe CX Enterprise Coworker 채팅 개요](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/overview)를 참조하세요.
+
+<div class="preview">Workfront 페이지 상단의 Coworker 아이콘이나 홈 페이지 상단의 프롬프트 상자에서 Coworker를 시작할 수 있습니다.</div>
 
 Workfront에서 Coworker 사용에 대한 자세한 내용은 [Workfront에서 CX Enterprise Coworker 사용](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)을 참조하십시오.
 
